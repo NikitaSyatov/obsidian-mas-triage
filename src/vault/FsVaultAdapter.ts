@@ -126,10 +126,24 @@ export class FsVaultAdapter implements Vault {
     };
     walkFiles(this.rootPath);
 
+    const folderDescriptions: Record<string, string> = {};
+    for (const folder of folders) {
+      const hubPath = path.join(this.rootPath, folder, "_hub.md");
+      if (!fs.existsSync(hubPath)) continue;
+      try {
+        const c = fs.readFileSync(hubPath, "utf-8");
+        const desc = c.match(/^-\s*Описание:\s*(.+)$/m)?.[1]?.trim();
+        const terms = c.match(/^-\s*Ключевые термины:\s*(.+)$/m)?.[1]?.trim();
+        const parts = [desc, terms ? `keywords: ${terms}` : ""].filter(Boolean);
+        if (parts.length) folderDescriptions[folder] = parts.join(" | ").slice(0, 240);
+      } catch (e) {}
+    }
+
     return {
       folders: Array.from(new Set(folders)).slice(0, 100),
       tags: Array.from(tags).slice(0, 50),
       noteTitles: Array.from(new Set(noteTitles)).slice(0, 200),
+      ...(Object.keys(folderDescriptions).length ? { folderDescriptions } : {}),
     };
   }
 }

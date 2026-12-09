@@ -35,6 +35,24 @@ npx ts-node experiments/runner.ts --config experiments/configs/<config>.json
 ```
 Results written to `experiments/results/` (JSON) via MetricsCollector.
 
+### StudEx corpus (larger triage dataset)
+`datasets/studex/build_dataset.py` builds a 130-note vault on one theme with 6
+discovered groups (see `datasets/README.md`). Ready-made configs:
+
+```bash
+# offline sanity (StubEngine)
+npx ts-node experiments/runner.ts --config experiments/configs/studex_stub.json
+
+# real LLM runs (needs OPENAI_API_KEY / DeepSeek key)
+npx ts-node experiments/runner.ts --config experiments/configs/studex_single_agent.json
+npx ts-node experiments/runner.ts --config experiments/configs/studex_mas_parallel.json
+
+# override paths / quick smoke
+npx ts-node experiments/runner.ts --config experiments/configs/studex_single_agent.json \
+  --gold datasets/studex_gold --vault datasets/studex_vault --limit 3 \
+  --out /tmp/studex_smoke.json
+```
+
 ## Первый прогон
 - **Дата:** 2026-10-21
 - **Режим:** real (API key provided)

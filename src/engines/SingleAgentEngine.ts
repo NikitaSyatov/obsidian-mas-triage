@@ -29,19 +29,12 @@ export class SingleAgentEngine implements TriageEngine {
   }
 
   private buildUserPrompt(note: Note, ctx: VaultContext): string {
-    return [
-      "Note:",
-      note.content,
-      "",
-      "Existing folders:",
-      JSON.stringify(ctx.folders),
-      "",
-      "Top tags:",
-      JSON.stringify(ctx.tags),
-      "",
-      "Existing note titles:",
-      JSON.stringify(ctx.noteTitles),
-    ].join("\n");
+    const parts = ["Note:", note.content, "", "Existing folders:", JSON.stringify(ctx.folders)];
+    if (ctx.folderDescriptions && Object.keys(ctx.folderDescriptions).length > 0) {
+      parts.push("", "Folder descriptions (use to pick the best-matching folder):", JSON.stringify(ctx.folderDescriptions));
+    }
+    parts.push("", "Top tags:", JSON.stringify(ctx.tags), "", "Existing note titles:", JSON.stringify(ctx.noteTitles));
+    return parts.join("\n");
   }
 
   private validateAndFilter(result: any, ctx: VaultContext): TriageResult {

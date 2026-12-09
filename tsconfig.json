@@ -11,5 +11,10 @@
     "outDir": "dist",
     "baseUrl": "."
   },
-  "include": ["src/**/*.ts", "tests/**/*.ts", "experiments/**/*.ts"]
+  "include": ["src/**/*.ts", "tests/**/*.ts", "experiments/**/*.ts"],
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
+  }
 }

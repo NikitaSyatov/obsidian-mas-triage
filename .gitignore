@@ -67,6 +67,13 @@ datasets/samples/*.md
 !datasets/README.md
 !datasets/generate_synthetic_vault.py
 
+# StudEx corpus (reproducible: python datasets/studex/build_dataset.py --seed 42)
+# Raw source clone, generated vault/gold and metadata are not committed.
+datasets/_external/
+datasets/studex_vault/
+datasets/studex_gold/
+datasets/studex_meta/
+
 # ──────────────────────────────────────────────
 # Результаты экспериментов
 # Raw JSON с per-note метриками может быть большим.

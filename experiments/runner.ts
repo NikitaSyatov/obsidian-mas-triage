@@ -50,13 +50,17 @@ async function main() {
   const engineIdx = args.indexOf("--engine");
   const questionIdx = args.indexOf("--question");
   const modelIdx = args.indexOf("--model");
+  const goldIdx = args.indexOf("--gold");
+  const vaultIdx = args.indexOf("--vault");
   const configPath = configIdx >= 0 ? args[configIdx + 1] : null;
   const limit = limitIdx >= 0 ? parseInt(args[limitIdx + 1]) : undefined;
   const task = taskIdx >= 0 ? args[taskIdx + 1] : "triage";
   const engineOverride = engineIdx >= 0 ? args[engineIdx + 1] : undefined;
   const questionOverride = questionIdx >= 0 ? args[questionIdx + 1] : undefined;
   const modelOverride = modelIdx >= 0 ? args[modelIdx + 1] : undefined;
-  if (!configPath) throw new Error("Usage: ts-node experiments/runner.ts --config <path> [--limit N] [--out <path>] [--task research --engine baseline|react --question <id>] [--model <name>]");
+  const goldOverride = goldIdx >= 0 ? args[goldIdx + 1] : undefined;
+  const vaultOverride = vaultIdx >= 0 ? args[vaultIdx + 1] : undefined;
+  if (!configPath) throw new Error("Usage: ts-node experiments/runner.ts --config <path> [--limit N] [--out <path>] [--gold <dir>] [--vault <dir>] [--task research --engine baseline|react --question <id>] [--model <name>]");
 
   const hasKey = !!process.env.OPENAI_API_KEY || !!process.env.DEEPSEEK_API_KEY;
   const mode = hasKey ? "real" : "pipeline-smoke";
@@ -68,7 +72,10 @@ async function main() {
     return;
   }
 
-  const vault = new FsVaultAdapter(config.vaultPath || "./datasets/synthetic_vault", "00-Inbox");
+  const vault = new FsVaultAdapter(
+    vaultOverride || config.vaultPath || "./datasets/synthetic_vault",
+    config.inboxPath || "00-Inbox",
+  );
   const metrics = new MetricsCollector();
   const runId = crypto.randomUUID();
   const configHash = getConfigHash(config);
@@ -83,7 +90,11 @@ async function main() {
 
   const notes = await vault.listInboxNotes();
   const ctx = await vault.getVaultContext();
-  const goldDir = path.resolve(process.cwd(), "datasets/gold");
+  const goldDir = goldOverride
+    ? path.resolve(goldOverride)
+    : config.goldPath
+      ? path.resolve(config.goldPath)
+      : path.resolve(process.cwd(), "datasets/gold");
 
   const perNoteMetrics: any[] = [];
   const failedNotes: any[] = [];
@@ -94,6 +105,7 @@ async function main() {
     let count = 0;
     for (const ref of notes) {
       if (limit && count >= limit) break;
+      count++;
       try {
         const note = await vault.readNote(ref);
         const res: any = await engine.triage(note, ctx);
@@ -104,7 +116,6 @@ async function main() {
           qm = computeQuality({ result: res, gold });
         }
         perNoteMetrics.push({ notePath: ref.path, folderCorrect: qm?.folderCorrect, tagsPrecision: qm?.tagsPrecision, tagsRecall: qm?.tagsRecall, linksPrecision: qm?.linksPrecision, linksRecall: qm?.linksRecall, quality: qm, costUsd: 0, wallClockMs: res.wallClockMs || 0, rawResult: res, gold, failed: false });
-        count++;
       } catch (e: any) {
         const base = path.basename(ref.path);
         const gold = loadGold(goldDir, base);
@@ -159,7 +170,11 @@ async function main() {
     summary,
   };
   fs.writeFileSync(outPath, JSON.stringify(payload, null, 2));
-  fs.writeFileSync(latestPath, JSON.stringify(payload, null, 2));
+  // An explicit --out means "write exactly here": keep the canonical latest_*
+  // file for the primary run of that engine (same rule as the research task).
+  if (outIdx < 0) {
+    fs.writeFileSync(latestPath, JSON.stringify(payload, null, 2));
+  }
 
   console.log("engine,folderAcc,tagsP,tagsR,linksP,linksR,costUsd,wallClockMs");
   const cost = metrics.getAll().reduce((a, b) => a + (b.costUsd || 0), 0);
