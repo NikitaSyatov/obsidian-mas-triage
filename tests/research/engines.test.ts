@@ -21,12 +21,12 @@ describe("research engine factory", () => {
   });
 
   it("exposes the implemented engine ids", () => {
-    expect(RESEARCH_ENGINE_IDS).toEqual(["baseline", "react"]);
+    expect(RESEARCH_ENGINE_IDS).toEqual(["baseline", "react", "parallel-research", "self-reflection"]);
   });
 
   // --- остальные техники Deep Research: по одной за шаг ---------------------
   it.todo("E1 CoT: движок chain-of-thought с тем же контрактом ResearchEngine");
   it.todo("E3 ToT: движок tree-of-thought с ветвлением и самооценкой");
-  it.todo("E4 Self-Reflection: стадия черновик → критика → правка");
+  it("creates both research MAS", () => { expect(createResearchEngine("self-reflection").id).toBe("self-reflection"); expect(createResearchEngine("parallel-research").id).toBe("parallel-research"); });
   it.todo("E5 LLM Compiler: DAG подзадач, спланированный заранее");
 });

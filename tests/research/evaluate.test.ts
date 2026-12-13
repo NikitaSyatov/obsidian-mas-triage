@@ -103,14 +103,14 @@ describe("evaluateResearch", () => {
     expect(r.invalidCitations).toEqual(["Ghost/Note.md"]);
   });
 
-  it("groundedness is 1 when the answer has no wikilinks", () => {
+  it("groundedness proxy is 0 when the answer has no wikilinks", () => {
     const a = answer({ text: "PostgreSQL SQLite React", citations: [] });
     const r = evaluateResearch(a, GOLD);
-    expect(r.groundedness).toBe(1);
+    expect(r.groundedness).toBe(0);
   });
 
-  it("contradiction is found only when both notes are cited", () => {
-    const both = answer({ text: "a", citations: ["Meetings/kickoff.md", "Daily/pivot.md"] });
+  it("contradiction proxy requires a conflict marker and both notes", () => {
+    const both = answer({ text: "PostgreSQL replaced by SQLite", citations: ["Meetings/kickoff.md", "Daily/pivot.md"] });
     expect(evaluateResearch(both, GOLD).contradictionsFound).toEqual(["C1"]);
 
     const one = answer({ text: "a", citations: ["Meetings/kickoff.md"] });

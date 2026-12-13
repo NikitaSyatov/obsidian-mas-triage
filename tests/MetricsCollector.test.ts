@@ -27,13 +27,20 @@ describe("MetricsCollector", () => {
     m.setRunMeta({ model: "gpt-4o-mini" });
     m.start("n.md", "t");
     m.end({ inputTokens: 10, outputTokens: 5 });
-    const p = "/tmp/test-metrics.json";
-    await m.exportToJson(p);
-    const fs = await import("fs");
-    const data = JSON.parse(fs.readFileSync(p, "utf-8"));
-    expect(Array.isArray(data)).toBe(true);
-    expect(data[0]).toHaveProperty("costUsd");
-    expect(data[0]).toHaveProperty("wallClockMs");
+    const fs = await import("node:fs/promises");
+    const { join } = await import("node:path");
+    const { tmpdir } = await import("node:os");
+    const dir = await fs.mkdtemp(join(tmpdir(), "mas-metrics-"));
+    try {
+      const p = join(dir, "metrics.json");
+      await m.exportToJson(p);
+      const data = JSON.parse(await fs.readFile(p, "utf-8"));
+      expect(Array.isArray(data)).toBe(true);
+      expect(data[0]).toHaveProperty("costUsd");
+      expect(data[0]).toHaveProperty("wallClockMs");
+    } finally {
+      await fs.rm(dir, { recursive: true, force: true });
+    }
   });
 
   it("two calls do not overwrite", () => {

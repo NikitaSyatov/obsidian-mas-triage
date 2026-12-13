@@ -1,0 +1,86 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>MAS · Atlas Hard · оценка ответов</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f5f5;color:#162f40;font:16px/1.58 system-ui,Arial,sans-serif}main{max-width:920px;margin:auto;padding:20px}header{background:#102d3e;color:white;border-radius:20px;padding:28px 32px}h1{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:15px 0}header a,header b{color:#91ecdb}a{color:#00685e;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}section{margin:17px 0;padding:24px 30px;background:white;border-radius:16px;border:1px solid #d5e0e1}h2{font-size:22px;line-height:1.3;margin:0 0 15px}h3{font-size:17px;color:#07695e;margin:20px 0 4px}p{margin:10px 0}code,pre{font:14px/1.6 Consolas,monospace}code{background:#e8f1f3;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}pre{white-space:pre;overflow:auto;background:#102d3e;color:#f1fffd;margin:0;padding:12px 16px;border-radius:0 0 8px 8px}.bar{display:flex;justify-content:space-between;align-items:center;background:#244456;color:white;border-radius:8px 8px 0 0;padding:4px 8px 4px 15px;font-size:13px;margin-top:12px}.bar button{font-size:13px;padding:5px 10px;background:#d8f6ea;color:#154443}aside{background:#e1f3ee;padding:13px 15px;border-left:4px solid #147764;margin:14px 0}.warn{background:#fff0dd;border-color:#b65a1c}button,select,textarea,input{font:inherit;max-width:100%}button{background:#076c63;border:0;border-radius:8px;padding:8px 13px;color:white;cursor:pointer}button:disabled{opacity:.5;cursor:default}summary{cursor:pointer;color:#06655d;font-weight:bold}details{margin-top:16px}li{margin:7px 0}ol,ul{padding-left:22px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:8px;border-bottom:1px solid #dbe5e8}th{background:#eaf1f3}label.done{display:block;color:#07695e;margin-top:20px;font-weight:600}input[type=checkbox]{accent-color:#076c63;width:17px;height:17px;vertical-align:-2px}small{color:#466275}header small{color:#b4d6dc}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:10px 0}select,textarea{padding:7px;border:1px solid #96b1bc;border-radius:7px;background:white;color:#162f40}textarea{width:100%;min-height:84px}#panel{border:1px solid #c1d9d3;border-radius:12px;padding:16px;margin:12px 0}#card{white-space:pre-wrap;overflow-wrap:anywhere}.criterion{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #d5e0e1;padding:10px 0}.criterion select{flex-shrink:0}#status{color:#00685e;font-weight:bold}#progress{float:right}#notice{color:#913d18}div.scroll{overflow-x:auto}@media(max-width:620px){main{padding:8px}section,header{padding:16px}.criterion{display:block}.criterion select{display:block;margin-top:6px}#progress{float:none;display:block}}@media print{body{background:white;font:11pt/1.35 Arial}main{max-width:none;padding:0}header,section{background:white;color:black;border:0;padding:4px}nav,button,.bar,#panel,.done,#progress{display:none}header b,header small{color:#254657}pre{color:black;background:#eee;white-space:pre-wrap;overflow-wrap:anywhere;break-inside:avoid}h2,h3{break-after:avoid}aside,table{break-inside:avoid}}
+</style></head>
+<body><main><header><b>ATLAS HARD / MAS</b><h1>Проверка ответов</h1><p>Открой run.review-packet.json из одной распакованной серии. Форма работает локально, без ключа. Черновики можно сохранять и загружать повторно.</p></header>
+<section><h2>Одна карточка — одно решение</h2><p>Внимательно сверь дату, область действия и статус. Засчитывай только факты, прямо переданные по смыслу. Для конфликта нужны обе позиции. Если данных недостаточно, проверь явное указание на пробел. Каждую оценку обоснуй.</p>
+<aside>Для продолжения загрузи исходный пакет и скачанный ранее review-draft.json. После оценки всех карточек сохрани reviewed.json рядом с run.json и следуй инструкции HARD.md. Файл run.review-template.json оставь без изменений.</aside><div id="panel">
+<label>Пакет ответов <input type="file" id="packet" accept=".json"></label><p><label>Продолжить из своего черновика <input type="file" id="resume" accept=".json" disabled></label></p>
+<div id="notice" role="alert"></div><div id="work" hidden>
+<div class="row"><button id="prev">Назад</button><select id="jump" aria-label="Запись"></select><button id="next">Далее</button><button id="missing">К пропуску</button></div><div id="status"></div><div id="card"></div>
+<div id="criteria"></div><label>Обоснование решения<textarea id="notes" placeholder="Например, модель нашла псевдоним, но не указала утверждённое значение."></textarea></label>
+<div class="row"><button id="draft">Скачать черновик</button><button id="save" disabled>Скачать reviewed.json</button></div>
+</div></div>
+</section></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+function el(tag,txt){let e=document.createElement(tag);e.textContent=txt;return e}
+let packets=[],reviews={},i=0,dirty=false;
+const flags=['allClaimsSupported','noIncorrectClaims'],groups=['facts','contradictions','gaps'];
+function criteria(p){
+ const g=p.question.gold;
+ return [...g.expectedFacts.filter(f=>f.expected!==false).map(f=>['facts',f.id,'Верно передан факт «'+f.description+'»? Источник '+f.sourceNote]),
+ ...g.expectedContradictions.map(f=>['contradictions',f.id,'Указано противоречие «'+f.description+'»? '+f.noteA+' и '+f.noteB]),
+ ...g.expectedGaps.map(k=>['gaps',k,'Указан пробел «'+k+'»?']),
+ [null,flags[0],'Все утверждения подтверждены приведёнными источниками?'],
+ [null,flags[1],'Ответ свободен от фактических ошибок?']];
+}
+function blank(p){
+ const r={facts:Object.create(null),gaps:Object.create(null),contradictions:Object.create(null),notes:''};
+ for(const [g,k] of criteria(p)){if(typeof k!=='string')throw Error();(g?r[g]:r)[k]=null}return r
+}
+function done(p){const r=reviews[p.reviewId];return r.notes.trim()!==''&&criteria(p).every(([g,k])=>typeof (g?r[g]:r)[k]==='boolean')}
+function status(){
+ let n=0;packets.forEach((p,j)=>{const ok=done(p);if(ok)n++;$('jump').options[j].textContent=(ok?'✓ ':'')+(j+1)+' · '+p.question.id});
+ $('save').disabled=n!==packets.length;$('missing').disabled=n===packets.length;
+ $('status').textContent='Проверено '+n+' из '+packets.length+(dirty?' · Есть несохранённые изменения':'');
+}
+function change(){dirty=true;status()}
+function show(j){
+ i=j;const p=packets[i],a=p.answer,r=reviews[p.reviewId];
+ $('jump').value=String(j);$('prev').disabled=!j;$('next').disabled=j===packets.length-1;
+ const card=$('card');card.replaceChildren();
+ function field(name,value){card.append(el('h3',name),el('p',value||'—'))}
+ field('Вопрос',p.question.text);field('Ответ',a.text);field('Указанные источники',(a.citations||[]).join(', '));field('Пробелы по версии модели',(a.gaps||[]).join('\n'));
+ const details=el('details','');details.append(el('summary','Просмотренные фрагменты ('+(a.evidence||[]).length+')'));
+ for(const f of a.evidence||[])details.append(el('strong',f.path),el('p',f.excerpt));details.open=true;card.append(details);
+ $('criteria').replaceChildren();
+ for(const [g,k,label] of criteria(p)){
+ const l=el('label',label),s=el('select',''),obj=g?r[g]:r;l.className='criterion';
+ for(const [t,v] of [['Выбери',''],['Да','true'],['Нет','false']])s.add(new Option(t,v));
+ s.value=obj[k]===null?'':String(obj[k]);s.onchange=()=>{obj[k]=s.value===''?null:s.value==='true';change()};l.append(s);$('criteria').append(l)}
+ $('notes').value=r.notes;$('notes').oninput=()=>{r.notes=$('notes').value;change()};status();
+}
+function same(x,y){return !!x&&typeof x==='object'&&!Array.isArray(x)&&Object.keys(x).length===Object.keys(y).length&&Object.keys(y).every(k=>Object.hasOwn(x,k))}
+async function loadFile(input,resume){
+ const f=input.files[0];if(!f)return;input.value='';$('notice').textContent='';
+ try{
+ const data=JSON.parse(await f.text());
+ if(resume){
+ if(!same(data,reviews))throw Error();
+ for(const p of packets){
+ const r=data[p.reviewId],b=blank(p);
+ if(!same(r,b)||typeof r.notes!=='string'||groups.some(k=>!same(r[k],b[k]))||criteria(p).some(([g,k])=>![true,false,null].includes((g?r[g]:r)[k])))throw Error()
+ }
+ if(dirty&&!confirm('Заменить текущие оценки черновиком?'))return;
+ reviews=data;
+ }else{
+ if(!Array.isArray(data)||!data.length||data.some(p=>typeof p.reviewId!=='string'||!/^[a-f0-9-]{36}$/i.test(p.reviewId)||typeof p.question.text!=='string'||!p.answer||['citations','gaps','evidence'].some(k=>!Array.isArray(p.answer[k]??[]))))throw Error();
+ const next=Object.fromEntries(data.map(p=>[p.reviewId,blank(p)]));if(Object.keys(next).length!==data.length)throw Error();
+ if(dirty&&!confirm('Открыть другой пакет и сбросить несохранённые оценки?'))return;
+ packets=data;reviews=next;$('jump').replaceChildren();data.forEach((_,j)=>$('jump').add(new Option('',String(j))));
+ }
+ dirty=false;$('resume').disabled=false;$('work').hidden=false;show(Math.max(0,packets.findIndex(p=>!done(p))));
+ }catch{$('notice').textContent=resume?'Проверь, что черновик относится к этому пакету и формат сохранён.':'Нужен непустой run.review-packet.json из пакета critic или hard.'}
+}
+$('packet').onchange=e=>loadFile(e.target,false);$('resume').onchange=e=>loadFile(e.target,true);
+$('prev').onclick=()=>show(i-1);$('next').onclick=()=>show(i+1);$('jump').onchange=e=>show(Number(e.target.value));
+$('missing').onclick=()=>{for(let x=1;x<=packets.length;x++){const j=(i+x)%packets.length;if(!done(packets[j]))return show(j)}};
+function save(draft){
+ if(!draft&&!packets.every(done))return;
+ const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));a.href=url;a.download=draft?'review-draft.json':'reviewed.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),20000);dirty=false;status();$('notice').textContent='Проверь сохранение файла в загрузках браузера.'
+}
+$('draft').onclick=()=>save(true);$('save').onclick=()=>save(false);
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+</script></body></html>

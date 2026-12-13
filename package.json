@@ -10,7 +10,9 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "check": "npm run typecheck && npm test",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "test:research-offline": "ts-node tests/offline/research.ts",
+    "benchmark:research": "ts-node experiments/research_benchmark.ts"
   },
   "keywords": [
     "obsidian",

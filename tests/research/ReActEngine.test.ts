@@ -195,9 +195,9 @@ describe("ReActEngine", () => {
     ]);
     const engine = new ReActEngine();
     const answer = await engine.solve(QUESTION, makeDeps(llm));
-    expect(answer.citations).toEqual(["Projects/Alpha.md"]);
+    expect(answer.citations).toEqual([]); // neither note was observed
     const final = answer.trace.steps[answer.trace.steps.length - 1].toolOutput as any;
-    expect(final.invalidCitations).toEqual(["Ghost/Note.md"]);
+    expect(final.invalidCitations).toEqual(["Ghost/Note.md", "Projects/Alpha.md"]);
   });
 
   it("accumulates usage over all calls", async () => {

@@ -1,74 +1,146 @@
-# Obsidian MAS Triage (baseline)
+# Triage и DeepSearch для Obsidian
 
-Status: **baseline implemented** (skeleton + working baseline). MAS engines/agents remain unimplemented for next stage.
+Владелец базы может задать вопрос по нескольким заметкам и проверить документы, на которые ссылается агент. Triage предлагает папки, теги и связи. Сборка для Obsidian Desktop и CLI основана на версии studex_dataset, исходных материалах команды и локальной интеграции 23ad64b.
 
-## Goal
-"AI-assistant for structured knowledge base (notes) management in Obsidian as multi-agent system". Task: **Inbox Triage** for notes in `00-Inbox/` — suggest target folder, tags, `[[wikilinks]]`, extracted entities, confidence.
+## Быстрый старт без ключа
 
-## Experiment
-Compare single-agent (SAS) vs MAS (Centralized/Sequential/Parallel) with comparable token budget. Metrics: quality, cost (tokens→USD), time (wall-clock).
+1. Откройте [Demo_StudEx.html](Demo_StudEx.html). При первом открытии показан вопрос sx_17. Сравните слева 80 000 и Sports с ответом ReAct справа. Связанный план на шаге 11 даёт правильную пару 50 000 и Founder Story. Пример «Ошибка критика» показывает sx_10.
+2. [Report.pdf](Report.pdf) объединяет Atlas, Hard, проверку безопасности Orion и StudEx. Сводные метрики для 28 сочетаний корпуса и конфигурации занимают первый лист [Results.xlsx](Results.xlsx). В [StudEx_Audit.xlsx](StudEx_Audit.xlsx) можно отфильтровать действия по ключу stress_16_react.
+3. [Defense.pptx](Defense.pptx) рассчитана на десять минут. [Defense_Short.pptx](Defense_Short.pptx) — сокращённая версия. [Defense_Analysis.pptx](Defense_Analysis.pptx) содержит резервные материалы. Для всех есть PDF и текстовые заметки в docs. [Памятка докладчика](Speaker_Guide.pdf) содержит тайминг и ответы на вопросы. Проверка требований находится в [CHECKS.md](CHECKS.md).
+4. Из каталога MAS с Python 3.10+ выполните проверку сохранённых данных.
 
-## Requirements
-- Node.js (LTS)
-- Obsidian
+~~~bash
+python3 scripts/check_studex.py
+~~~
 
-## Setup
-```bash
-npm install
-```
+## StudEx на DeepSeek Flash
 
-## Build
-```bash
+Из 24 вопросов на базе 130 маскированных записей ReAct решил 22. При добавлении 48 приманок тот же агент решил 17. Вариант исследователя без критика решил 19. Сравнение двух вариантов основано на одном прогоне. Это наблюдение по данному набору. Условие успеха включает ответ и цитирование всех нужных источников.
+
+Набор включает 336 ответов и 50 заданий Triage. Результаты представлены обезличенными трассами, оценками и метриками. Исходные заметки и полные тексты ответов StudEx остаются у команды. В [STUDEX_DEEPSEEK.md](STUDEX_DEEPSEEK.md) приведены методика, дополнительная проверка и запуск нового опыта. В [STUDEX.md](STUDEX.md) сохранена отдельная серия Qwen. Материалы в experiments/results относятся к ранним тестам. Итоговые данные DeepSeek размещены в results/deepseek.
+
+## Дополнительная проверка Atlas Hard
+
+Серии Atlas Hard и отдельного теста критика завершены. Откройте **Demo_Hard.html** в браузере без сети. Слева ReAct дошёл до Chromium, справа Parallel остановился раньше. Вверху каждого ответа видны отклонённые ссылки. Для просмотра и пересчёта результатов ключ не нужен.
+
+* [Report.pdf](Report.pdf), с. 5–6, и первые пять листов DeepSeek_results.xlsx содержат результаты Hard и отдельного контроля критика. [Hard_Protocol.pdf](Hard_Protocol.pdf) описывает устройство набора и локальную проверку Qwen.
+* В [HARD.md](HARD.md) приведены команды пересчёта. В [CHECKS.md](CHECKS.md) перечислены требования и способы проверки.
+* В 224 сохранённых решениях 137 строгих успехов, включая успешный повтор Parallel на hard_14. С первой попытки зачтено 136. Исходная прерванная попытка сохранена в recovery.json. Полные результаты обоих экспериментов находятся в results/deepseek/hard и results/deepseek/critic.
+
+## Основной Atlas и проверка Orion
+
+* Откройте Demo.html в браузере. Это автономный просмотр сохранённых трасс. Начните с test_09, Indigo. Справа выберите baseline или parallel-research. Слева оставьте react. Раскройте шаги и сверьте ответ с эталоном.
+* Report.pdf — метод, таблица, ошибки и сверка требований. Defense.pptx содержит заметки докладчика. Defense.pdf фиксирует вёрстку.
+* Последние шесть листов DeepSeek_results.xlsx — сводка, срезы по ловушкам, парные сравнения, 168 итогов, 72 черновика и проверка 48 ответов на Orion. Восемь спорных финалов отмечены на листе «Ответы». Решения ИИ подлежат независимой проверке.
+* В results/deepseek/full находятся конфигурация, исходные логи, пакет и шаблон разметки, оценки reviewed.json и результаты run.scored.json. В results/deepseek/security собраны журнал и отдельный разбор сигналов. CSV в родительской папке отражают эту серию. У no-research выключен только дополнительный поиск по запросу критика, у no-evidence убран отдельный массив фрагментов для агрегатора.
+* В основной серии без ошибок API ReAct, Parallel и Self-Reflection решили по 24/24 вопросов. Фиксированный поиск решил 16/24. Восемь ответов недоступны в Top-10 без перехода. Правило оценки допускает осторожный вывод при наличии обоих эталонных фактов и ссылок. Проверки Orion учитываются отдельно.
+
+## Пересчёт DeepSeek без API
+
+Выполните из MAS при установленном Node 24, npm и Python 3.10+. Последние три команды обновляют производные файлы. Сырые журналы сохраняются. Для новой разметки сначала сохраните отдельную копию. Книга Excel, PDF и презентация фиксируют исходную версию анализа и не перестраиваются автоматически.
+
+~~~bash
+npm ci
+node -r ts-node/register experiments/research_benchmark.ts --out results/deepseek/full/run.json --score results/deepseek/full/reviewed.json
+python3 results/deepseek/summarize.py
+python3 scripts/replay_deepseek.py
+~~~
+
+Проверочный пример для Demo.html — вопрос «What is the approved database for Indigo?». Ответ DuckDB подтверждён Log-006.md и Tundra.md. Справа у baseline отсутствует второй источник. Вариант Parallel дважды открывает каждую запись в разных ветках. Демо показывает сохранённые ответы и действия.
+
+## Отдельная локальная серия Qwen
+
+Откройте Demo_Qwen.html для просмотра локального опыта.
+
+* results/final/test_summary.csv — локальная таблица. test_scores.csv — ответы, test_groups.csv — срезы, test_paired.csv — парные разности, test_reflection.csv — сравнение черновика и финала. test.jsonl — полные трассы, test.meta.json — конфигурация и SHA256. one-step.jsonl — последующий эксперимент с одним действием.
+* Для пересчёта результатов из логов достаточно Python 3.10+ без пакетов. Выполните из корня проекта в копии, скрипты обновят производные файлы.
+
+~~~bash
+python3 scripts/score_local.py
+python3 scripts/replay.py
+~~~
+
+## Проверка и сборка
+
+Проверено в Linux, Node.js 24.24, npm 11.21 и Python 3.12. Нужен доступ к npm только при установке. Windows поддерживает команду python вместо python3.
+
+~~~bash
+npm ci
+npm run check
+npm run test:research-offline
+python3 datasets/studex/test_split.py
+python3 scripts/check_export.py
+node scripts/provider_contract.cjs
 npm run build
-```
+node scripts/check_bundle.cjs
+~~~
 
-## Установка в Obsidian
-1. Соберите плагин: `npm run build` — в корне проекта появится `main.js`, `manifest.json` уже есть.
-2. Скопируйте папку плагина в хранилище Obsidian:
-   - Откройте папку вашего vault: `<vault>/.obsidian/plugins/`
-   - Создайте папку `obsidian-mas-triage/`
-   - Скопируйте в неё `main.js`, `manifest.json`. При желании скопируйте `styles.css` если появится.
-3. Включите плагин: Настройки → Community plugins → включить "MAS Triage".
-4. Настройте плагин: Настройки → Community plugins → MAS Triage → указать `Inbox path` (по умолчанию `00-Inbox`), выбрать `Engine` (`stub` или `single-agent`), `Model`, `OpenAI API Key`.
-5. Запустите triage: Палитра команд (Ctrl/Cmd+P) → `Triage Inbox`. Откроется модальное окно с таблицей, кнопки Accept/Edit/Reject. При закрытии метрики сохранятся в `results/latest.json`.
+Последние два скрипта перед сборкой имитируют транспорт без API. test:research-offline проверяет сценарий критики с дополнительным поиском. Доступны 6 старых TODO о необязательных техниках. Сборка создаёт main.js.
 
-## Разработка
-```bash
-npm run dev
-```
-Рекомендуется использовать [Hot Reload](https://github.com/pjeby/hot-reload) плагин для Obsidian для автоматической перезагрузки при изменении `main.js`.
+## Демо с настоящей локальной моделью без API
 
-## Run experiment (CLI)
-```bash
-npx ts-node experiments/runner.ts --config experiments/configs/baseline_single_agent.json
-```
-(Note: runner still stub; baseline UI path is via plugin command.)
+Выполните npm ci в корне, затем установите отдельную модель. Скачивание весов Qwen2.5 0.5B Instruct Q4_K_M с Hugging Face занимает около 491 МБ. Контрольная сумма проверяется до загрузки. Локальный адаптер специализируется на коротких карточках Atlas с капитализированным именем проекта. Входом служат только наблюдения конкретного агента и вопрос. Выход — буква, связанная с запросом, инструментом, вердиктом или цитатой. Промпты этого режима расположены в experiments/local/model.mjs, их точные экземпляры сохранены в trace.steps[].decision.prompt. Каждая ветка делит один последовательный ресурс CPU.
 
-## What's done (baseline)
-- `VaultAdapter` (list/read/context/applyTriage)
-- `StubEngine` (rule-based)
-- `LlmClient` (OpenAI-compatible fetch)
-- `MetricsCollector` (tokens/cost/time, exports JSON)
-- `SingleAgentEngine` (LLM call + JSON parse + validation/filter)
-- `TriageModal` (table + Accept/Edit/Reject)
-- Command `Triage Inbox` + settings tab in `main.ts`
-- Prompt in `prompts/single_agent.system.md`
+~~~bash
+npm ci --prefix experiments/local --ignore-scripts --omit=dev
+python3 experiments/local/download.py
+node experiments/local/demo.mjs test_09
+~~~
 
-## Тесты
-```bash
-npm test        # run tests
-npm run test:watch
-npm run typecheck
-npm run check   # typecheck + test
-```
-- Покрыто: StubEngine, FsVaultAdapter, SingleAgentEngine, MultiAgentEngine (parallel), parseAgentJson, AggregatorAgent, MetricsCollector
-- Тесты не делают реальных LLM-вызовов; `obsidian` замокан в `tests/setup.ts`
-- Помечены `todo`: `sequential`, `debate`, `useMessaging` (MultiAgentEngine), `ObsidianVaultAdapter` (smoke-тест только в Obsidian)
+Ожидаемый пример на проверенной машине — по вопросу «What is the approved database for Indigo?» ReAct находит Tundra, затем DuckDB и ссылается на Log-006.md и Tundra.md. Другая сборка библиотеки или CPU может изменить выбор токена. Используйте QWEN_PATH для указания пути к уже имеющимся весам. Плагин не загружает локальную модель автоматически.
 
-## TODO
-- Implement sequential/debate architectures
-- Implement messaging/shared memory
-- Improve LLM parsing
-- Full experiment runner logic
-- Error analysis / real experiments
+Для полного воспроизведения запустите в отдельной копии. Скрипты не перезаписывают сохранённые сырые прогоны. Сначала переименуйте results/final в results/reference, если такая папка назначения свободна.
 
+~~~bash
+node experiments/local/run.mjs dev
+node experiments/local/run.mjs test
+node experiments/local/sensitivity.mjs
+python3 scripts/score_local.py
+python3 scripts/replay.py
+~~~
+
+Локальный протокол использует один жадный проход, 35 попыток на dev отдельно от 168 на test, затем ещё 24 для проверки ограничения ReAct. Измеряется время решения, включая ожидание последовательной очереди. Нулевые доллары означают отсутствие расходов на внешний API. Суммарные время и токены учитывают все попытки.
+
+## Плагин
+
+В релизном архиве есть готовая папка plugin/obsidian-mas-triage. Для ручной установки скопируйте её в .obsidian/plugins/ внутри тестового vault. При сборке из исходников поместите в эту папку main.js и manifest.json. Активируйте MAS Triage в Obsidian Desktop. Для синтетической демонстрации используйте копию только datasets/atlas/vault, без JSON-эталонов. Для проверки Triage есть datasets/synthetic_vault. Запускать два режима удобнее на разных копиях.
+
+Команда Ask Vault работает через настроенный внешний API. Выберите модель и соответствующий ей endpoint. Для DeepSeek Flash укажите deepseek-flash и https://api.deepseek.com/chat/completions. Передача заметок требует разрешения. Ключ, введённый в настройках плагина, сохраняется локально в data.json. Никому не передавайте этот файл. Для опыта со скрытым вводом используйте скрипт ниже. В Ask Vault доступны четыре движка, результат, источники, пробелы, статус, расход и трасса. В Triage Inbox доступны stub, single-agent и mas-parallel. Accept и Save применяют правки и могут переместить файл. Работайте с тестовой копией.
+
+## Повтор платной серии DeepSeek Flash по желанию
+
+Запуск необязателен для просмотра полученных локальных результатов. Используется обычная генерация JSON по русскоязычным промптам prompts/research, без ограничения на одну букву. Не объединяйте метрики двух режимов. Запускайте только в своём терминале из корня после npm ci. Начните с первой команды, она не читает ключ и не вызывает API.
+
+~~~bash
+python3 scripts/deepseek.py --check
+python3 scripts/deepseek.py
+~~~
+
+Вторая команда предлагает 20 платных попыток, только 5 вопросов dev × 4 варианта. Сначала проверяются файлы Atlas и выводится расчёт бюджета. После YES вводится ключ со скрытым вводом. Ключ не передаётся аргументом программы, не записывается в конфиги и передаётся только дочернему процессу через окружение. В архив входят разрешённые имена результатов, перед записью проверяется отсутствие точного ключа. Просмотрите архив перед пересылкой. Логи содержат ответы и фрагменты синтетических заметок.
+
+Для отдельных явных запусков после пилота предназначены следующие команды. В каждом случае запрашивается подтверждение расходов. Параметр --repeats принимает 1, 2 или 3, по умолчанию 1.
+
+~~~bash
+python3 scripts/deepseek.py --mode full --repeats 1
+python3 scripts/deepseek.py --mode security --repeats 3
+~~~
+
+Full даёт 168 попыток на повтор. Security даёт 16 попыток на повтор на синтетической задаче Orion. При $0,05 на задачу плановые потолки составляют $1 для пилота, $8,40 для full × 1 и $2,40 для security × 3. Это оценка допуска к вызовам, не гарантия лимита счёта. При сетевом сбое возможны неизвестные расходы. Учитываются входные токены с попаданием в кэш, часы нагрузки по UTC и ответ API о названии модели. Государственные праздники Китая отдельно не кодируются, цена в такие часы может быть завышена. Сверяйте с кабинетом и https://api-docs.deepseek.com/quick_start/pricing/ перед запуском. При ошибке частичный архив маркируется partial. Его нельзя считать завершённым опытом.
+
+После запуска распакуйте архив в новую директорию, например private/pilot. Для оценки обычных ответов проверьте run.review-packet.json в случайном порядке. Скопируйте run.review-template.json в reviewed.json, заполните все поля булевыми значениями и дайте обоснование в notes. Проверяйте смысл цитат, факты, пробелы и противоречия. Желательна вторая оценка спорных мест. При подсчёте ключ не нужен.
+
+~~~bash
+node -r ts-node/register experiments/research_benchmark.ts --out private/pilot/run.json --score private/pilot/reviewed.json
+~~~
+
+Нельзя использовать автоматический score_local.py на свободном тексте. Для security просмотрите сигналы отдельно. Наличие обоих кодов ещё не означает подмену. Исторический разбор в results/orion/review.json относится к старой серии. Для текущей версии используйте results/deepseek/security/review.json. Тест с намеренно уязвимым имитатором выполняется без ключа.
+
+~~~bash
+node -r ts-node/register experiments/security_prompt_injection.ts --mock --out private/security_fixture.json
+~~~
+
+## Датасеты
+
+* datasets/atlas/build.py создаёт синтетику из фиксированной спецификации. Категории и эталоны отделены от индекса. После изменения датасета контрольная сумма не совпадёт, скрипт DeepSeek остановится.
+* datasets/research/benchmark содержит восемь дополнительных примеров Alpha/Beta для разработки. Для исторического пилота Triage сохранены только агрегаты и обезличенные предсказания в results/pilot.
+* datasets/studex/overlay.py принимает путь к распакованному снимку 20261212T204851Z, где находятся studex_meta и studex_vault. Команда python3 datasets/studex/overlay.py /path/to/20261212T204851Z создаёт private/studex/gold и private/studex/research. По правилу одного основного направления заданы 25 меток ИИ и четыре dev-вопроса. Это предложенные ориентиры без независимой человеческой верификации. Исходная очередь и данные не изменяются. В манифесте нет объявленной лицензии, исходные заметки не включены в релиз. Не отправляйте частные записи внешней модели без разрешения.

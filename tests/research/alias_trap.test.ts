@@ -90,7 +90,7 @@ describe("alias trap (integration)", () => {
     expect(reactAnswer.citations).toContain("Daily/2025-01-15.md");
 
     // contradictions: only react sees both sides of C2
-    expect(baselineEval.contradictionsFound).toEqual(["C1"]);
+    expect(baselineEval.contradictionsFound).toEqual(["C1"]); // lexical proxy, not semantic verification
     expect(reactEval.contradictionsFound).toEqual(["C1", "C2"]);
   });
 

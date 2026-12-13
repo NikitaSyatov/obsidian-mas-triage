@@ -28,7 +28,7 @@ describe("aggregate metrics", () => {
     expect(res.folderAcc.mean).toBeCloseTo(2 / 3);
   });
 
-  it("excludes failed from means but counts failed", () => {
+  it("excludes failed from quality means but includes failed cost", () => {
     const res = aggregate([
       { quality: { folderCorrect: true, tagsPrecision: 1, tagsRecall: 1, linksPrecision: 1, linksRecall: 1 }, costUsd: 0.1, wallClockMs: 10, failed: false },
       { quality: { folderCorrect: false, tagsPrecision: 0, tagsRecall: 0, linksPrecision: 0, linksRecall: 0 }, costUsd: 999, wallClockMs: 999, failed: true },
@@ -36,7 +36,7 @@ describe("aggregate metrics", () => {
     expect(res.n).toBe(2);
     expect(res.failed).toBe(1);
     expect(res.folderAcc.mean).toBe(1);
-    expect(res.costUsd.mean).toBe(0.1);
+    expect(res.costUsd.mean).toBeCloseTo(499.55);
   });
 
   it("all failed", () => {

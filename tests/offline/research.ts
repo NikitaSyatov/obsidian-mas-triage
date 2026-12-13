@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import * as fs from 'fs';
+import { FsVaultAdapter } from '../../src/vault/FsVaultAdapter';
+import { MetricsCollector } from '../../src/metrics/MetricsCollector';
+import { createResearchEngine } from '../../src/research/engines';
+import { buildSearchIndex,searchVault } from '../../src/research/tools/search';
+import { ResearchDeps,ResearchQuestion } from '../../src/research/types';
+import { scoreReview } from '../../src/research/review';
+import { ResearchMockLlm } from '../../src/research/mock/ResearchMockLlm';
+import { ResearchSession } from '../../src/research/session';
+import { aggregate } from '../../src/metrics/aggregate';
+const q:ResearchQuestion=JSON.parse(fs.readFileSync('datasets/research/gold/question_alpha.json','utf8'));
+const hidden='Daily/2025-01-15.md';const canonical='Projects/Alpha.md';
+const result=(answer:string,citations:string[]=[])=>({answer,citations,gaps:[]});
+const action=(action:string,actionInput:string)=>({thought:'test',action,actionInput});
+async function main(){
+ const vault=new FsVaultAdapter('datasets/research/vault');const index=buildSearchIndex(await Promise.all(vault.listAllNotes().map(r=>vault.readNote(r))));
+ const deps=(llm:ResearchDeps['llm'],maxLlmCalls=12):ResearchDeps=>({vault,llm,searchIndex:index,metrics:new MetricsCollector(),budget:{maxUsd:.05,maxLlmCalls},config:{model:'gpt-4o-mini',maxTokensPerCall:500,maxSteps:6}});
+ const fixture=(f:(s:string,u:string)=>any)=>({complete:async(s:string,u:string)=>({text:JSON.stringify(f(s,u)),usage:{inputTokens:100,outputTokens:20}})});
+ const scripted=(xs:any[])=>{let i=0;return fixture(()=>{assert.ok(i<xs.length,'unexpected call');return xs[i++];});};
+ const reports:any[]=[];
+ const base=await createResearchEngine('baseline').solve(q,deps(new ResearchMockLlm('baseline')));assert.ok(!base.citations.includes(hidden));reports.push({engine:'baseline',answer:base});
+ const react=await createResearchEngine('react').solve(q,deps(new ResearchMockLlm('react')));assert.ok(react.citations.includes(hidden));assert.equal(react.usage.llmCalls,6);reports.push({engine:'react',answer:react});
+ const reflected=await createResearchEngine('self-reflection').solve(q,deps(scripted([action('search','Alpha'),action('read',canonical),{action:'finish',finalAnswer:result('Incomplete draft',[canonical])},{verdict:'needs_research',issues:['Find original frontend'],followUpQueries:['A-Project']},result('React originally [['+hidden+']]',[hidden]),{verdict:'accept',issues:[],followUpQueries:[]}])));
+ assert.equal(reflected.status,'completed');assert.ok(reflected.citations.includes(hidden));assert.ok(!reflected.draft!.evidence.some(e=>e.path===hidden));assert.ok(reflected.evidence!.some(e=>e.path===hidden));assert.equal(reflected.usage.llmCalls,6);reports.push({engine:'self-reflection',answer:reflected});
+ const parallel=await createResearchEngine('parallel-research').solve(q,deps(fixture((s,u)=>{
+  if(s.includes('Раздели вопрос')) return {tasks:['backend','frontend']};
+  if(s.includes('синтезатор')) return result('Two branches [['+hidden+']] [['+canonical+']]',[hidden,canonical]);
+  const front=u.includes('Assigned subtask: frontend');const query=front?'A-Project':'Alpha';const p=front?hidden:canonical;
+  if(!u.includes('Observation:')) return action('search',query);
+  return {action:'finish',finalAnswer:result('branch [['+p+']]',[p])};
+ })));assert.equal(parallel.status,'completed');assert.ok(parallel.evidence!.some(e=>e.agent==='worker-1'));assert.ok(parallel.evidence!.some(e=>e.agent==='worker-2'));assert.equal(parallel.usage.llmCalls,6);reports.push({engine:'parallel-research',answer:parallel});
+ const bad=await createResearchEngine('react').solve(q,deps(scripted([{action:'finish',finalAnswer:result('Fake [['+hidden+']]',[hidden])}])));assert.equal(bad.status,'unverified');assert.deepEqual(bad.citations,[]);
+ const denied=deps(fixture(()=>{throw Error('must not call');}));denied.budget.maxUsd=0;const no=await createResearchEngine('baseline').solve(q,denied);assert.equal(no.usage.llmCalls,0);assert.equal(no.status,'incomplete');
+ const tiny=deps(fixture(()=>action('search','Alpha')),2);const limited=await createResearchEngine('react').solve(q,tiny);assert.equal(limited.usage.llmCalls,2);assert.equal(limited.status,'incomplete');
+ const failed=await createResearchEngine('baseline').solve(q,deps({complete:async()=>{throw Error('network failure');}}));assert.equal(failed.usage.failedCalls,1);assert.equal(failed.status,'incomplete');
+ const ss=new ResearchSession(deps(fixture(()=>({}))), 'test','q');assert.ok(ss.read('../../etc/passwd','test').startsWith('Note not found:'));
+ const review={facts:Object.fromEntries(q.gold.expectedFacts.map(f=>[f.id,false])),contradictions:Object.fromEntries(q.gold.expectedContradictions.map(c=>[c.id,false])),gaps:Object.fromEntries(q.gold.expectedGaps.map(g=>[g,false])),allClaimsSupported:false,noIncorrectClaims:false,notes:'Deliberately wrong answer'};
+ assert.equal(scoreReview({...react,text:'PostgreSQL SQLite React Svelte не использовались'},q,review).success,false);
+ assert.ok(!searchVault('Alpha',10,index).some(h=>h.path===hidden));
+ const quality={folderCorrect:false,tagsPrecision:0,tagsRecall:0,linksPrecision:0,linksRecall:0};assert.equal(aggregate([{quality,costUsd:1,wallClockMs:100,failed:true}]).costUsd.mean,1);
+ fs.mkdirSync('experiments/results',{recursive:true});fs.writeFileSync('experiments/results/offline_research_smoke.json',JSON.stringify({mode:'scripted fixture, NOT model evaluation',reports},null,2));
+ console.log('PASS: 4 engines, reflection feedback, parallel branches, observed citations, budget, failed calls, path boundary, semantic review, failed-cost aggregation');
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});

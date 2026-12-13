@@ -1,0 +1,127 @@
+{
+  "2": [
+    "Operations",
+    1,
+    "none"
+  ],
+  "6": [
+    "Campaigns",
+    5,
+    "none"
+  ],
+  "7": [
+    "Campaigns",
+    5,
+    "none"
+  ],
+  "8": [
+    "Infrastructure",
+    15,
+    "ambiguous_name"
+  ],
+  "9": [
+    "Coffee-China",
+    17,
+    "mixed_topics"
+  ],
+  "24": [
+    "Infrastructure",
+    23,
+    "mixed_topics"
+  ],
+  "29": [
+    "Operations",
+    101,
+    "near_duplicate"
+  ],
+  "33": [
+    "Infrastructure",
+    101,
+    "same_day"
+  ],
+  "36": [
+    "Operations",
+    121,
+    "near_duplicate"
+  ],
+  "40": [
+    "Agents-Infra",
+    97,
+    "previous_day"
+  ],
+  "41": [
+    "Operations",
+    55,
+    "previous_day"
+  ],
+  "42": [
+    "Operations",
+    38,
+    "adjacent_date"
+  ],
+  "50": [
+    "Operations",
+    14,
+    "mixed_topics"
+  ],
+  "56": [
+    "Operations",
+    86,
+    "same_day"
+  ],
+  "57": [
+    "Operations",
+    19,
+    "same_day"
+  ],
+  "58": [
+    "Agents-Infra",
+    70,
+    "previous_day"
+  ],
+  "59": [
+    "Operations",
+    107,
+    "previous_day"
+  ],
+  "67": [
+    "Coffee-China",
+    112,
+    "same_day"
+  ],
+  "69": [
+    "Agents-Infra",
+    123,
+    "previous_day"
+  ],
+  "72": [
+    "Operations",
+    84,
+    "same_day"
+  ],
+  "77": [
+    "Operations",
+    14,
+    "mixed_topics"
+  ],
+  "80": [
+    "Operations",
+    95,
+    "same_day"
+  ],
+  "102": [
+    "Infrastructure",
+    14,
+    "mixed_topics"
+  ],
+  "106": [
+    "Operations",
+    55,
+    "same_day"
+  ],
+  "118": [
+    "Coffee-China",
+    109,
+    "same_day"
+  ]
+}

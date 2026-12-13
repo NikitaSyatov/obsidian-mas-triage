@@ -1,0 +1,16 @@
+{
+ "maxLlmCalls":12,"maxUsd":0.05,"maxInputTokens":60000,"maxOutputTokens":12000,
+ "maxTokensPerCall":1200,"maxSteps":12,"maxWallClockMs":120000,
+ "draftCalls":7,"maxReflectionIterations":2,"reflectionEnabled":true,
+ "allowFollowUpSearch":true,"shareEvidence":true,"saveIntermediateAnswers":true,
+ "repeats":1,
+ "variants":{
+  "baseline":{"engine":"baseline"},
+  "react":{"engine":"react"},
+  "parallel-research":{"engine":"parallel-research"},
+  "self-reflection":{"engine":"self-reflection"},
+  "no-reflection":{"engine":"self-reflection","reflectionEnabled":false},
+  "no-research":{"engine":"self-reflection","allowFollowUpSearch":false},
+  "no-evidence":{"engine":"parallel-research","shareEvidence":false}
+ }
+}

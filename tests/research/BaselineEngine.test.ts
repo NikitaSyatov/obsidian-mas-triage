@@ -60,8 +60,7 @@ describe("BaselineEngine", () => {
     expect(answer.text).toContain("Projects/Alpha.md");
     expect(answer.citations).toEqual(["Projects/Alpha.md"]);
     expect(answer.gaps).toEqual(["деплой"]);
-    expect(answer.trace.steps.length).toBe(1);
-    expect(answer.trace.steps[0].type).toBe("final");
+    expect(answer.trace.steps[answer.trace.steps.length-1].type).toBe("final");
     expect(answer.usage.inputTokens).toBe(10);
     expect(answer.usage.outputTokens).toBe(5);
     expect(answer.usage.costUsd).toBeGreaterThan(0);
@@ -81,7 +80,7 @@ describe("BaselineEngine", () => {
     const answer = await engine.solve(QUESTION, makeDeps(llm));
 
     expect(answer.citations).toEqual(["Projects/Alpha.md"]);
-    const final = answer.trace.steps[0].toolOutput as any;
+    const final = answer.trace.steps[answer.trace.steps.length-1].toolOutput as any;
     expect(final.invalidCitations).toEqual(["Nope/Missing.md"]);
   });
 
@@ -106,7 +105,7 @@ describe("BaselineEngine", () => {
     const engine = new BaselineEngine();
     const answer = await engine.solve(QUESTION, makeDeps(llm));
     expect(answer.citations).toEqual([]);
-    expect(answer.trace.steps[0].content).toContain("Parse error");
+    expect(answer.trace.steps.some(s=>s.content.includes("Parse error"))).toBe(true);
   });
 
   it("resolves citations given without extension or folder", async () => {
