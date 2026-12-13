@@ -1,15 +1,11 @@
-# Error Analysis
+# Ошибки на StudEx
 
-See full analysis in: `experiments/results/error_analysis_<timestamp>.md`
+В Demo_StudEx.html пример sx_17 показывает, что в десяти исходных результатах нет плана. Workflow принимает 80 000 и Sports из отдельной кампании. ReAct открывает план и находит 50 000 и Founder Story. Ещё один пример sx_10 показывает, как критик инициирует чрезмерно осторожный ответ о цене. В sx_16 все семь конфигураций на сложной версии не дают зачтённого ответа. Результат конкурса остался неподтверждённым, несмотря на заявления приманок.
 
-## Categories (summary)
-1. `wrong_folder_ambiguous` - Note could fit multiple folders
-2. `tag_hallucination` - Tag not in allowed list
-3. `link_false_positive` - Weak/incorrect link suggestion
-4. `link_missed` - Obvious link not found
-5. `parse_error` - Invalid JSON from LLM
-6. `coordination_overhead` - MAS used more tokens, similar result
-7. `low_confidence_fallback` - Low confidence led to rejection
+## Предыдущие наблюдения на синтетике
 
-Run results: see `experiments/results/summary_<timestamp>.md`
+В Demo.html выберите test_09. Сопоставьте шаги 6–8 Parallel с ReAct. Обе ветки выбрали DuckDB. Итоговый агрегатор отказался, хотя исходная информация была достаточной. Без дополнительного контекста у агрегатора именно этот ответ проходит. Общая парная разница мала.
 
+В test_11 поиск Cosmos принёс конечную запись о Lisbon, исследователь отказался, а критик принял отказ. В test_19 ReAct процитировал архивный Bergen при актуальном Vienna. Проверка существования ссылок не обнаруживает ошибку выбора версии.
+
+Из 24 ответов критик принял 24. Исправлений и регрессий нет. Поведение при правке проверяет tests/research/final.test.ts. Подробный разбор ограничений и безопасности находится в Report.pdf.
