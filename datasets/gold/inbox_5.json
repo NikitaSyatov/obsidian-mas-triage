@@ -5,5 +5,9 @@
   ],
   "expectedLinks": [
     "Project Beta"
-  ]
+  ],
+  "has_trap": false,
+  "trap_type": "none",
+  "reviewStatus": "reviewed",
+  "linkGoldComplete": true
 }

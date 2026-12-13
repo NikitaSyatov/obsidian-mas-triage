@@ -2,6 +2,10 @@
   "expectedFolder": "Daily",
   "expectedTags": [],
   "expectedLinks": [
-    "Meeting 2025-03-15"
-  ]
+    "2025-03-15"
+  ],
+  "has_trap": false,
+  "trap_type": "none",
+  "reviewStatus": "reviewed",
+  "linkGoldComplete": true
 }

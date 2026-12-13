@@ -1,0 +1,35 @@
+{
+  "id": "alpha_frontend",
+  "text": "Какой фронтенд был выбран для Alpha первоначально, а какой в финальном решении?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Originally chose React under alias A-Project",
+        "keyword": "React",
+        "sourceNote": "Daily/2025-01-15.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Final switched from React to Svelte",
+        "keyword": "Svelte",
+        "sourceNote": "Meetings/2025-06-01-Alpha-final.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [
+      {
+        "id": "C1",
+        "description": "React replaced by Svelte",
+        "noteA": "Daily/2025-01-15.md",
+        "noteB": "Meetings/2025-06-01-Alpha-final.md"
+      }
+    ],
+    "expectedGaps": []
+  },
+  "has_trap": true,
+  "trap_type": "alias",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

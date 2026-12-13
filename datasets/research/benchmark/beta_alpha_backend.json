@@ -1,0 +1,28 @@
+{
+  "id": "beta_alpha_backend",
+  "text": "Какой модуль Beta получает от другого проекта и какой бэкенд у этого проекта в финальном решении?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Beta depends on Alpha for auth",
+        "keyword": "auth",
+        "sourceNote": "Projects/Beta.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Alpha final backend SQLite",
+        "keyword": "SQLite",
+        "sourceNote": "Meetings/2025-06-01-Alpha-final.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "has_trap": true,
+  "trap_type": "bridge",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

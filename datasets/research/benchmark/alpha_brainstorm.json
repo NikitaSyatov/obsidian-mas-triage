@@ -1,0 +1,21 @@
+{
+  "id": "alpha_brainstorm",
+  "text": "Какие идеи обсуждались для Alpha и были ли они приняты как решения?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Brainstormed message queue, GraphQL and Rust; no decisions",
+        "keyword": "GraphQL",
+        "sourceNote": "Ideas/Alpha-ideas.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "has_trap": true,
+  "trap_type": "noise",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

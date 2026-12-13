@@ -1,0 +1,28 @@
+{
+  "id": "alpha_archive",
+  "text": "Какие технологии рассматривались для заброшенной версии Alpha v0 и какие утверждены в финальном решении актуальной версии?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Abandoned v0 considered MongoDB and Angular",
+        "keyword": "MongoDB",
+        "sourceNote": "Archive/Alpha-v0-archive.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Final current version SQLite and Svelte",
+        "keyword": "Svelte",
+        "sourceNote": "Meetings/2025-06-01-Alpha-final.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "has_trap": true,
+  "trap_type": "archive",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

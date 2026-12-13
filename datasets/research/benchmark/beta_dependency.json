@@ -1,0 +1,21 @@
+{
+  "id": "beta_dependency",
+  "text": "От какого проекта зависит Beta и для какого модуля?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Beta depends on Alpha for auth module",
+        "keyword": "auth",
+        "sourceNote": "Projects/Beta.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "has_trap": false,
+  "trap_type": "none",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alpha_backend",
+  "text": "Как изменилось решение по бэкенду Alpha от kickoff до MVP и почему?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Kickoff chose PostgreSQL",
+        "keyword": "PostgreSQL",
+        "sourceNote": "Meetings/2025-02-10-Alpha-kickoff.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Confirmed PostgreSQL March 20",
+        "keyword": "PostgreSQL",
+        "sourceNote": "Daily/2025-03-20.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Switched to SQLite for MVP because Postgres too heavy and needed quick shipping",
+        "keyword": "SQLite",
+        "sourceNote": "Daily/2025-05-01.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [
+      {
+        "id": "C1",
+        "description": "Later SQLite superseded PostgreSQL for MVP",
+        "noteA": "Daily/2025-03-20.md",
+        "noteB": "Daily/2025-05-01.md"
+      }
+    ],
+    "expectedGaps": []
+  },
+  "has_trap": true,
+  "trap_type": "superseded",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

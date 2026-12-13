@@ -1,0 +1,15 @@
+{
+  "id": "alpha_deploy",
+  "text": "Какой хостинг выбран для Alpha?",
+  "gold": {
+    "expectedFacts": [],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "В заметках нет принятого решения о хостинге или деплое"
+    ]
+  },
+  "has_trap": true,
+  "trap_type": "missing_answer",
+  "split": "dev",
+  "family_id": "alpha-beta"
+}

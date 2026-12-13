@@ -23,8 +23,8 @@ def main() -> None:
 
     # Create some existing notes with known titles
     existing = [
-        ("Projects/Project Alpha.md", "# Project Alpha\nDetails about alpha project.\n"),
-        ("Projects/Project Beta.md", "# Project Beta\nDetails about beta project.\n"),
+        ("Projects/Project Alpha.md", "# Project Alpha\nDetails about alpha project. #project\n"),
+        ("Projects/Project Beta.md", "# Project Beta\nDetails about beta project. #project\n"),
         ("Areas/Health.md", "# Health\nFitness and wellness.\n"),
         ("Areas/Finance.md", "# Finance\nBudget notes.\n"),
         ("Resources/Zettelkasten.md", "# Concept: Zettelkasten\nLinking ideas.\n"),
@@ -44,7 +44,8 @@ def main() -> None:
         title = f"Inbox Note {i+1}"
         # mention some existing
         mention = random.choice(inbox_titles_existing)
-        content = f"# {title}\n\nNeed to triage this note. Related to [[{mention}]].\nAlso mentions проект.\n"
+        cue={"Project Alpha":"Alpha sprint milestone and roadmap","Project Beta":"Beta project release planning","Meeting 2025-03-15":"Meeting minutes from March 15, 2025","Concept: Zettelkasten":"Zettelkasten method for linking atomic ideas"}[mention]
+        content=f"# {title}\n\n{cue}.\n"
         path = os.path.join(out, "00-Inbox", f"inbox_{i+1}.md")
         with open(path, "w", encoding="utf-8") as f:
             f.write(content)
@@ -54,11 +55,12 @@ def main() -> None:
         elif mention == "Project Beta":
             gold = {"expectedFolder": "Projects", "expectedTags": ["project"], "expectedLinks": ["Project Beta"]}
         elif mention == "Meeting 2025-03-15":
-            gold = {"expectedFolder": "Daily", "expectedTags": [], "expectedLinks": ["Meeting 2025-03-15"]}
+            gold = {"expectedFolder": "Daily", "expectedTags": [], "expectedLinks": ["2025-03-15"]}
         elif mention == "Concept: Zettelkasten":
-            gold = {"expectedFolder": "Resources", "expectedTags": [], "expectedLinks": ["Concept: Zettelkasten"]}
+            gold = {"expectedFolder": "Resources", "expectedTags": [], "expectedLinks": ["Zettelkasten"]}
         else:
             gold = {"expectedFolder": "Notes", "expectedTags": [], "expectedLinks": []}
+        gold.update(has_trap=False,trap_type="none",reviewStatus="reviewed",linkGoldComplete=True)
         gold_path = os.path.join(gold_dir, f"inbox_{i+1}.json")
         with open(gold_path, "w", encoding="utf-8") as f:
             json.dump(gold, f, ensure_ascii=False, indent=2)

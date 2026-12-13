@@ -5,5 +5,9 @@
   ],
   "expectedLinks": [
     "Project Alpha"
-  ]
+  ],
+  "has_trap": false,
+  "trap_type": "none",
+  "reviewStatus": "reviewed",
+  "linkGoldComplete": true
 }

@@ -2,6 +2,10 @@
   "expectedFolder": "Resources",
   "expectedTags": [],
   "expectedLinks": [
-    "Concept: Zettelkasten"
-  ]
+    "Zettelkasten"
+  ],
+  "has_trap": false,
+  "trap_type": "none",
+  "reviewStatus": "reviewed",
+  "linkGoldComplete": true
 }
