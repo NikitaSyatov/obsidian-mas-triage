@@ -1,2 +1,2 @@
 # Project Beta
-Details about beta project.
+Details about beta project. #project

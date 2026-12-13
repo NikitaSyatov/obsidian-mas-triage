@@ -1,0 +1,377 @@
+[
+  {
+    "id": 2,
+    "refFolder": "Operations",
+    "refLink": 1,
+    "candidates": [
+      26,
+      115,
+      13,
+      88,
+      10,
+      25,
+      19,
+      100
+    ]
+  },
+  {
+    "id": 6,
+    "refFolder": "Campaigns",
+    "refLink": 5,
+    "candidates": [
+      5,
+      25,
+      1,
+      89,
+      111,
+      10,
+      26,
+      100
+    ]
+  },
+  {
+    "id": 7,
+    "refFolder": "Campaigns",
+    "refLink": 5,
+    "candidates": [
+      3,
+      4,
+      5,
+      20,
+      22,
+      25,
+      83,
+      16
+    ]
+  },
+  {
+    "id": 8,
+    "refFolder": "Infrastructure",
+    "refLink": 15,
+    "candidates": [
+      68,
+      31,
+      14,
+      10,
+      3,
+      54,
+      38,
+      101
+    ]
+  },
+  {
+    "id": 9,
+    "refFolder": "Coffee-China",
+    "refLink": 17,
+    "candidates": [
+      93,
+      25,
+      126,
+      26,
+      44,
+      87,
+      119,
+      32
+    ]
+  },
+  {
+    "id": 24,
+    "refFolder": "Infrastructure",
+    "refLink": 23,
+    "candidates": [
+      23,
+      120,
+      78,
+      21,
+      127,
+      19,
+      103,
+      66
+    ]
+  },
+  {
+    "id": 29,
+    "refFolder": "Operations",
+    "refLink": 101,
+    "candidates": [
+      101,
+      74,
+      116,
+      53,
+      128,
+      70,
+      81,
+      49
+    ]
+  },
+  {
+    "id": 33,
+    "refFolder": "Infrastructure",
+    "refLink": 101,
+    "candidates": [
+      53,
+      128,
+      85,
+      110,
+      101,
+      124,
+      23,
+      44
+    ]
+  },
+  {
+    "id": 36,
+    "refFolder": "Operations",
+    "refLink": 121,
+    "candidates": [
+      52,
+      115,
+      55,
+      88,
+      79,
+      113,
+      121,
+      14
+    ]
+  },
+  {
+    "id": 40,
+    "refFolder": "Agents-Infra",
+    "refLink": 97,
+    "candidates": [
+      97,
+      38,
+      13,
+      61,
+      64,
+      83,
+      65,
+      70
+    ]
+  },
+  {
+    "id": 41,
+    "refFolder": "Operations",
+    "refLink": 55,
+    "candidates": [
+      116,
+      55,
+      125,
+      104,
+      74,
+      76,
+      115,
+      28
+    ]
+  },
+  {
+    "id": 42,
+    "refFolder": "Operations",
+    "refLink": 38,
+    "candidates": [
+      38,
+      46,
+      63,
+      117,
+      5,
+      129,
+      87,
+      31
+    ]
+  },
+  {
+    "id": 50,
+    "refFolder": "Operations",
+    "refLink": 14,
+    "candidates": [
+      46,
+      10,
+      38,
+      129,
+      66,
+      34,
+      63,
+      43
+    ]
+  },
+  {
+    "id": 56,
+    "refFolder": "Operations",
+    "refLink": 86,
+    "candidates": [
+      101,
+      68,
+      113,
+      62,
+      98,
+      107,
+      92,
+      37
+    ]
+  },
+  {
+    "id": 57,
+    "refFolder": "Operations",
+    "refLink": 19,
+    "candidates": [
+      54,
+      90,
+      114,
+      28,
+      37,
+      91,
+      95,
+      97
+    ]
+  },
+  {
+    "id": 58,
+    "refFolder": "Agents-Infra",
+    "refLink": 70,
+    "candidates": [
+      39,
+      94,
+      115,
+      20,
+      73,
+      66,
+      68,
+      70
+    ]
+  },
+  {
+    "id": 59,
+    "refFolder": "Operations",
+    "refLink": 107,
+    "candidates": [
+      125,
+      83,
+      65,
+      81,
+      74,
+      95,
+      62,
+      107
+    ]
+  },
+  {
+    "id": 67,
+    "refFolder": "Coffee-China",
+    "refLink": 112,
+    "candidates": [
+      28,
+      115,
+      37,
+      130,
+      89,
+      126,
+      54,
+      83
+    ]
+  },
+  {
+    "id": 69,
+    "refFolder": "Agents-Infra",
+    "refLink": 123,
+    "candidates": [
+      19,
+      129,
+      120,
+      78,
+      39,
+      75,
+      51,
+      63
+    ]
+  },
+  {
+    "id": 72,
+    "refFolder": "Operations",
+    "refLink": 84,
+    "candidates": [
+      47,
+      54,
+      26,
+      108,
+      93,
+      130,
+      127,
+      25
+    ]
+  },
+  {
+    "id": 77,
+    "refFolder": "Operations",
+    "refLink": 14,
+    "candidates": [
+      68,
+      49,
+      62,
+      65,
+      20,
+      113,
+      119,
+      73
+    ]
+  },
+  {
+    "id": 80,
+    "refFolder": "Operations",
+    "refLink": 95,
+    "candidates": [
+      104,
+      125,
+      65,
+      74,
+      79,
+      81,
+      62,
+      107
+    ]
+  },
+  {
+    "id": 102,
+    "refFolder": "Infrastructure",
+    "refLink": 14,
+    "candidates": [
+      11,
+      63,
+      84,
+      25,
+      51,
+      19,
+      43,
+      37
+    ]
+  },
+  {
+    "id": 106,
+    "refFolder": "Operations",
+    "refLink": 55,
+    "candidates": [
+      55,
+      89,
+      116,
+      126,
+      111,
+      74,
+      28,
+      12
+    ]
+  },
+  {
+    "id": 118,
+    "refFolder": "Coffee-China",
+    "refLink": 109,
+    "candidates": [
+      64,
+      62,
+      101,
+      37,
+      73,
+      87,
+      32,
+      113
+    ]
+  }
+]

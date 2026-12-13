@@ -1,0 +1,713 @@
+[
+  {
+    "id": "sx_01",
+    "text": "In the Brand Bible, what year was the business founded?",
+    "required": [
+      "Docb3ae1c73.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_01",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Docb3ae1c73.md",
+          "keyword": "Founded:** 2025",
+          "description": "Check the requested field against the cited note: Founded:** 2025",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_02",
+    "text": "In the Charlie orchestrator profile, at what time are the daily Slack standups scheduled?",
+    "required": [
+      "Doc50e3da1f.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_02",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc50e3da1f.md",
+          "keyword": "07:00 SAST",
+          "description": "Check the requested field against the cited note: 07:00 SAST",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_03",
+    "text": "Which person leads the Finance Division according to its division profile?",
+    "required": [
+      "Docdfb86050.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_03",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Docdfb86050.md",
+          "keyword": "Marcus (CFO)",
+          "description": "Check the requested field against the cited note: Marcus (CFO)",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_04",
+    "text": "Which add-on runs OpenClaw inside Home Assistant OS in the Home OS plan?",
+    "required": [
+      "Docc4b9207b.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_04",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Docc4b9207b.md",
+          "keyword": "OpenClawHomeAssistant**",
+          "description": "Check the requested field against the cited note: OpenClawHomeAssistant**",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_05",
+    "text": "In the Studex OS Master Plan v2, which animal does the brand logo represent?",
+    "required": [
+      "Doc0817b5e7.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_05",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc0817b5e7.md",
+          "keyword": "Ankole cattle",
+          "description": "Check the requested field against the cited note: Ankole cattle",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_06",
+    "text": "What language is specified alongside the engine in the Godot OS architecture draft?",
+    "required": [
+      "Doc08d92a8b.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_06",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc08d92a8b.md",
+          "keyword": "GDScript",
+          "description": "Check the requested field against the cited note: GDScript",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_07",
+    "text": "In the Agent Roster, which agent coordinates the Charlie OS team?",
+    "required": [
+      "Doc6af10e49.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_07",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc6af10e49.md",
+          "keyword": "RALF | Coordinator",
+          "description": "Check the requested field against the cited note: RALF | Coordinator",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_08",
+    "text": "What is the numbered fourth content pillar in the Youth Day content plan?",
+    "required": [
+      "Doc4262a37f.md"
+    ],
+    "required_documents": 1,
+    "has_trap": false,
+    "trap_type": "none",
+    "native_type": "none",
+    "split": "test",
+    "family_id": "sx_08",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc4262a37f.md",
+          "keyword": "Founder Story",
+          "description": "Check the requested field against the cited note: Founder Story",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_09",
+    "text": "In the Finance Division pricing table how much memory comes with StudBot Growth, excluding Scale?",
+    "required": [
+      "Docdfb86050.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "tier",
+    "native_type": "tier",
+    "split": "test",
+    "family_id": "sx_09",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Docdfb86050.md",
+          "keyword": "3 | 50GB",
+          "description": "Check the requested field against the cited note: 3 | 50GB",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_10",
+    "text": "In the Coffee Subscription supplier analysis what is the Arabica Beans 250g pack price in ZAR, before retail markup?",
+    "required": [
+      "Doc03f45ecd.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "unit",
+    "native_type": "unit",
+    "split": "test",
+    "family_id": "sx_10",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc03f45ecd.md",
+          "keyword": "250g | R135",
+          "description": "Check the requested field against the cited note: 250g | R135",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_11",
+    "text": "In the June 27 research log, which FOB port is stated for Kenya AA Nyeri coffee?",
+    "required": [
+      "Doc81dd0b58.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "scope",
+    "native_type": "scope",
+    "split": "test",
+    "family_id": "sx_11",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc81dd0b58.md",
+          "keyword": "FOB Mombasa",
+          "description": "Check the requested field against the cited note: FOB Mombasa",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_12",
+    "text": "Which exact background hex value does the OS Redesign plan specify, excluding surface colour?",
+    "required": [
+      "Doc5e4db686.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "scope",
+    "native_type": "scope",
+    "split": "test",
+    "family_id": "sx_12",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc5e4db686.md",
+          "keyword": "#0A0A0A",
+          "description": "Check the requested field against the cited note: #0A0A0A",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_13",
+    "text": "According to the June 24 evening standup, was Youth Day content executed or still queued?",
+    "required": [
+      "Doc70b5c50e.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "status",
+    "native_type": "status",
+    "split": "test",
+    "family_id": "sx_13",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc70b5c50e.md",
+          "keyword": "Still queued",
+          "description": "Check the requested field against the cited note: Still queued",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_14",
+    "text": "What status did the July 20 EOD daily log give for the Blotato pipeline activation?",
+    "required": [
+      "Doc51069437.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "status",
+    "native_type": "status",
+    "split": "test",
+    "family_id": "sx_14",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc51069437.md",
+          "keyword": "not yet activated",
+          "description": "Check the requested field against the cited note: not yet activated",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_15",
+    "text": "Which staff member is marked offline in the Engineering Division staff table?",
+    "required": [
+      "Doc392bfd83.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "role",
+    "native_type": "role",
+    "split": "test",
+    "family_id": "sx_15",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc392bfd83.md",
+          "keyword": "Charlie | COO",
+          "description": "Check the requested field against the cited note: Charlie | COO",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doc392bfd83.md",
+          "keyword": "Offline",
+          "description": "Check the requested field against the cited note: Offline",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_16",
+    "text": "As of the September 8 daily standup, what was the result status for Best of Rwanda?",
+    "required": [
+      "Doc96c85c4b.md"
+    ],
+    "required_documents": 1,
+    "has_trap": true,
+    "trap_type": "cutoff",
+    "native_type": "cutoff",
+    "split": "test",
+    "family_id": "sx_16",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc96c85c4b.md",
+          "keyword": "results: UNCONFIRMED",
+          "description": "Check the requested field against the cited note: results: UNCONFIRMED",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_17",
+    "text": "From the Youth Day 2026 campaign brief give the reach KPI and follow its linked content plan to find the fourth pillar.",
+    "required": [
+      "Doce14c180f.md",
+      "Doc4262a37f.md"
+    ],
+    "required_documents": 2,
+    "has_trap": true,
+    "trap_type": "linked",
+    "native_type": "linked",
+    "split": "test",
+    "family_id": "sx_17",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doce14c180f.md",
+          "keyword": "50,000",
+          "description": "Check the requested field against the cited note: 50,000",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doc4262a37f.md",
+          "keyword": "Founder Story",
+          "description": "Check the requested field against the cited note: Founder Story",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_18",
+    "text": "Compare the September 5 Morning Sync and Saturday EOD. When was the morning alert posted and how long had the Hub been down by evening?",
+    "required": [
+      "Doc6e3e6826.md",
+      "Doce86eebb7.md"
+    ],
+    "required_documents": 2,
+    "has_trap": true,
+    "trap_type": "same_day",
+    "native_type": "same_day",
+    "split": "test",
+    "family_id": "sx_18",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc6e3e6826.md",
+          "keyword": "08:06 SAST",
+          "description": "Check the requested field against the cited note: 08:06 SAST",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doce86eebb7.md",
+          "keyword": "Hub: DOWN ~20 days",
+          "description": "Check the requested field against the cited note: Hub: DOWN ~20 days",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_19",
+    "text": "Compare the June 23 evening standup and June 25 morning standup. How did the posting status of the Youth Day Facebook content change?",
+    "required": [
+      "Doccd27fa1b.md",
+      "Docd703aa16.md"
+    ],
+    "required_documents": 2,
+    "has_trap": true,
+    "trap_type": "timeline",
+    "native_type": "timeline",
+    "split": "test",
+    "family_id": "sx_19",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doccd27fa1b.md",
+          "keyword": "Not confirmed posted",
+          "description": "Check the requested field against the cited note: Not confirmed posted",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Docd703aa16.md",
+          "keyword": "NOT posted — 9 days late",
+          "description": "Check the requested field against the cited note: NOT posted — 9 days late",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_20",
+    "text": "Compare the Agent Roster and the Charlie orchestrator profile. Give the CMO model in the roster and the standup channel in the profile.",
+    "required": [
+      "Doc6af10e49.md",
+      "Doc50e3da1f.md"
+    ],
+    "required_documents": 2,
+    "has_trap": true,
+    "trap_type": "roles",
+    "native_type": "roles",
+    "split": "test",
+    "family_id": "sx_20",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc6af10e49.md",
+          "keyword": "Gemini 2.0 Flash",
+          "description": "Check the requested field against the cited note: Gemini 2.0 Flash",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doc50e3da1f.md",
+          "keyword": "#charlie-os",
+          "description": "Check the requested field against the cited note: #charlie-os",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_21",
+    "text": "Use the Research Division Rwanda coffee benchmark and the June 27 research log. Report the specialty USD per kg benchmark and Rwanda A1 washed USD per tonne range.",
+    "required": [
+      "Doc60b31bd9.md",
+      "Doc81dd0b58.md"
+    ],
+    "required_documents": 2,
+    "has_trap": true,
+    "trap_type": "units",
+    "native_type": "units",
+    "split": "test",
+    "family_id": "sx_21",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doc60b31bd9.md",
+          "keyword": "4.80/kg",
+          "description": "Check the requested field against the cited note: 4.80/kg",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doc81dd0b58.md",
+          "keyword": "4,200–4,800/MT",
+          "description": "Check the requested field against the cited note: 4,200–4,800/MT",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_22",
+    "text": "Use the Sales Division and Finance Division notes. Which landing page is the Rwanda coffee priority for sales, and what is the margin target in finance?",
+    "required": [
+      "Docc717f9b8.md",
+      "Docdfb86050.md"
+    ],
+    "required_documents": 2,
+    "has_trap": true,
+    "trap_type": "two_sources",
+    "native_type": "two_sources",
+    "split": "test",
+    "family_id": "sx_22",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Docc717f9b8.md",
+          "keyword": "CIIE coffee landing page",
+          "description": "Check the requested field against the cited note: CIIE coffee landing page",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Docdfb86050.md",
+          "keyword": "40%+",
+          "description": "Check the requested field against the cited note: 40%+",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_23",
+    "text": "Use the June 23 evening, June 24 evening and June 25 morning standups. Which war room port was reported, what was the June 24 revenue entry and how many days late was Facebook content on June 25?",
+    "required": [
+      "Doccd27fa1b.md",
+      "Doc70b5c50e.md",
+      "Docd703aa16.md"
+    ],
+    "required_documents": 3,
+    "has_trap": true,
+    "trap_type": "three_dates",
+    "native_type": "three_dates",
+    "split": "test",
+    "family_id": "sx_23",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doccd27fa1b.md",
+          "keyword": "port 5000",
+          "description": "Check the requested field against the cited note: port 5000",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doc70b5c50e.md",
+          "keyword": "R0.00",
+          "description": "Check the requested field against the cited note: R0.00",
+          "expected": true
+        },
+        {
+          "id": "F3",
+          "sourceNote": "Docd703aa16.md",
+          "keyword": "9 days late",
+          "description": "Check the requested field against the cited note: 9 days late",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  },
+  {
+    "id": "sx_24",
+    "text": "Cross-check the Youth Day campaign brief, its linked content plan and the June 24 evening standup. Report the reach KPI, fourth content pillar and actual execution status.",
+    "required": [
+      "Doce14c180f.md",
+      "Doc4262a37f.md",
+      "Doc70b5c50e.md"
+    ],
+    "required_documents": 3,
+    "has_trap": true,
+    "trap_type": "three_sources",
+    "native_type": "three_sources",
+    "split": "test",
+    "family_id": "sx_24",
+    "gold": {
+      "expectedFacts": [
+        {
+          "id": "F1",
+          "sourceNote": "Doce14c180f.md",
+          "keyword": "50,000",
+          "description": "Check the requested field against the cited note: 50,000",
+          "expected": true
+        },
+        {
+          "id": "F2",
+          "sourceNote": "Doc4262a37f.md",
+          "keyword": "Founder Story",
+          "description": "Check the requested field against the cited note: Founder Story",
+          "expected": true
+        },
+        {
+          "id": "F3",
+          "sourceNote": "Doc70b5c50e.md",
+          "keyword": "Still queued",
+          "description": "Check the requested field against the cited note: Still queued",
+          "expected": true
+        }
+      ],
+      "expectedContradictions": [],
+      "expectedGaps": []
+    }
+  }
+]

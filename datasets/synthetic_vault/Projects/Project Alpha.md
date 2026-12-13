@@ -1,2 +1,2 @@
 # Project Alpha
-Details about alpha project.
+Details about alpha project. #project
