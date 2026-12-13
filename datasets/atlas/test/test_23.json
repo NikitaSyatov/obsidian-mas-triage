@@ -1,0 +1,18 @@
+{
+  "id": "test_23",
+  "text": "What is the approved language for Xenon?",
+  "has_trap": true,
+  "trap_type": "missing_answer",
+  "family_id": "Xenon",
+  "split": "test",
+  "required_hops": 0,
+  "target": null,
+  "required": [],
+  "gold": {
+    "expectedFacts": [],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "No approved language for Xenon"
+    ]
+  }
+}

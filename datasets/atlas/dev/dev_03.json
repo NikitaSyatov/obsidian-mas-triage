@@ -1,0 +1,26 @@
+{
+  "id": "dev_03",
+  "text": "What is the approved region for Rose?",
+  "has_trap": true,
+  "trap_type": "superseded",
+  "family_id": "Rose",
+  "split": "dev",
+  "required_hops": 1,
+  "target": "Lyon",
+  "required": [
+    "Log-117.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-117.md",
+        "description": "Rose approved region: Lyon. Replaces Paris.",
+        "keyword": "Lyon",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

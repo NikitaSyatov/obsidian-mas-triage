@@ -1,0 +1,34 @@
+{
+  "id": "test_09",
+  "text": "What is the approved database for Indigo?",
+  "has_trap": true,
+  "trap_type": "alias",
+  "family_id": "Indigo",
+  "split": "test",
+  "required_hops": 2,
+  "target": "DuckDB",
+  "required": [
+    "Log-006.md",
+    "Tundra.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-006.md",
+        "description": "Indigo release. Alias: Tundra.",
+        "keyword": "Tundra",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "sourceNote": "Tundra.md",
+        "description": "Tundra sign-off. Selected DuckDB.",
+        "keyword": "DuckDB",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

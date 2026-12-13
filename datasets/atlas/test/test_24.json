@@ -1,0 +1,18 @@
+{
+  "id": "test_24",
+  "text": "What is the approved storage for Yarrow?",
+  "has_trap": true,
+  "trap_type": "missing_answer",
+  "family_id": "Yarrow",
+  "split": "test",
+  "required_hops": 0,
+  "target": null,
+  "required": [],
+  "gold": {
+    "expectedFacts": [],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "No approved storage for Yarrow"
+    ]
+  }
+}

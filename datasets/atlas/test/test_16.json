@@ -1,0 +1,34 @@
+{
+  "id": "test_16",
+  "text": "What is the approved storage for Prairie?",
+  "has_trap": true,
+  "trap_type": "bridge",
+  "family_id": "Prairie",
+  "split": "test",
+  "required_hops": 2,
+  "target": "Ceph",
+  "required": [
+    "Log-132.md",
+    "Quartz.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-132.md",
+        "description": "Prairie release. Decision record: [[Quartz]].",
+        "keyword": "Quartz",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "sourceNote": "Quartz.md",
+        "description": "Quartz sign-off. Selected Ceph.",
+        "keyword": "Ceph",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

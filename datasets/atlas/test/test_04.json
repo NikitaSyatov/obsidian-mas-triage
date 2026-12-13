@@ -1,0 +1,26 @@
+{
+  "id": "test_04",
+  "text": "What is the approved queue for Drift?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Drift",
+  "split": "test",
+  "required_hops": 1,
+  "target": "RabbitMQ",
+  "required": [
+    "Log-016.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-016.md",
+        "description": "Drift approved queue: RabbitMQ.",
+        "keyword": "RabbitMQ",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

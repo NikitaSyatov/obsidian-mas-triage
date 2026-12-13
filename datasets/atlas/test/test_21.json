@@ -1,0 +1,26 @@
+{
+  "id": "test_21",
+  "text": "What is the approved browser for Velvet?",
+  "has_trap": true,
+  "trap_type": "noise",
+  "family_id": "Velvet",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Chromium",
+  "required": [
+    "Log-069.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-069.md",
+        "description": "Velvet approved browser: Chromium.",
+        "keyword": "Chromium",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

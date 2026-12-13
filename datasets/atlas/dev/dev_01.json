@@ -1,0 +1,26 @@
+{
+  "id": "dev_01",
+  "text": "What is the approved database for Dune?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Dune",
+  "split": "dev",
+  "required_hops": 1,
+  "target": "MariaDB",
+  "required": [
+    "Log-053.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-053.md",
+        "description": "Dune approved database: MariaDB.",
+        "keyword": "MariaDB",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

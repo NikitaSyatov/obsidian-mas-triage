@@ -1,0 +1,26 @@
+{
+  "id": "test_02",
+  "text": "What is the approved owner for Birch?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Birch",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Mia Lane",
+  "required": [
+    "Log-133.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-133.md",
+        "description": "Birch approved owner: Mia Lane.",
+        "keyword": "Mia Lane",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

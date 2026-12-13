@@ -1,0 +1,26 @@
+{
+  "id": "test_18",
+  "text": "What is the approved owner for Saffron?",
+  "has_trap": true,
+  "trap_type": "superseded",
+  "family_id": "Saffron",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Tim Fox",
+  "required": [
+    "Log-019.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-019.md",
+        "description": "Saffron approved owner: Tim Fox. Replaces Kim Lake.",
+        "keyword": "Tim Fox",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

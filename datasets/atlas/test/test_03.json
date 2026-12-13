@@ -1,0 +1,26 @@
+{
+  "id": "test_03",
+  "text": "What is the approved region for Cirrus?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Cirrus",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Oslo",
+  "required": [
+    "Log-135.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-135.md",
+        "description": "Cirrus approved region: Oslo.",
+        "keyword": "Oslo",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

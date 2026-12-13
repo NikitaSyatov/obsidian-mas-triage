@@ -1,0 +1,26 @@
+{
+  "id": "test_06",
+  "text": "What is the approved framework for Fennel?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Fennel",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Vue",
+  "required": [
+    "Log-146.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-146.md",
+        "description": "Fennel approved framework: Vue.",
+        "keyword": "Vue",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

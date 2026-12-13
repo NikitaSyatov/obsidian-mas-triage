@@ -1,0 +1,26 @@
+{
+  "id": "test_19",
+  "text": "What is the approved region for Thistle?",
+  "has_trap": true,
+  "trap_type": "archive",
+  "family_id": "Thistle",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Vienna",
+  "required": [
+    "Log-096.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-096.md",
+        "description": "Thistle approved region: Vienna.",
+        "keyword": "Vienna",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

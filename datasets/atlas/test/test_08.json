@@ -1,0 +1,26 @@
+{
+  "id": "test_08",
+  "text": "What is the approved storage for Heron?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Heron",
+  "split": "test",
+  "required_hops": 1,
+  "target": "MinIO",
+  "required": [
+    "Log-036.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-036.md",
+        "description": "Heron approved storage: MinIO.",
+        "keyword": "MinIO",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

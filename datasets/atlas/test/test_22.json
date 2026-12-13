@@ -1,0 +1,26 @@
+{
+  "id": "test_22",
+  "text": "What is the approved framework for Willow?",
+  "has_trap": true,
+  "trap_type": "noise",
+  "family_id": "Willow",
+  "split": "test",
+  "required_hops": 1,
+  "target": "React",
+  "required": [
+    "Log-142.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-142.md",
+        "description": "Willow approved framework: React.",
+        "keyword": "React",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

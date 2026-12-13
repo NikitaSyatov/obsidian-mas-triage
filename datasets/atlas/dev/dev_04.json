@@ -1,0 +1,18 @@
+{
+  "id": "dev_04",
+  "text": "What is the approved queue for Timber?",
+  "has_trap": true,
+  "trap_type": "missing_answer",
+  "family_id": "Timber",
+  "split": "dev",
+  "required_hops": 0,
+  "target": null,
+  "required": [],
+  "gold": {
+    "expectedFacts": [],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "No approved queue for Timber"
+    ]
+  }
+}

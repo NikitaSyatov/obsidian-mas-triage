@@ -1,0 +1,26 @@
+{
+  "id": "test_07",
+  "text": "What is the approved language for Garnet?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Garnet",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Kotlin",
+  "required": [
+    "Log-131.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-131.md",
+        "description": "Garnet approved language: Kotlin.",
+        "keyword": "Kotlin",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

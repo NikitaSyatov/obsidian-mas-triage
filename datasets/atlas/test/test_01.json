@@ -1,0 +1,26 @@
+{
+  "id": "test_01",
+  "text": "What is the approved database for Amber?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Amber",
+  "split": "test",
+  "required_hops": 1,
+  "target": "SQLite",
+  "required": [
+    "Log-009.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-009.md",
+        "description": "Amber approved database: SQLite.",
+        "keyword": "SQLite",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

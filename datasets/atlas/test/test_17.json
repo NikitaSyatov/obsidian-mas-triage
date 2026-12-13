@@ -1,0 +1,26 @@
+{
+  "id": "test_17",
+  "text": "What is the approved database for Raven?",
+  "has_trap": true,
+  "trap_type": "superseded",
+  "family_id": "Raven",
+  "split": "test",
+  "required_hops": 1,
+  "target": "PostgreSQL",
+  "required": [
+    "Log-068.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-068.md",
+        "description": "Raven approved database: PostgreSQL. Replaces MySQL.",
+        "keyword": "PostgreSQL",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

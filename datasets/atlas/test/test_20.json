@@ -1,0 +1,26 @@
+{
+  "id": "test_20",
+  "text": "What is the approved queue for Umber?",
+  "has_trap": true,
+  "trap_type": "archive",
+  "family_id": "Umber",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Redis",
+  "required": [
+    "Log-113.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-113.md",
+        "description": "Umber approved queue: Redis.",
+        "keyword": "Redis",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

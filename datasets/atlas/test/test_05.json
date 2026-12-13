@@ -1,0 +1,26 @@
+{
+  "id": "test_05",
+  "text": "What is the approved browser for Elm?",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Elm",
+  "split": "test",
+  "required_hops": 1,
+  "target": "Firefox",
+  "required": [
+    "Log-051.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-051.md",
+        "description": "Elm approved browser: Firefox.",
+        "keyword": "Firefox",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

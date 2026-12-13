@@ -1,0 +1,34 @@
+{
+  "id": "dev_05",
+  "text": "What is the approved framework for Comet?",
+  "has_trap": true,
+  "trap_type": "bridge",
+  "family_id": "Comet",
+  "split": "dev",
+  "required_hops": 2,
+  "target": "Angular",
+  "required": [
+    "Log-098.md",
+    "Stone.md"
+  ],
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "sourceNote": "Log-098.md",
+        "description": "Comet release. Decision record: [[Stone]].",
+        "keyword": "Stone",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "sourceNote": "Stone.md",
+        "description": "Stone sign-off. Selected Angular.",
+        "keyword": "Angular",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}
