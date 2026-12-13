@@ -1,0 +1,3 @@
+﻿mode,n,folder,link,candidate,clusterMatch,bm25Folder,bm25Link,tokens,ms,majority
+single,25,5,1,15,3,7,5,18421,55837,13
+parallel,25,6,1,15,2,7,5,18071,55070,13

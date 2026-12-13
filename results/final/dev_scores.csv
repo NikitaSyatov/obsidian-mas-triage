@@ -1,0 +1,36 @@
+﻿question,variant,trap_type,has_trap,quality,success,ms,tin,tout,tokens,calls,cost,status,answer
+dev_01,baseline,none,False,1.0,1,232,82,1,83,1,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_01,react,none,False,1.0,1,557,158,2,160,2,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_01,parallel-research,none,False,1.0,1,1426,508,6,514,6,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_01,self-reflection,none,False,1.0,1,790,260,3,263,3,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_01,no-reflection,none,False,1.0,1,442,158,2,160,2,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_01,no-research,none,False,1.0,1,780,260,3,263,3,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_01,no-evidence,none,False,1.0,1,1523,498,6,504,6,0,completed,Dune approved database: MariaDB. [[Log-053.md]]
+dev_02,react,alias,True,0.0,0,677,233,3,236,3,0,completed,No approved decision found.
+dev_02,parallel-research,alias,True,0.0,0,1955,664,8,672,8,0,completed,No approved decision found.
+dev_02,self-reflection,alias,True,0.0,0,981,341,4,345,4,0,completed,No approved decision found.
+dev_02,no-reflection,alias,True,0.0,0,678,233,3,236,3,0,completed,No approved decision found.
+dev_02,no-research,alias,True,0.0,0,912,341,4,345,4,0,completed,No approved decision found.
+dev_02,no-evidence,alias,True,0.0,0,2371,646,8,654,8,0,completed,No approved decision found.
+dev_02,baseline,alias,True,0.5,0,229,85,1,86,1,0,completed,Maple release. Alias: Delta. [[Log-030.md]]
+dev_03,parallel-research,superseded,True,0.0,0,1739,543,6,549,6,0,completed,No approved decision found.
+dev_03,self-reflection,superseded,True,1.0,1,776,284,3,287,3,0,completed,Rose approved region: Lyon. Replaces Paris. [[Log-117.md]]
+dev_03,no-reflection,superseded,True,1.0,1,484,168,2,170,2,0,completed,Rose approved region: Lyon. Replaces Paris. [[Log-117.md]]
+dev_03,no-research,superseded,True,1.0,1,775,284,3,287,3,0,completed,Rose approved region: Lyon. Replaces Paris. [[Log-117.md]]
+dev_03,no-evidence,superseded,True,0.0,0,1597,520,6,526,6,0,completed,No approved decision found.
+dev_03,baseline,superseded,True,1.0,1,231,95,1,96,1,0,completed,Rose approved region: Lyon. Replaces Paris. [[Log-117.md]]
+dev_03,react,superseded,True,1.0,1,439,168,2,170,2,0,completed,Rose approved region: Lyon. Replaces Paris. [[Log-117.md]]
+dev_04,self-reflection,missing_answer,True,0,0,738,267,3,270,3,0,completed,"Timber queue. Proposal only, no approval: SQS. [[Log-046.md]]"
+dev_04,no-reflection,missing_answer,True,0,0,490,158,2,160,2,0,completed,"Timber queue. Proposal only, no approval: SQS. [[Log-046.md]]"
+dev_04,no-research,missing_answer,True,0,0,666,267,3,270,3,0,completed,"Timber queue. Proposal only, no approval: SQS. [[Log-046.md]]"
+dev_04,no-evidence,missing_answer,True,1,1,1486,502,6,508,6,0,completed,No approved decision found.
+dev_04,baseline,missing_answer,True,0,0,231,85,1,86,1,0,completed,"Timber queue. Proposal only, no approval: SQS. [[Log-046.md]]"
+dev_04,react,missing_answer,True,0,0,406,158,2,160,2,0,completed,"Timber queue. Proposal only, no approval: SQS. [[Log-046.md]]"
+dev_04,parallel-research,missing_answer,True,1,1,1396,516,6,522,6,0,completed,No approved decision found.
+dev_05,no-reflection,bridge,True,1.0,1,653,235,3,238,3,0,completed,Comet release. Decision record: Stone. [[Log-098.md]] Stone sign-off. Selected Angular. [[Stone]]
+dev_05,no-research,bridge,True,1.0,1,998,355,4,359,4,0,completed,Comet release. Decision record: Stone. [[Log-098.md]] Stone sign-off. Selected Angular. [[Stone]]
+dev_05,no-evidence,bridge,True,0.0,0,1860,670,8,678,8,0,completed,No approved decision found.
+dev_05,baseline,bridge,True,0.5,0,217,88,1,89,1,0,completed,Comet release. Decision record: Stone. [[Log-098.md]]
+dev_05,react,bridge,True,1.0,1,649,235,3,238,3,0,completed,Comet release. Decision record: Stone. [[Log-098.md]] Stone sign-off. Selected Angular. [[Stone]]
+dev_05,parallel-research,bridge,True,0.0,0,1997,689,8,697,8,0,completed,No approved decision found.
+dev_05,self-reflection,bridge,True,1.0,1,902,355,4,359,4,0,completed,Comet release. Decision record: Stone. [[Log-098.md]] Stone sign-off. Selected Angular. [[Stone]]

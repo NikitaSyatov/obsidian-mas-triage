@@ -1,0 +1,86 @@
+{
+  "baseline": {
+    "n": 32,
+    "first": 20,
+    "resumed": 20,
+    "routes": 0,
+    "strictRoutes": 0,
+    "explicit": 20,
+    "rejectedAnswers": 12,
+    "rejectedLinks": 24,
+    "knownUsd": 0.005199738,
+    "knownUsdPerSuccess": 0.0002599869
+  },
+  "react": {
+    "n": 32,
+    "first": 20,
+    "resumed": 20,
+    "routes": 12,
+    "strictRoutes": 0,
+    "explicit": 32,
+    "rejectedAnswers": 12,
+    "rejectedLinks": 19,
+    "knownUsd": 0.018464004,
+    "knownUsdPerSuccess": 0.0009232002
+  },
+  "parallel-research": {
+    "n": 32,
+    "first": 19,
+    "resumed": 20,
+    "routes": 4,
+    "strictRoutes": 0,
+    "explicit": 24,
+    "rejectedAnswers": 12,
+    "rejectedLinks": 32,
+    "knownUsd": 0.045802014,
+    "knownUsdPerSuccess": 0.0022901007
+  },
+  "self-reflection": {
+    "n": 32,
+    "first": 19,
+    "resumed": 19,
+    "routes": 12,
+    "strictRoutes": 0,
+    "explicit": 32,
+    "rejectedAnswers": 13,
+    "rejectedLinks": 23,
+    "knownUsd": 0.022792395,
+    "knownUsdPerSuccess": 0.0011995997
+  },
+  "no-reflection": {
+    "n": 32,
+    "first": 20,
+    "resumed": 20,
+    "routes": 12,
+    "strictRoutes": 0,
+    "explicit": 32,
+    "rejectedAnswers": 12,
+    "rejectedLinks": 24,
+    "knownUsd": 0.019439079,
+    "knownUsdPerSuccess": 0.0009719539
+  },
+  "no-research": {
+    "n": 32,
+    "first": 20,
+    "resumed": 20,
+    "routes": 12,
+    "strictRoutes": 0,
+    "explicit": 32,
+    "rejectedAnswers": 12,
+    "rejectedLinks": 23,
+    "knownUsd": 0.022258482,
+    "knownUsdPerSuccess": 0.0011129241
+  },
+  "no-evidence": {
+    "n": 32,
+    "first": 18,
+    "resumed": 18,
+    "routes": 4,
+    "strictRoutes": 0,
+    "explicit": 22,
+    "rejectedAnswers": 12,
+    "rejectedLinks": 30,
+    "knownUsd": 0.042748182,
+    "knownUsdPerSuccess": 0.002374899
+  }
+}

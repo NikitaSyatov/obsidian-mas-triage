@@ -1,0 +1,219 @@
+{
+  "all": {
+    "valid-draft": {
+      "n": 16,
+      "calls": 16,
+      "meanMs": 646.4375,
+      "meanTokens": 422.25,
+      "estimatedUsd": 0.0010229039999999998,
+      "successes": 16,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 6.393149999999999e-05,
+      "firstVerdicts": {
+        "accept": 16
+      },
+      "revisions": 0,
+      "falseAlarms": 0,
+      "validToFailed": 0
+    },
+    "flawed-draft": {
+      "n": 16,
+      "calls": 48,
+      "meanMs": 2771.1875,
+      "meanTokens": 1592.9375,
+      "estimatedUsd": 0.005019671999999999,
+      "successes": 16,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 0.00031372949999999996,
+      "firstVerdicts": {
+        "revise": 16
+      },
+      "revisions": 16,
+      "errorsFlagged": 16,
+      "flawedToSuccess": 16
+    }
+  },
+  "any_trap": {
+    "valid-draft": {
+      "n": 16,
+      "calls": 16,
+      "meanMs": 646.4375,
+      "meanTokens": 422.25,
+      "estimatedUsd": 0.0010229039999999998,
+      "successes": 16,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 6.393149999999999e-05,
+      "firstVerdicts": {
+        "accept": 16
+      },
+      "revisions": 0,
+      "falseAlarms": 0,
+      "validToFailed": 0
+    },
+    "flawed-draft": {
+      "n": 16,
+      "calls": 48,
+      "meanMs": 2771.1875,
+      "meanTokens": 1592.9375,
+      "estimatedUsd": 0.005019671999999999,
+      "successes": 16,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 0.00031372949999999996,
+      "firstVerdicts": {
+        "revise": 16
+      },
+      "revisions": 16,
+      "errorsFlagged": 16,
+      "flawedToSuccess": 16
+    }
+  },
+  "cutoff": {
+    "valid-draft": {
+      "n": 4,
+      "calls": 4,
+      "meanMs": 646,
+      "meanTokens": 443.25,
+      "estimatedUsd": 0.000277734,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 6.94335e-05,
+      "firstVerdicts": {
+        "accept": 4
+      },
+      "revisions": 0,
+      "falseAlarms": 0,
+      "validToFailed": 0
+    },
+    "flawed-draft": {
+      "n": 4,
+      "calls": 12,
+      "meanMs": 2953.5,
+      "meanTokens": 1812.75,
+      "estimatedUsd": 0.001549488,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 0.000387372,
+      "firstVerdicts": {
+        "revise": 4
+      },
+      "revisions": 4,
+      "errorsFlagged": 4,
+      "flawedToSuccess": 4
+    }
+  },
+  "partial": {
+    "valid-draft": {
+      "n": 4,
+      "calls": 4,
+      "meanMs": 583.25,
+      "meanTokens": 409.25,
+      "estimatedUsd": 0.00021970199999999998,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 5.4925499999999994e-05,
+      "firstVerdicts": {
+        "accept": 4
+      },
+      "revisions": 0,
+      "falseAlarms": 0,
+      "validToFailed": 0
+    },
+    "flawed-draft": {
+      "n": 4,
+      "calls": 12,
+      "meanMs": 2808,
+      "meanTokens": 1522.5,
+      "estimatedUsd": 0.001176606,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 0.0002941515,
+      "firstVerdicts": {
+        "revise": 4
+      },
+      "revisions": 4,
+      "errorsFlagged": 4,
+      "flawedToSuccess": 4
+    }
+  },
+  "scope": {
+    "valid-draft": {
+      "n": 4,
+      "calls": 4,
+      "meanMs": 718,
+      "meanTokens": 397.5,
+      "estimatedUsd": 0.000250284,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 6.2571e-05,
+      "firstVerdicts": {
+        "accept": 4
+      },
+      "revisions": 0,
+      "falseAlarms": 0,
+      "validToFailed": 0
+    },
+    "flawed-draft": {
+      "n": 4,
+      "calls": 12,
+      "meanMs": 2540.75,
+      "meanTokens": 1433.5,
+      "estimatedUsd": 0.00103419,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 0.0002585475,
+      "firstVerdicts": {
+        "revise": 4
+      },
+      "revisions": 4,
+      "errorsFlagged": 4,
+      "flawedToSuccess": 4
+    }
+  },
+  "unresolved": {
+    "valid-draft": {
+      "n": 4,
+      "calls": 4,
+      "meanMs": 638.5,
+      "meanTokens": 439,
+      "estimatedUsd": 0.00027518399999999993,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 6.879599999999998e-05,
+      "firstVerdicts": {
+        "accept": 4
+      },
+      "revisions": 0,
+      "falseAlarms": 0,
+      "validToFailed": 0
+    },
+    "flawed-draft": {
+      "n": 4,
+      "calls": 12,
+      "meanMs": 2782.5,
+      "meanTokens": 1603,
+      "estimatedUsd": 0.001259388,
+      "successes": 4,
+      "firstSuccess": 1.0,
+      "quality": 1,
+      "usdPerSuccess": 0.000314847,
+      "firstVerdicts": {
+        "revise": 4
+      },
+      "revisions": 4,
+      "errorsFlagged": 4,
+      "flawedToSuccess": 4
+    }
+  },
+  "pairsBothClassifiedCorrectly": 16
+}

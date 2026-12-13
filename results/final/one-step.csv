@@ -1,0 +1,25 @@
+﻿question,variant,quality,success,ms,tin,tout,tokens,cost,answer
+test_01,react-one-tool,1.0,1,578,145,2,147,0,Amber approved database: SQLite. [[Log-009.md]]
+test_02,react-one-tool,1.0,1,535,146,2,148,0,Birch approved owner: Mia Lane. [[Log-133.md]]
+test_03,react-one-tool,1.0,1,551,150,2,152,0,Cirrus approved region: Oslo. [[Log-135.md]]
+test_04,react-one-tool,1.0,1,592,151,2,153,0,Drift approved queue: RabbitMQ. [[Log-016.md]]
+test_05,react-one-tool,1.0,1,416,145,2,147,0,Elm approved browser: Firefox. [[Log-051.md]]
+test_06,react-one-tool,1.0,1,509,155,2,157,0,Fennel approved framework: Vue. [[Log-146.md]]
+test_07,react-one-tool,1.0,1,466,150,2,152,0,Garnet approved language: Kotlin. [[Log-131.md]]
+test_08,react-one-tool,1.0,1,460,151,2,153,0,Heron approved storage: MinIO. [[Log-036.md]]
+test_09,react-one-tool,0.5,0,521,158,2,160,0,Indigo release. Alias: Tundra. [[Log-006.md]]
+test_10,react-one-tool,0.5,0,493,156,2,158,0,Juniper release. Alias: Marine. [[Log-057.md]]
+test_11,react-one-tool,0.5,0,477,161,2,163,0,Kestrel release. Alias: Cosmos. [[Log-001.md]]
+test_12,react-one-tool,0.5,0,415,156,2,158,0,Lagoon release. Alias: Cliff. [[Log-070.md]]
+test_13,react-one-tool,0.0,0,455,155,2,157,0,No approved decision found.
+test_14,react-one-tool,0.0,0,388,155,2,157,0,No approved decision found.
+test_15,react-one-tool,0.0,0,450,163,2,165,0,No approved decision found.
+test_16,react-one-tool,0.0,0,413,155,2,157,0,No approved decision found.
+test_17,react-one-tool,1.0,1,457,161,2,163,0,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_18,react-one-tool,0.0,0,484,176,2,178,0,No approved decision found.
+test_19,react-one-tool,0.0,0,430,163,2,165,0,"Thistle region. Archive only, retired: Bergen. [[Log-020.md]]"
+test_20,react-one-tool,0.0,0,469,163,2,165,0,No approved decision found.
+test_21,react-one-tool,0.0,0,438,156,2,158,0,Velvet browser. Brainstorm only: Opera. [[Log-052.md]]
+test_22,react-one-tool,0.0,0,497,156,2,158,0,Willow framework. Brainstorm only: Solid. [[Log-060.md]]
+test_23,react-one-tool,1,1,428,155,2,157,0,No approved decision found.
+test_24,react-one-tool,0,0,409,156,2,158,0,"Yarrow storage. Proposal only, no approval: S3. [[Log-021.md]]"

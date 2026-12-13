@@ -1,0 +1,17 @@
+﻿set,group,n,correct,rate,tokens,wallMs,truncated
+atlas,all,24,14,0.58333,2852,46131,0
+atlas,direct,8,8,1,927,38545,0
+atlas,1 doc,14,14,1,1650,41406,0
+atlas,2+ docs,8,0,0,954,3733,0
+atlas_hard,all,32,3,0.09375,5945,24864,0
+atlas_hard,direct,4,3,0.75,544,2458,0
+atlas_hard,1 doc,4,3,0.75,544,2458,0
+atlas_hard,2+ docs,28,0,0,5401,22406,0
+studex,all,24,8,0.33333,9606,34031,0
+studex,direct,8,5,0.625,3001,10483,0
+studex,1 doc,16,8,0.5,6243,21574,0
+studex,2+ docs,8,0,0,3363,12457,0
+stress,all,24,6,0.25,8138,29098,0
+stress,direct,8,3,0.375,2374,8303,0
+stress,1 doc,16,6,0.375,5167,18174,0
+stress,2+ docs,8,0,0,2971,10924,0

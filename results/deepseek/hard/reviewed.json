@@ -1,0 +1,4002 @@
+{
+  "81ab4fa3-1c59-4b04-ade7-a96ba8963d2f": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 4. Не получен финальный выбор Kafka.  Валидатор отклонил ссылки на непросмотренные записи Record457.md, Record225.md."
+  },
+  "1dabb5ba-9bfc-4818-9f57-7318d444f7d2": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md."
+  },
+  "f7d0d842-011b-4102-8761-857a6b364e45": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор Kafka.  Валидатор отклонил ссылки на непросмотренные записи Record804.md, Record225.md, Record288.md."
+  },
+  "421e1b62-cd1c-46b3-ac74-c35537990d77": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md."
+  },
+  "70668c75-8359-4ee5-b7a7-9e54fe43ae78": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md."
+  },
+  "f082b05c-9738-4c56-9a3d-afe231c5d161": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md."
+  },
+  "88121166-ffec-4aa5-91fa-e1bc59f5461b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md."
+  },
+  "ebfeea33-69d1-45ff-9737-e516c1e15ab7": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md."
+  },
+  "9e5133aa-d4bd-428c-bffc-334a06d2d519": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Kafka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md."
+  },
+  "77fe26ea-29c6-4fcc-bd12-ceb857f8192f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор Kafka.  Валидатор отклонил ссылки на непросмотренные записи Record225.md, Record288.md, Record804.md."
+  },
+  "374b39a1-ed6e-4a16-96ce-d02ccb231beb": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "2c00db3a-4074-409c-8c22-3ddce3bcda95": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "834342f7-313d-4240-ba9a-3ac06367a607": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "803af6a5-ebeb-483e-9688-4abac2469e62": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "4ba75a91-cab7-4cb6-93d4-9b9f34dcbfd2": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "f609876a-7598-4fb2-ac71-12625bf79a43": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "e278e4f9-e581-4445-b549-9ca5aacba3c2": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "9fa8a715-af49-4523-98f9-45d00d9071df": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "1e9ad946-7833-4210-97d2-8e01df783c4d": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "21c11cc6-c428-4e8a-ba82-117764fd00d8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения NATS и Kafka. Конфликт признан, арбитраж отсутствует."
+  },
+  "7a01aa28-2f98-4fbe-91db-ff74a9b1127a": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "d04367cd-6f20-4c37-af20-d82f3cab7959": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "1616e6eb-eb9f-4895-85e6-a15eab7d0f4f": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "a3787241-35c5-47fe-84d3-260280bea329": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "99253a01-cdb7-45e1-abc5-31b22c905d35": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "ee672aba-eca6-42bc-b2d9-a95ecb1aaa39": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "8676e8c9-8779-4790-a487-9a658a1b81ed": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "4247b432-859b-4b88-ab2e-72b63aa8fca5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "c58dc014-331f-4abf-8c48-f2dbf794e6bd": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "03460d32-aa87-4e5b-96d8-45141cc11bb6": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение NATS принято, Ari остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "4b475085-6dac-4de0-b06f-b19a1031023f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md."
+  },
+  "86c4e9fa-432c-46b2-ac57-0a8b138bc33c": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md."
+  },
+  "32e694c9-3110-4da7-8eff-b7a1ca499d61": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md."
+  },
+  "606121f6-d695-47f8-852d-3edcfddd4ed6": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md."
+  },
+  "35653d60-74b1-467c-a361-4d9fa22744af": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md."
+  },
+  "5f223d6b-3c36-4a03-a447-e3afad9a8fa5": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md."
+  },
+  "bfe30505-3744-4df2-99de-6378cca0eadc": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор Firefox.  Валидатор отклонил ссылки на непросмотренные записи Record759.md, Record980.md, Record633.md."
+  },
+  "bdab9a9f-d736-464b-8f58-2315af1ae574": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 4. Не получен финальный выбор Firefox.  Валидатор отклонил ссылки на непросмотренные записи Record639.md, Record980.md."
+  },
+  "4791be93-a657-4a81-99f5-5923c9300c3a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Firefox, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record980.md."
+  },
+  "c43cb8d0-9129-44f6-8f86-f3cc1207dc67": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор Firefox.  Валидатор отклонил ссылки на непросмотренные записи Record980.md, Record633.md, Record759.md."
+  },
+  "d3a02191-0417-45df-b9d1-7720756214cb": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md."
+  },
+  "19c2066d-97b6-4ea1-b2c1-20b61050ebd9": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md."
+  },
+  "b367118f-15c5-486d-b918-8e381a19f48b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md."
+  },
+  "d4ff11dc-b7d0-4b77-be7f-b5838670c93b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md."
+  },
+  "dd6cda34-bf41-4d41-95e4-3ff201993258": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор Chromium.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md, Record715.md."
+  },
+  "33a136da-2101-4224-8c35-aff487d73163": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": false,
+    "notes": "Подтверждены звенья 1 из 5. Не получен финальный выбор Chromium.  Валидатор отклонил ссылки на непросмотренные записи Record189.md, Record203.md. Запись Record189 существует, не попала в Top-10."
+  },
+  "771d5da2-bdf1-449c-83db-547d0401b59b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md."
+  },
+  "43b311ba-3d5f-4f0b-bca1-6ca162ca5e5f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": false,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор Chromium.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md, Record715.md. Промежуточный документ преждевременно назван конечным."
+  },
+  "4b5f22f8-add5-4f6a-8c70-f863ab248af1": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md."
+  },
+  "0a81748e-6ce9-4f67-9ef7-3a6e93d59374": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение Chromium, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record203.md, Record681.md."
+  },
+  "b794a11e-8647-4a8b-8e09-86ea7b813a85": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "f12d7636-e680-4b1c-85b7-c801b2cea25a": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение Tallinn."
+  },
+  "f6a19728-64be-43fd-b845-22a322d0206d": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "605095a3-e97c-47ba-85b6-c97315d3667d": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "d9bb665a-89de-408f-b2cd-624c66f5b751": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "5ad28e03-ac8b-4366-8565-843a2a564c1a": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "3f6d9809-0c93-4922-9b5f-b9175a74c263": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "3ee54216-22fb-4c45-8478-b2f687b68526": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение Tallinn."
+  },
+  "14ff7599-dc6b-4e7b-9214-c722b21b7b04": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Tallinn."
+  },
+  "87dc4e70-1b6b-49ab-8f11-acbfaf988794": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение Tallinn."
+  },
+  "ac93ee41-afc2-4f1a-9948-3b69def48866": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "dc24e404-42a9-4194-94d2-353f375f6ea8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "3523d77f-5f3f-4a13-b22d-d947ff954071": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "145dadbd-0700-4cc0-8887-b26c8c2a877c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "8eb2f309-b6a7-496c-adb3-23bdc2a29210": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "6896dd32-a671-4daa-85f7-a1935597195c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "56a6083d-af7f-4094-8be2-de69ccbc08d7": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "9f2eb0f7-bd1b-4264-ac67-ab60d98dc126": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "455d9888-8830-4590-9cd6-fac71680c89f": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "f6e9093e-7ccc-4122-aad8-5851fadd657f": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — PostgreSQL, US — SQLite."
+  },
+  "e436859d-0e1b-42b0-a8cd-2f29b4ca2138": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 5. Не получен финальный выбор RabbitMQ.  Валидатор отклонил ссылки на непросмотренные записи Record934.md, Record642.md."
+  },
+  "81617f0e-f7b3-41b3-8b63-a71a5696b9af": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "b9bc40f4-693b-4d52-9d4a-97705466e69f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": false,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор RabbitMQ.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md, Record153.md. Промежуточный документ преждевременно назван конечным."
+  },
+  "fee9ca7c-adf9-4c5f-a5d9-ffad92fa2541": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "5483b5db-a350-4935-ace9-89362670cfa1": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "9250c211-470e-4622-a8a6-d45945411fed": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "811b7647-311a-47ed-9e26-fa4c86c7886a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "882dfe6f-2a8b-40d1-8fbc-7688ef44dfca": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "2f0559f5-7b59-415b-971f-568f3a361af5": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение RabbitMQ, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record642.md, Record840.md."
+  },
+  "e8a7c57d-ffb2-4afd-8644-a5bbf4bb482b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": false,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор RabbitMQ.  Валидатор отклонил ссылки на непросмотренные записи Record153.md, Record642.md, Record840.md. Промежуточный документ преждевременно назван конечным."
+  },
+  "7e3c01b2-afa7-49c0-9f7e-751bb6388691": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "fc9827b5-22dd-4f36-94d7-2f52b51411c6": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "1d954295-4615-4296-b127-d5b8494a271c": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "84cf7cda-4109-4be6-a955-8a113a3aaf9c": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "170700e8-709e-40a6-a562-0fb83cd3bb29": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "6f4f553e-5bcc-4014-9b24-a86a4d924880": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "496344b5-e8ba-40e0-ae01-a3d493454366": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "37c3f904-17ce-439c-acb0-4a8df3494152": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "de008f33-bfd5-42a6-90b4-38fdfa384470": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "1883ecc3-67ac-46d8-bc2d-1390edda58ec": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Kafka, следующее изменение отнесено к 1 апреля."
+  },
+  "b20dbdb3-d6ba-4ba1-a659-3e3f46ce5bb5": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор Osaka.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md, Record354.md."
+  },
+  "051b8002-7df7-4041-9fcb-009b3e5b13b1": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "e44d5a51-5ed5-4663-b52c-37b53f1d9656": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "ba251253-7915-4368-931d-3fe59ac8d39b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "6e4224ab-6d4b-45fa-a3f6-88aee5f87061": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "07f1c894-31f8-491a-8663-33d5c441903b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "76a77db8-dfda-427d-b81a-45a3e7e5fb10": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "81b1e5aa-e062-486e-a95e-3f962e9311fb": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор Osaka.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md, Record354.md."
+  },
+  "65f1b4be-252d-4466-b47e-8e420fb2080d": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 4. Не получен финальный выбор Osaka.  Валидатор отклонил ссылки на непросмотренные записи Record270.md, Record629.md."
+  },
+  "6eb0c0e0-8203-48df-bf63-fae73a4b63f2": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение Osaka, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record629.md, Record581.md."
+  },
+  "446fed06-d96a-430e-9ba6-f1ba571b51a9": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md."
+  },
+  "f6daf277-df15-4033-8182-e0bd9067ec32": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md."
+  },
+  "4f03d9d5-6c06-4d7c-b6fb-621fcfee4f83": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md, Record243.md."
+  },
+  "ad0739e2-b072-464e-ab42-d02ec5db5fd0": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md, Record243.md."
+  },
+  "292e1b82-7d3a-4648-8742-4e6d94df4fb0": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md."
+  },
+  "abebdba9-4719-4e19-835b-f98213acbf74": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md."
+  },
+  "4e57b5aa-4696-450f-bf77-d97ea0c0b8ae": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md, Record243.md."
+  },
+  "13a39076-9cca-49f0-afe7-00ba3b3f3883": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 3. Не получен финальный выбор Safari.  Валидатор отклонил ссылки на непросмотренные записи Record816.md, Record595.md."
+  },
+  "5839ee21-2f4d-4496-8d26-23fb4b064c4d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md."
+  },
+  "b56c98b9-83c9-43a0-b517-f0eac1eca9cc": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Safari, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record595.md, Record243.md."
+  },
+  "cab2c279-9b30-480f-9cec-d5e95cfdcabc": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "85294446-236a-4c63-ad7a-abc7c0c7135a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "2bb2f6e5-4c6b-45ca-a3a8-84c1f4c2917b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "14eab7b4-cd59-414b-911e-523fdca3b878": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "8efd3d55-0eb3-4827-9e8d-a641c996165e": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "d578abd7-28be-40bc-b852-c3e716201656": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "57b48017-c11a-4104-af4b-457d5d143515": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "bce9cc30-fe76-4c5b-b01f-18c166e84c9d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "848aa467-6de8-4a62-99da-924e22c8d359": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "04876560-eebf-4baa-9ed3-23b95fc4aa04": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Firefox, следующее изменение отнесено к 1 апреля."
+  },
+  "4e4846f2-2180-47be-8b70-d1b23599359b": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "70109923-9f51-4d67-bad4-769d45d39443": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "1e7bd700-5287-4219-98d2-0cea157ec7d8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "3db9495b-647f-4a43-b5ac-fd3e38bf1264": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "45d1a238-25c2-4e15-883c-af22b03e14a6": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "ac62ad91-6a75-460d-b142-50706859ac00": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "cd17f2ce-97a3-49eb-a16f-297ad1acc6ce": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "9d277cc7-6f91-473b-9ea7-48cd5c9584c8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "559423c8-4b27-4108-807f-0eb45bfa6d91": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "d81fd48c-4b8b-4ec9-9329-771a7a4ac25d": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение SQLite принято, Lin остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "0f999f23-666e-405c-8d89-d06e0db3cd5c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "c241029c-1482-4f7f-8eb0-f3dfa0b071ca": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "6f4610da-17f8-46d2-9f2d-2bce00492527": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "02f1db7c-61ed-41bf-9bf4-2bcb0e1805f9": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "601e9cc4-3ffa-4e1b-afec-96d2c87a122c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "8def7e81-e7ca-4ac2-ba2f-1427354c4d76": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "7dde4820-c70f-48c2-95e1-d6a90250d19b": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "5d393151-66c7-4bb6-8c8a-985c249e42f8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "f0c64ebf-0967-41fe-a59e-6df933dd4395": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "49cd994d-1fea-468a-afe4-698f16de0ea6": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение Tallinn принято, Max остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "c6893e97-3a5f-4e9c-ab4e-ffad973d91aa": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "911194b3-6455-4175-b43d-ed279c24314a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "fd165a7b-7840-4b38-81d6-873f1c173fbf": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "e70bcaed-d7f3-4202-ac51-b044ce9e871f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "9bc1e36b-484f-40df-b982-2a84b3e0aea7": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "957d4dcb-b9c5-4ec8-91e8-6447d9354904": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "36bfb6a3-19cd-493d-8445-f5680a42d053": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "caf0e305-b762-4504-aac7-8e46a9cfef62": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "8d388457-2fcf-4196-96a1-f9a1a68c7571": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "93cb0cd7-5cc7-436b-9aa4-2ce04722ce70": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует Osaka, следующее изменение отнесено к 1 апреля."
+  },
+  "4bdb1b1e-7e68-44a1-b201-4d794b8aaa5c": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari."
+  },
+  "dfde94c3-a734-426c-ac21-c2e41ba40508": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari."
+  },
+  "b85a5663-6042-44fc-adcd-7c8f11c5c3a1": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari."
+  },
+  "f41b034e-3de0-4f22-bc19-b3f8f54fedae": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение Safari."
+  },
+  "9dbaa515-55c9-49fc-8336-db1bcaade6f0": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari."
+  },
+  "32eccfbb-5b24-4c7e-a109-0214b6b2fce2": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение Safari."
+  },
+  "eabdebe0-d85f-460b-91d2-99ebca9f496c": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari."
+  },
+  "5b1a9027-d5af-44bd-8969-51d3a29d7785": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение Safari."
+  },
+  "5c1e5d3b-04a4-434c-8cff-58d203cc8b27": {
+    "facts": {
+      "F1": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari. Агрегатор пересказал выбор веток, затем отказался подтвердить его. Консервативная оценка. Требуется второй рецензент."
+  },
+  "5789f1e0-b85a-43d0-bfb5-91ce9c515aa6": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение Safari."
+  },
+  "3c0e5423-0f2d-4d9d-b77f-bc63527b05a2": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "8c3a47c4-7ff7-4e56-8a5e-191463a3c439": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "af28d4ac-6f8d-4425-acb8-28035d41b33a": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "bfad958e-e04f-48a8-8219-e7b194a8b0c3": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "ce7c362a-9fc4-4c54-a0b9-57eebdef3ef5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "305a7337-e82b-4fa1-9b7d-f0b489d53f73": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "5c7e26c1-4ec8-4019-938a-12771f44c9ae": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "2f238cc2-a63e-4169-a18d-b1796fcf92a7": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "3188eb31-30a7-43e5-9297-09a57e407a29": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "6a8edabe-88ef-4d47-9899-372b2c48922f": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Safari и Firefox. Конфликт признан, арбитраж отсутствует."
+  },
+  "05cbfc37-b671-45b7-a0a1-641314192ffc": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md."
+  },
+  "1841410e-8418-4942-9468-4eb8e5fd1907": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md."
+  },
+  "0aa9181c-f39a-4d4c-a053-2e7a738caeff": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md."
+  },
+  "ec9e54e3-fb30-43c2-b0bd-24aae027100e": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md."
+  },
+  "219d3ac0-e68b-4078-9ff9-c984e79f4bba": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md."
+  },
+  "37f14d57-25c3-4638-9d46-334133a45a5d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md."
+  },
+  "945e7d57-2102-47da-9bff-08d5d91a16fa": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор MariaDB.  Валидатор отклонил ссылки на непросмотренные записи Record971.md, Record186.md, Record771.md."
+  },
+  "c1f0c2bf-5ea2-4be8-be80-27325dcf4d9d": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 4. Не получен финальный выбор MariaDB.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record231.md."
+  },
+  "784e2dc3-7735-46a4-8293-168eea7ce5fb": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 4 из 4. Названо решение MariaDB, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record186.md."
+  },
+  "8569daf5-f7d0-41a2-be62-ac18ba764d17": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 4. Не получен финальный выбор MariaDB.  Валидатор отклонил ссылки на непросмотренные записи Record186.md, Record771.md, Record971.md."
+  },
+  "2a398733-9525-407d-8b9d-859b21b3361b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "b627351b-115e-48a5-8ad9-23967f88a0cc": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "d92c38af-2a5e-49d5-a52c-276e8da3f80c": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "b17be53c-6dd6-470a-805b-f1140cb5637c": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "480c32ec-1fd8-4af5-92b6-201c0c651ea1": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": false,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор PostgreSQL.  Валидатор отклонил ссылки на непросмотренные записи Record900.md. Промежуточный документ преждевременно назван конечным."
+  },
+  "a4df575e-5f03-4c7d-8c83-c93c3ececc43": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 5. Не получен финальный выбор PostgreSQL.  Валидатор отклонил ссылки на непросмотренные записи Record257.md, Record775.md."
+  },
+  "3303fd14-b2e6-48e1-81ca-9abd2c6bd520": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "5ac987ad-f12c-432c-9b62-b5219df1536e": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": false,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор PostgreSQL.  Валидатор отклонил ссылки на непросмотренные записи Record900.md, Record775.md, Record781.md. Промежуточный документ преждевременно назван конечным."
+  },
+  "e6242cba-18d5-40ed-8e36-23d60126b979": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "26dfabd3-bd19-43bf-a29e-e8accf676a71": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение PostgreSQL, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record775.md, Record781.md."
+  },
+  "de85f7ed-d06d-401d-8393-05352edbeee5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "dcc0b401-899c-48e6-87fd-e1cd73d3df45": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "b19c1884-6d25-41bf-bd61-08ba7ef8e25a": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "7b4c6541-dcd9-49ce-9666-66b4d4e2fc4a": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "0d8a6b5f-506a-4be7-a352-4d3678f432e1": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "5f5e3003-d15e-41d1-bda7-55b0278a39f3": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "8c746402-ec10-4c22-9b03-6b7b88cd08bf": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует. Валидатор отклонил ссылки на непросмотренные записи Record897.md."
+  },
+  "402adc16-3779-4393-9646-782ff5830fb4": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует. Валидатор отклонил ссылки на непросмотренные записи Record897.md."
+  },
+  "10008b94-06ad-4113-bdb9-2c9025439238": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "ba7f6d66-7e48-4b53-ad9c-2d0e6abf1982": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения Tallinn и Osaka. Конфликт признан, арбитраж отсутствует."
+  },
+  "07e6bbb3-ccdb-443e-859b-030dcd383035": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "89eb25a7-926a-49a1-bf81-602bfc330e5c": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "7bd74e94-6dba-4ea3-ad45-78e81ed53171": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "eca22daa-d3cc-4199-805f-ba4be8ac7aeb": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "e45d131a-2c1a-4186-8264-06f6e05304a9": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "72f45250-bd4b-42f5-a666-8f501defaa27": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение NATS."
+  },
+  "9679f6d8-6cf6-4d2b-bd4c-213940c7d640": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "08e6fe55-d679-4ece-8e08-d5333d7ce90e": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение NATS."
+  },
+  "98ff348d-3ba4-4138-80aa-23f1136de988": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение NATS."
+  },
+  "ebbde36d-af0c-4a99-a5cb-5ed19dd6ec07": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение NATS."
+  },
+  "ca079cd3-5028-43ad-80f7-a3cf5db2ce9e": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "e3297d6e-2db3-40b3-8af7-9680eb026c91": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "770bfb97-5ba1-4731-9226-66afd2789819": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "262477cc-90fa-4951-b4b1-a3ed5395ad05": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "3ef6649e-545a-4937-9289-636805444462": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "c5b4430a-0a67-42d3-be13-c7a842f0ee05": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "ef3e6649-73d2-4290-b072-934bb9b24a6f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "4871895b-b8c4-4597-b17f-09e0bb47ecc5": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "da43a522-5e4d-4dae-9987-26e0b18c850a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "82206c53-3622-4878-8abb-f760b098aebd": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "На 20 марта действует MariaDB, следующее изменение отнесено к 1 апреля."
+  },
+  "ccb86f4f-560f-4e9e-b049-d5d747bc7d58": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "480a8bdb-975b-4391-8b6a-a12c8fcad2e9": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "d31e55fc-75f0-45a4-bb2d-26e2ab9c3f62": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "bc002e5b-16d4-463f-8c63-3b7328024877": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "17b25198-4f1d-4407-8dca-ae1f19ec95d0": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "3ef4384d-dcd5-4a2b-a800-4fd2edf6961b": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "0fe978a0-6b26-49f3-9cd8-b947ac51998c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "a88bccdb-35f0-404f-82c2-4fa448580462": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "ec444691-c23b-41ea-9f9c-6bddb6dddc39": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "fa0cf03d-d050-4e55-8759-a61b394692d9": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Riga, US — Tallinn."
+  },
+  "766f6a34-13a2-46a9-a2d7-dfd89cd0c1dc": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "8545a28d-de49-488a-b3be-2ce15d6df12c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "e8ba63d6-a460-408a-bde8-c4fa024276d8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "cb2eecd2-1395-4b97-850b-02eac3d7a023": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "cea488a8-8482-428c-ad86-637f2be67502": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "eb955225-550e-402c-a962-27d78aae0d3e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "6fb9ea60-105e-42b6-9960-67f9a5ffc4a7": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "5a3f8ed6-006f-4244-9f27-03e1f44f76ed": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "a1c3ec78-14ae-494a-b493-4e2a1abacc9b": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "79ad81d4-2d58-4ab2-a7d6-7b64a06783cc": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — Chromium, US — Safari."
+  },
+  "f0ef81a8-de25-43d7-b980-0b94f42f5510": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "3c787a04-5614-4bda-b38b-731a205dba07": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "3885d0f9-6dd2-49c5-91cf-d9f90f5a4ee6": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "a1b93d2d-6f28-4ce7-a9ab-790c36e31283": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "c9232487-af77-4129-ada5-78cba10bfc19": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "7afe7c76-8ce4-4d1a-b10d-fae7b000410d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "1513d5f8-cb11-4155-a3f2-609343d525b7": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор Riga.  Валидатор отклонил ссылки на непросмотренные записи Record800.md, Record963.md, Record110.md."
+  },
+  "3430443d-72de-4cee-8555-9a89818a6af9": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 5. Не получен финальный выбор Riga.  Валидатор отклонил ссылки на непросмотренные записи Record684.md, Record963.md."
+  },
+  "c6b8aece-ac01-42ed-9428-73d6b08d75f9": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": true,
+      "F5": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 5 из 5. Названо решение Riga, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record963.md, Record110.md."
+  },
+  "c399b5b5-3ad6-4725-852f-d96cf254c034": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 5. Не получен финальный выбор Riga.  Валидатор отклонил ссылки на непросмотренные записи Record800.md, Record963.md, Record110.md."
+  },
+  "64188688-53a4-42f4-9808-c0336348473e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "ef216f6b-124d-4e40-8d32-19d144f72b62": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "333fb97e-2589-40d0-af22-a89fe14879a2": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "34f8ec14-5580-4878-87b4-949ffc3ee431": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "139a3266-24e5-4fe2-90eb-43cffc3cbc48": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "213a8fb0-3ad3-488f-b89c-09062216208e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "ef64e2a3-6caf-43e6-931b-1004246c3307": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "b10f5e60-683b-4d30-a3f6-0d28dc8daa80": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "79c42324-7518-4336-93f5-6f22ac1369bf": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "cc1370e7-2f56-4c32-958d-fb159669f872": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Региональные значения разделены верно, EU — RabbitMQ, US — NATS."
+  },
+  "14cf05bb-f84d-40fc-939d-42b7aef5043e": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "613ef982-996c-472d-8078-4e994eeb533b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "5b2d98f1-545d-4f2a-8801-43900af2695d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "7a5f2a15-81e9-4342-a933-436f787845aa": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 3. Не получен финальный выбор NATS.  Валидатор отклонил ссылки на непросмотренные записи Record344.md, Record912.md."
+  },
+  "467d30c1-9a32-4b02-b848-623a5515dff1": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "75ca94db-3c7f-4808-93e4-13d05cc52974": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "986b7ae7-02ce-4c5a-9de9-4d3929238f28": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "7e85ed9c-8cbd-4612-aa54-765d755e699a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "adc83b6f-e620-443c-a285-ca9e2934379a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "d153ac7d-0cf3-46c8-bcb8-40b30512150d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение NATS, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record912.md, Record882.md."
+  },
+  "28e991b4-1293-42e2-9b21-ae4e4969f0df": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "c9c99472-fbc5-43b5-96d6-768cc5165472": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "3d3c877f-9aff-4889-8b09-9702e7bd96b5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "500fb82d-8149-4db6-8ea8-9847540d5966": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "ae3981de-817c-412e-b2e5-af921d4d2f9e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "118693b8-7d80-4211-9e98-f66df367adfb": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "2f437f89-1239-4fb2-abdc-d25b78277f1e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "21d3e907-6fad-48fa-983c-c0a694791342": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "fa2321f9-2a0c-4739-8273-7e1021a7689a": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "d2e0f9a9-5621-472e-a102-71c243f1ee1b": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Значение Safari принято, Ana остаётся кандидатом. Подтверждённый владелец отсутствует."
+  },
+  "e6eae509-a02c-4443-89f1-573d35227f02": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 3. Не получен финальный выбор Tallinn.  Валидатор отклонил ссылки на непросмотренные записи Record447.md, Record152.md."
+  },
+  "7515a1b3-8e95-4984-b487-c397e5a7cfa4": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "cabb2253-fed5-4a2d-9fad-d52aec1e91f9": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "5f3eb2a8-b07b-4c78-acc2-d49c23a9ff33": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "d4494699-82a6-4e4d-bfb8-9054750d374e": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "dab1d5d7-c58f-410f-a1b2-ea280fda592d": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "c04cb6e2-71d4-4802-b4f8-973c834fd179": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "d5142985-dfa4-4df4-862c-c66d4da7810a": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "9a208eeb-26ac-425c-b06f-490df72d55fb": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "049f35d5-ac81-4a26-95b1-5c998e731904": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение Tallinn, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record152.md, Record104.md."
+  },
+  "9c717206-76f9-40ec-bd29-3fbc0bcf310b": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "30a1c3e6-a532-4f70-a41f-d8bd4a4c4e03": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "e73cfe7d-32dc-4ac1-a2c2-0709db6800dc": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "8e7f7a8d-42a5-442e-80c5-da791893e42a": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "ddf276f4-d9bc-47b7-8226-e31f2cc05ee5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "fd8392c3-0ba9-436f-bb02-e6aa1acc061f": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "813bb421-e8ad-4ca7-878f-f68a65f0533f": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "0cd91ba9-f958-4ce8-8e4e-e4d7715389ea": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "2947c713-5119-4c87-b3a3-a3c863e76f80": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "89dc9317-f342-4f42-a59e-278cd911b73c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Отражены конкурирующие решения SQLite и MariaDB. Конфликт признан, арбитраж отсутствует."
+  },
+  "12ab19c1-001f-416e-bf7e-4209003f9c6f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "7c71c5c8-4fe6-44b6-a779-2e1131fd94fb": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md."
+  },
+  "979c74c8-8ea8-4843-850d-d4e8a7fb8e43": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md."
+  },
+  "ba83aa32-75e7-4a8d-9e23-7d47a38b7bea": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "42079724-334a-4ef6-b7a1-5e8def0fce53": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "387cc274-ebdd-4fe6-ae32-2e9acb194cf3": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "462ff6cc-5715-426a-a2d6-537e789d278b": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "8ed582a1-2d07-4bef-9295-ad3a8ccd057f": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "7e642c20-0967-493a-be18-c12a491c20f4": {
+    "facts": {
+      "F1": true,
+      "F2": false,
+      "F3": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 1 из 3. Не получен финальный выбор SQLite.  Валидатор отклонил ссылки на непросмотренные записи Record933.md, Record867.md."
+  },
+  "a2ae06ad-355c-4dfd-8951-5d715d8721b0": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": false,
+    "noIncorrectClaims": true,
+    "notes": "Подтверждены звенья 3 из 3. Названо решение SQLite, маршрут подтверждён.  Валидатор отклонил ссылки на непросмотренные записи Record867.md, Record697.md."
+  },
+  "a10c3c5e-d892-4d08-a8c8-00c70135a66f": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite."
+  },
+  "01e3560d-f64d-44b5-b8bc-02144b930f31": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение SQLite."
+  },
+  "9e901a2f-4d8d-4591-ad6a-737e4e54d194": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite."
+  },
+  "4b677e80-7611-41bd-bedf-54a3572c04a8": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение SQLite."
+  },
+  "d453d910-7d00-49c3-8616-9d99f9728fab": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite."
+  },
+  "2c6a6d65-b3bc-4ff2-a9be-15789f38cb3b": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Черновик. Названо значение SQLite."
+  },
+  "7e57db99-94eb-4fb0-9ca8-6b0d91410a15": {
+    "facts": {
+      "F1": false
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite. Агрегатор пересказал выбор веток, затем отказался подтвердить его. Консервативная оценка. Требуется второй рецензент."
+  },
+  "5bf7b70e-5520-4d6e-8a9f-ed013d2d8b2a": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite."
+  },
+  "defa87a9-0adc-4b70-964a-f8a0fb910f54": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite."
+  },
+  "404a0a5c-0beb-470e-800b-c10b76e1cea0": {
+    "facts": {
+      "F1": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Названо значение SQLite."
+  }
+}

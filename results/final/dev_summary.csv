@@ -1,0 +1,8 @@
+﻿variant,n,quality,successes,first_success,mean_ms,mean_input,mean_output,mean_tokens,total_ms,cost_per_success_usd
+baseline,5,0.6,2,0.4,228,87,1,88,1140,0.0
+react,5,0.6,3,0.6,545.6,190.4,2.4,192.8,2728,0.0
+parallel-research,5,0.4,2,0.4,1702.6,584,6.8,590.8,8513,0.0
+self-reflection,5,0.6,3,0.6,837.4,301.4,3.4,304.8,4187,0.0
+no-reflection,5,0.6,3,0.6,549.4,190.4,2.4,192.8,2747,0.0
+no-research,5,0.6,3,0.6,826.2,301.4,3.4,304.8,4131,0.0
+no-evidence,5,0.4,2,0.4,1767.4,567.2,6.8,574,8837,0.0

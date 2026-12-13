@@ -1,0 +1,8 @@
+﻿set,mode,n,correct,rate,tokens,ms,limit
+atlas,free,24,14,0.58333,2852,46131,0
+atlas,oracle,24,18,0.75,2231,10771,0
+atlas_hard,free,32,3,0.09375,5945,24864,0
+atlas_hard,oracle,32,7,0.21875,5624,26524,0
+studex,free,24,8,0.33333,9606,34031,0
+studex,oracle,24,16,0.66667,5884,26218,0
+stress,free,24,6,0.25,8138,29098,0

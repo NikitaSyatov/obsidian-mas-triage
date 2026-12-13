@@ -1,0 +1,12 @@
+﻿metric,arm,n,before,after,improved,declined,tied,p
+top1,BM25,24,21,4,0,17,7,1.53e-05
+top3,BM25,24,18,11,0,7,17,0.015625
+top10,BM25,24,21,19,0,2,22,0.5
+exact,baseline,24,0,4,4,0,20,0.125
+exact,react,24,0,4,4,0,20,0.125
+exact,parallel-research,24,0,0,0,0,24,1.0
+exact,self-reflection,24,0,0,0,0,24,1.0
+exact,no-reflection,24,0,4,4,0,20,0.125
+exact,no-research,24,0,0,0,0,24,1.0
+exact,no-evidence,24,0,0,0,0,24,1.0
+answer,Qwen,24,8,6,2,4,18,0.6875

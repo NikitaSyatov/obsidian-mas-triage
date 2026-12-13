@@ -1,0 +1,8 @@
+﻿set,documents,n,top1,top3,top10,firstTrap,meanRecall10
+atlas,130,22,20,14,14,0,0.81818
+atlas_hard,128,32,28,12,20,0,0.72292
+studex,130,24,21,18,21,0,0.92361
+stress,178,24,4,11,19,20,0.875
+size_control,178,24,22,18,22,0,0.96528
+withdrawn,154,24,4,16,19,20,0.88889
+out_of_scope,154,24,4,16,19,20,0.88889

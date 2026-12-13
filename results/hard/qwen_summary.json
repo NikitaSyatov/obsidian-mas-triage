@@ -1,0 +1,18 @@
+{
+  "ACCEPT_first": {
+    "acceptedValid": 5,
+    "detectedFlawed": 11,
+    "bothCorrect": 1,
+    "accuracy": 0.5
+  },
+  "REVISE_first": {
+    "acceptedValid": 16,
+    "detectedFlawed": 0,
+    "bothCorrect": 0,
+    "accuracy": 0.5
+  },
+  "differentVerdict": 22,
+  "inputTokens": 12102,
+  "outputTokens": 64,
+  "sumMs": 33695
+}

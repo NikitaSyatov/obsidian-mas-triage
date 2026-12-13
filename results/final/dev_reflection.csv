@@ -1,0 +1,6 @@
+﻿question,draft_score,final_score,draft_success,final_success,fixed,regressed,changed,searches,checks,extra_ms,extra_tokens,stop
+dev_01,1.0,1.0,1,1,0,0,0,0,1,381,103,accepted
+dev_02,0.0,0.0,0,0,0,0,0,0,1,273,109,accepted
+dev_03,1.0,1.0,1,1,0,0,0,0,1,278,117,accepted
+dev_04,0,0,0,0,0,0,0,0,1,287,110,accepted
+dev_05,1.0,1.0,1,1,0,0,0,0,1,291,121,accepted

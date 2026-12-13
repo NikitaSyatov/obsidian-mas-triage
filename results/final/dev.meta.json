@@ -1,0 +1,49 @@
+{
+  "maxLlmCalls": 12,
+  "maxUsd": 0.05,
+  "maxInputTokens": 60000,
+  "maxOutputTokens": 12000,
+  "maxTokensPerCall": 1200,
+  "maxSteps": 12,
+  "maxWallClockMs": 120000,
+  "draftCalls": 7,
+  "maxReflectionIterations": 2,
+  "reflectionEnabled": true,
+  "allowFollowUpSearch": true,
+  "shareEvidence": true,
+  "saveIntermediateAnswers": true,
+  "repeats": 1,
+  "variants": {
+    "baseline": {
+      "engine": "baseline"
+    },
+    "react": {
+      "engine": "react"
+    },
+    "parallel-research": {
+      "engine": "parallel-research"
+    },
+    "self-reflection": {
+      "engine": "self-reflection"
+    },
+    "no-reflection": {
+      "engine": "self-reflection",
+      "reflectionEnabled": false
+    },
+    "no-research": {
+      "engine": "self-reflection",
+      "allowFollowUpSearch": false
+    },
+    "no-evidence": {
+      "engine": "parallel-research",
+      "shareEvidence": false
+    }
+  },
+  "model": "local-qwen",
+  "mode": "local-extractive",
+  "modelHash": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "adapterHash": "f2af5075d9bd1bc06761f0d36053894f2cba29e9f9622c110cfcee7aaa07c7a6",
+  "vaultHash": "b7dcc9fdf0091dcfc3f35ae5446fcc1cdb980d8cbbf72d35896b9604c7379039",
+  "questionHash": "7d0eddfd71d9042e4683d681452d14f48636f5a152c75cc925f742f0ec71b697",
+  "threads": 4
+}

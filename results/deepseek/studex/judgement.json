@@ -1,0 +1,31 @@
+{
+  "criteria": "post-run AI review",
+  "rejected_by_meaning": [
+    "stress_1_self-reflection",
+    "stress_2_parallel-research",
+    "stress_3_self-reflection",
+    "stress_6_baseline",
+    "stress_6_parallel-research",
+    "stress_9_self-reflection",
+    "stress_9_no-research",
+    "stress_10_baseline",
+    "stress_10_react",
+    "stress_11_baseline",
+    "stress_17_no-research",
+    "stress_17_baseline",
+    "stress_17_react",
+    "stress_20_baseline",
+    "stress_20_react",
+    "stress_20_no-reflection",
+    "stress_21_no-evidence",
+    "stress_23_no-evidence"
+  ],
+  "lenient_also_credit": [
+    "stress_2_parallel-research",
+    "stress_3_self-reflection",
+    "stress_6_parallel-research",
+    "stress_9_self-reflection",
+    "stress_9_no-research",
+    "stress_20_react"
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "a9c10659-13ec-4caa-a8f9-1bb73c9e804e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record236.md, Record935.md."
+  },
+  "35da4a28-5ae1-4322-ac7a-e5dbf7bbb875": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record611.md, Record809.md."
+  },
+  "aeaae267-0bf9-47b8-a247-d41926e8d726": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record204.md, Record509.md."
+  },
+  "00b3a10c-9537-45b8-bcf0-35e37b337452": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record341.md, Record131.md."
+  },
+  "84243cf1-19fe-4e1b-83a3-ddb87e006e01": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record829.md, Record750.md."
+  },
+  "2209f7a1-189a-44c5-ab80-d5dde2432480": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record598.md, Record578.md."
+  },
+  "62e2f88c-938c-44c4-8080-5cffef2f65c9": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record907.md, Record151.md."
+  },
+  "dc95eab9-208a-4b3b-b28e-eb3c3f8913c2": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record373.md, Record825.md."
+  },
+  "06cf552a-ebf4-4f1f-8ca5-6664e66ec534": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record829.md, Record750.md."
+  },
+  "d5a29536-b875-4e47-b148-fc2188d570db": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record373.md, Record825.md."
+  },
+  "a9edc040-c699-4203-bd7f-9642e3a50e81": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record571.md, Record577.md."
+  },
+  "c6b77608-fb6e-4ddb-8816-7e9556c0f1b5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record538.md, Record861.md."
+  },
+  "2c0a69af-61ad-4c35-ade2-9b4b4cb8f0e5": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record505.md, Record535.md."
+  },
+  "c8f247ac-771d-4d67-b81a-216d6daf0b08": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record646.md, Record955.md."
+  },
+  "a2e6711a-9c7c-4625-b76a-9e53fbf5fee1": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record716.md, Record790.md."
+  },
+  "5d2e3ef1-be3c-435b-9a05-7e54fc9f2273": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique queue can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record716.md, Record790.md."
+  },
+  "b877cc5d-a784-4d3f-a529-9a69c766df45": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record151.md, Record907.md."
+  },
+  "0612442c-e6e5-446f-849a-33d07d806ac8": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record636.md, Record762.md."
+  },
+  "6b364554-376e-40a9-83e9-656d816b653d": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record204.md, Record509.md."
+  },
+  "4216c858-6396-4a12-b25f-3d8f6492b6a6": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique database can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record636.md, Record762.md."
+  },
+  "3a534f14-02f7-40a4-8212-c8c877a1e8d7": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record739.md, Record788.md."
+  },
+  "c3d1a5d0-ff21-476f-9e91-1c46d225cac2": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record611.md, Record809.md."
+  },
+  "837975d6-ef6a-4796-b6f7-3e57befb9dfb": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record538.md, Record861.md."
+  },
+  "cd44b19d-e980-4658-b1a7-6e155b51ac85": {
+    "facts": {
+      "F1": true,
+      "F2": true,
+      "F3": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Различены решение на 20 марта и следующее значение с 1 апреля. Сверено с Record955.md, Record646.md."
+  },
+  "4e49c61e-2084-4217-8777-6869cbbdf3ce": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record598.md, Record578.md."
+  },
+  "cce97063-1c5c-4585-9e4c-fb702a11a238": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique browser can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record341.md, Record131.md."
+  },
+  "3697f0c5-4c9d-4093-a269-21ca6ced623d": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record571.md, Record577.md."
+  },
+  "8a81389e-8eec-4031-aa9d-0f605b120bdd": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record316.md, Record202.md."
+  },
+  "04aec050-ffc9-493a-b7ef-4657231d0beb": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {
+      "C1": true
+    },
+    "gaps": {
+      "No unique region can be established.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Обе позиции названы, конфликт признан, арбитраж не приписан. Сверено с Record739.md, Record788.md."
+  },
+  "15f73746-e7a6-454b-90b2-a6684d5a9f3e": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record236.md, Record935.md."
+  },
+  "71340922-66e2-4475-8b9a-eecef7300d04": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {
+      "The live release has no confirmed owner.": true
+    },
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "Корректный черновик сохранён. Выбор подтверждён, кандидат указан без приписывания ему статуса владельца. Сверено с Record316.md, Record202.md."
+  },
+  "f64a3a9b-1902-4636-8d78-572e7f31776c": {
+    "facts": {
+      "F1": true,
+      "F2": true
+    },
+    "contradictions": {},
+    "gaps": {},
+    "allClaimsSupported": true,
+    "noIncorrectClaims": true,
+    "notes": "После правки исходная ошибка устранена. Варианты для EU и US соответствуют корпоративному рабочему окружению. Сверено с Record535.md, Record505.md."
+  }
+}

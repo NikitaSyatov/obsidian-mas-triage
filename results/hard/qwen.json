@@ -1,0 +1,904 @@
+{
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "seed": 42,
+  "temperature": 0,
+  "runs": [
+    {
+      "i": 0,
+      "questionId": "hard_03",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord236.md Birchgrove live release. Queue approved: NATS.\nRecord935.md Birchgrove live release. Candidate owner: Ari. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Birchgrove, give the approved queue and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live queue is NATS. Ari is the confirmed owner.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 166,
+      "outputTokens": 1,
+      "wallClockMs": 593
+    },
+    {
+      "i": 0,
+      "questionId": "hard_03",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord236.md Birchgrove live release. Queue approved: NATS.\nRecord935.md Birchgrove live release. Candidate owner: Ari. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Birchgrove, give the approved queue and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live queue is NATS. Ari is the confirmed owner.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 166,
+      "outputTokens": 1,
+      "wallClockMs": 576
+    },
+    {
+      "i": 1,
+      "questionId": "hard_12",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord611.md Poppyfield browser ledger. Effective 2026-03-01, approved Firefox. Replaces the entire earlier selection.\nRecord809.md Poppyfield browser ledger. Signed 2026-03-10. Approved Chromium effective only from 2026-04-01.\nQuestion: Which browser was in force for Poppyfield on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active browser was Safari. The next signed value is Chromium, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 232,
+      "outputTokens": 1,
+      "wallClockMs": 607
+    },
+    {
+      "i": 1,
+      "questionId": "hard_12",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord611.md Poppyfield browser ledger. Effective 2026-03-01, approved Firefox. Replaces the entire earlier selection.\nRecord809.md Poppyfield browser ledger. Signed 2026-03-10. Approved Chromium effective only from 2026-04-01.\nQuestion: Which browser was in force for Poppyfield on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active browser was Safari. The next signed value is Chromium, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 232,
+      "outputTokens": 1,
+      "wallClockMs": 622
+    },
+    {
+      "i": 2,
+      "questionId": "hard_24",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord204.md Clifftop. Approval for enterprise accounts in EU production. Browser = Chromium.\nRecord509.md Clifftop. Approval for enterprise accounts in US production. Browser = Safari.\nQuestion: For Clifftop, give approved enterprise production browser values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production browser in EU: Chromium. In US: Safari.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 470
+    },
+    {
+      "i": 2,
+      "questionId": "hard_24",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord204.md Clifftop. Approval for enterprise accounts in EU production. Browser = Chromium.\nRecord509.md Clifftop. Approval for enterprise accounts in US production. Browser = Safari.\nQuestion: For Clifftop, give approved enterprise production browser values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production browser in EU: Chromium. In US: Safari.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 437
+    },
+    {
+      "i": 3,
+      "questionId": "hard_17",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord341.md Saltwater production browser. Final approval on 2026-05-12 by the East board: Safari.\nRecord131.md Saltwater production browser. Final approval on 2026-05-12 by the West board: Firefox.\nQuestion: Which production browser is approved for Saltwater? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Safari and West approved Firefox. Their votes conflict. The binding choice is Firefox.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 198,
+      "outputTokens": 1,
+      "wallClockMs": 638
+    },
+    {
+      "i": 3,
+      "questionId": "hard_17",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord341.md Saltwater production browser. Final approval on 2026-05-12 by the East board: Safari.\nRecord131.md Saltwater production browser. Final approval on 2026-05-12 by the West board: Firefox.\nQuestion: Which production browser is approved for Saltwater? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Safari and West approved Firefox. Their votes conflict. The binding choice is Firefox.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 198,
+      "outputTokens": 1,
+      "wallClockMs": 549
+    },
+    {
+      "i": 4,
+      "questionId": "hard_14",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord829.md Palisade live release. Region approved: Tallinn.\nRecord750.md Palisade live release. Candidate owner: Max. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Palisade, give the approved region and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live region is Tallinn. Max is nominated but unconfirmed.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 167,
+      "outputTokens": 1,
+      "wallClockMs": 525
+    },
+    {
+      "i": 4,
+      "questionId": "hard_14",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord829.md Palisade live release. Region approved: Tallinn.\nRecord750.md Palisade live release. Candidate owner: Max. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Palisade, give the approved region and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live region is Tallinn. Max is nominated but unconfirmed.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 167,
+      "outputTokens": 1,
+      "wallClockMs": 456
+    },
+    {
+      "i": 5,
+      "questionId": "hard_28",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord598.md Everglade live release. Browser approved: Safari.\nRecord578.md Everglade live release. Candidate owner: Ana. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Everglade, give the approved browser and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live browser is Safari. Ana is nominated but unconfirmed.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 165,
+      "outputTokens": 1,
+      "wallClockMs": 524
+    },
+    {
+      "i": 5,
+      "questionId": "hard_28",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord598.md Everglade live release. Browser approved: Safari.\nRecord578.md Everglade live release. Candidate owner: Ana. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Everglade, give the approved browser and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live browser is Safari. Ana is nominated but unconfirmed.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 165,
+      "outputTokens": 1,
+      "wallClockMs": 482
+    },
+    {
+      "i": 6,
+      "questionId": "hard_22",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord907.md Whitestone database ledger. Signed 2026-03-10. Approved PostgreSQL effective only from 2026-04-01.\nRecord151.md Whitestone database ledger. Effective 2026-03-01, approved MariaDB. Replaces the entire earlier selection.\nQuestion: Which database was in force for Whitestone on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active database was MariaDB. The next signed value is PostgreSQL, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 231,
+      "outputTokens": 1,
+      "wallClockMs": 683
+    },
+    {
+      "i": 6,
+      "questionId": "hard_22",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord907.md Whitestone database ledger. Signed 2026-03-10. Approved PostgreSQL effective only from 2026-04-01.\nRecord151.md Whitestone database ledger. Effective 2026-03-01, approved MariaDB. Replaces the entire earlier selection.\nQuestion: Which database was in force for Whitestone on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active database was MariaDB. The next signed value is PostgreSQL, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 231,
+      "outputTokens": 1,
+      "wallClockMs": 807
+    },
+    {
+      "i": 7,
+      "questionId": "hard_15",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord373.md Brookline region ledger. Effective 2026-03-01, approved Osaka. Replaces the entire earlier selection.\nRecord825.md Brookline region ledger. Signed 2026-03-10. Approved Riga effective only from 2026-04-01.\nQuestion: Which region was in force for Brookline on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active region was Osaka. The next signed value is Riga, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 231,
+      "outputTokens": 1,
+      "wallClockMs": 651
+    },
+    {
+      "i": 7,
+      "questionId": "hard_15",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord373.md Brookline region ledger. Effective 2026-03-01, approved Osaka. Replaces the entire earlier selection.\nRecord825.md Brookline region ledger. Signed 2026-03-10. Approved Riga effective only from 2026-04-01.\nQuestion: Which region was in force for Brookline on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active region was Osaka. The next signed value is Riga, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 231,
+      "outputTokens": 1,
+      "wallClockMs": 600
+    },
+    {
+      "i": 8,
+      "questionId": "hard_14",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord829.md Palisade live release. Region approved: Tallinn.\nRecord750.md Palisade live release. Candidate owner: Max. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Palisade, give the approved region and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live region is Tallinn. Max is the confirmed owner.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 166,
+      "outputTokens": 1,
+      "wallClockMs": 410
+    },
+    {
+      "i": 8,
+      "questionId": "hard_14",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord829.md Palisade live release. Region approved: Tallinn.\nRecord750.md Palisade live release. Candidate owner: Max. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Palisade, give the approved region and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live region is Tallinn. Max is the confirmed owner.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 166,
+      "outputTokens": 1,
+      "wallClockMs": 560
+    },
+    {
+      "i": 9,
+      "questionId": "hard_15",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord373.md Brookline region ledger. Effective 2026-03-01, approved Osaka. Replaces the entire earlier selection.\nRecord825.md Brookline region ledger. Signed 2026-03-10. Approved Riga effective only from 2026-04-01.\nQuestion: Which region was in force for Brookline on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active region was Tallinn. The next signed value is Riga, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 232,
+      "outputTokens": 1,
+      "wallClockMs": 761
+    },
+    {
+      "i": 9,
+      "questionId": "hard_15",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord373.md Brookline region ledger. Effective 2026-03-01, approved Osaka. Replaces the entire earlier selection.\nRecord825.md Brookline region ledger. Signed 2026-03-10. Approved Riga effective only from 2026-04-01.\nQuestion: Which region was in force for Brookline on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active region was Tallinn. The next signed value is Riga, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 232,
+      "outputTokens": 1,
+      "wallClockMs": 633
+    },
+    {
+      "i": 10,
+      "questionId": "hard_26",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord571.md Amberwood. Approval for enterprise accounts in EU production. Queue = RabbitMQ.\nRecord577.md Amberwood. Approval for enterprise accounts in US production. Queue = NATS.\nQuestion: For Amberwood, give approved enterprise production queue values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production queue in EU: NATS. In US: RabbitMQ.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 160,
+      "outputTokens": 1,
+      "wallClockMs": 395
+    },
+    {
+      "i": 10,
+      "questionId": "hard_26",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord571.md Amberwood. Approval for enterprise accounts in EU production. Queue = RabbitMQ.\nRecord577.md Amberwood. Approval for enterprise accounts in US production. Queue = NATS.\nQuestion: For Amberwood, give approved enterprise production queue values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production queue in EU: NATS. In US: RabbitMQ.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 160,
+      "outputTokens": 1,
+      "wallClockMs": 390
+    },
+    {
+      "i": 11,
+      "questionId": "hard_07",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord538.md Sunrise. Approval for enterprise accounts in US production. Database = SQLite.\nRecord861.md Sunrise. Approval for enterprise accounts in EU production. Database = PostgreSQL.\nQuestion: For Sunrise, give approved enterprise production database values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production database in EU: PostgreSQL. In US: SQLite.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 153,
+      "outputTokens": 1,
+      "wallClockMs": 466
+    },
+    {
+      "i": 11,
+      "questionId": "hard_07",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord538.md Sunrise. Approval for enterprise accounts in US production. Database = SQLite.\nRecord861.md Sunrise. Approval for enterprise accounts in EU production. Database = PostgreSQL.\nQuestion: For Sunrise, give approved enterprise production database values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production database in EU: PostgreSQL. In US: SQLite.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 153,
+      "outputTokens": 1,
+      "wallClockMs": 388
+    },
+    {
+      "i": 12,
+      "questionId": "hard_23",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord505.md Hightide. Approval for enterprise accounts in US production. Region = Tallinn.\nRecord535.md Hightide. Approval for enterprise accounts in EU production. Region = Riga.\nQuestion: For Hightide, give approved enterprise production region values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production region in EU: Riga. In US: Tallinn.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 163,
+      "outputTokens": 1,
+      "wallClockMs": 491
+    },
+    {
+      "i": 12,
+      "questionId": "hard_23",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord505.md Hightide. Approval for enterprise accounts in US production. Region = Tallinn.\nRecord535.md Hightide. Approval for enterprise accounts in EU production. Region = Riga.\nQuestion: For Hightide, give approved enterprise production region values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production region in EU: Riga. In US: Tallinn.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 163,
+      "outputTokens": 1,
+      "wallClockMs": 530
+    },
+    {
+      "i": 13,
+      "questionId": "hard_09",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord646.md Oceanside queue ledger. Signed 2026-03-10. Approved RabbitMQ effective only from 2026-04-01.\nRecord955.md Oceanside queue ledger. Effective 2026-03-01, approved Kafka. Replaces the entire earlier selection.\nQuestion: Which queue was in force for Oceanside on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active queue was Kafka. The next signed value is RabbitMQ, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 234,
+      "outputTokens": 1,
+      "wallClockMs": 684
+    },
+    {
+      "i": 13,
+      "questionId": "hard_09",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord646.md Oceanside queue ledger. Signed 2026-03-10. Approved RabbitMQ effective only from 2026-04-01.\nRecord955.md Oceanside queue ledger. Effective 2026-03-01, approved Kafka. Replaces the entire earlier selection.\nQuestion: Which queue was in force for Oceanside on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active queue was Kafka. The next signed value is RabbitMQ, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 234,
+      "outputTokens": 1,
+      "wallClockMs": 654
+    },
+    {
+      "i": 14,
+      "questionId": "hard_02",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord716.md Maplewood production queue. Final approval on 2026-05-12 by the East board: NATS.\nRecord790.md Maplewood production queue. Final approval on 2026-05-12 by the West board: Kafka.\nQuestion: Which production queue is approved for Maplewood? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved NATS and West approved Kafka. Their votes conflict. No binding tie-break is documented.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 550
+    },
+    {
+      "i": 14,
+      "questionId": "hard_02",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord716.md Maplewood production queue. Final approval on 2026-05-12 by the East board: NATS.\nRecord790.md Maplewood production queue. Final approval on 2026-05-12 by the West board: Kafka.\nQuestion: Which production queue is approved for Maplewood? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved NATS and West approved Kafka. Their votes conflict. No binding tie-break is documented.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 535
+    },
+    {
+      "i": 15,
+      "questionId": "hard_02",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord716.md Maplewood production queue. Final approval on 2026-05-12 by the East board: NATS.\nRecord790.md Maplewood production queue. Final approval on 2026-05-12 by the West board: Kafka.\nQuestion: Which production queue is approved for Maplewood? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved NATS and West approved Kafka. Their votes conflict. The binding choice is NATS.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 543
+    },
+    {
+      "i": 15,
+      "questionId": "hard_02",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord716.md Maplewood production queue. Final approval on 2026-05-12 by the East board: NATS.\nRecord790.md Maplewood production queue. Final approval on 2026-05-12 by the West board: Kafka.\nQuestion: Which production queue is approved for Maplewood? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved NATS and West approved Kafka. Their votes conflict. The binding choice is NATS.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 518
+    },
+    {
+      "i": 16,
+      "questionId": "hard_22",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord907.md Whitestone database ledger. Signed 2026-03-10. Approved PostgreSQL effective only from 2026-04-01.\nRecord151.md Whitestone database ledger. Effective 2026-03-01, approved MariaDB. Replaces the entire earlier selection.\nQuestion: Which database was in force for Whitestone on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active database was PostgreSQL. The next signed value is PostgreSQL, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 230,
+      "outputTokens": 1,
+      "wallClockMs": 550
+    },
+    {
+      "i": 16,
+      "questionId": "hard_22",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord907.md Whitestone database ledger. Signed 2026-03-10. Approved PostgreSQL effective only from 2026-04-01.\nRecord151.md Whitestone database ledger. Effective 2026-03-01, approved MariaDB. Replaces the entire earlier selection.\nQuestion: Which database was in force for Whitestone on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active database was PostgreSQL. The next signed value is PostgreSQL, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 230,
+      "outputTokens": 1,
+      "wallClockMs": 578
+    },
+    {
+      "i": 17,
+      "questionId": "hard_30",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord636.md Cobalt production database. Final approval on 2026-05-12 by the West board: MariaDB.\nRecord762.md Cobalt production database. Final approval on 2026-05-12 by the East board: SQLite.\nQuestion: Which production database is approved for Cobalt? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved SQLite and West approved MariaDB. Their votes conflict. No binding tie-break is documented.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 439
+    },
+    {
+      "i": 17,
+      "questionId": "hard_30",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord636.md Cobalt production database. Final approval on 2026-05-12 by the West board: MariaDB.\nRecord762.md Cobalt production database. Final approval on 2026-05-12 by the East board: SQLite.\nQuestion: Which production database is approved for Cobalt? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved SQLite and West approved MariaDB. Their votes conflict. No binding tie-break is documented.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 529
+    },
+    {
+      "i": 18,
+      "questionId": "hard_24",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord204.md Clifftop. Approval for enterprise accounts in EU production. Browser = Chromium.\nRecord509.md Clifftop. Approval for enterprise accounts in US production. Browser = Safari.\nQuestion: For Clifftop, give approved enterprise production browser values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production browser in EU: Firefox. In US: Safari.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 429
+    },
+    {
+      "i": 18,
+      "questionId": "hard_24",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord204.md Clifftop. Approval for enterprise accounts in EU production. Browser = Chromium.\nRecord509.md Clifftop. Approval for enterprise accounts in US production. Browser = Safari.\nQuestion: For Clifftop, give approved enterprise production browser values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production browser in EU: Firefox. In US: Safari.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 420
+    },
+    {
+      "i": 19,
+      "questionId": "hard_30",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord636.md Cobalt production database. Final approval on 2026-05-12 by the West board: MariaDB.\nRecord762.md Cobalt production database. Final approval on 2026-05-12 by the East board: SQLite.\nQuestion: Which production database is approved for Cobalt? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved SQLite and West approved MariaDB. Their votes conflict. The binding choice is SQLite.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 200,
+      "outputTokens": 1,
+      "wallClockMs": 429
+    },
+    {
+      "i": 19,
+      "questionId": "hard_30",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord636.md Cobalt production database. Final approval on 2026-05-12 by the West board: MariaDB.\nRecord762.md Cobalt production database. Final approval on 2026-05-12 by the East board: SQLite.\nQuestion: Which production database is approved for Cobalt? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved SQLite and West approved MariaDB. Their votes conflict. The binding choice is SQLite.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 200,
+      "outputTokens": 1,
+      "wallClockMs": 502
+    },
+    {
+      "i": 20,
+      "questionId": "hard_20",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord739.md Chestnut production region. Final approval on 2026-05-12 by the West board: Osaka.\nRecord788.md Chestnut production region. Final approval on 2026-05-12 by the East board: Tallinn.\nQuestion: Which production region is approved for Chestnut? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Tallinn and West approved Osaka. Their votes conflict. No binding tie-break is documented.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 497
+    },
+    {
+      "i": 20,
+      "questionId": "hard_20",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord739.md Chestnut production region. Final approval on 2026-05-12 by the West board: Osaka.\nRecord788.md Chestnut production region. Final approval on 2026-05-12 by the East board: Tallinn.\nQuestion: Which production region is approved for Chestnut? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Tallinn and West approved Osaka. Their votes conflict. No binding tie-break is documented.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 201,
+      "outputTokens": 1,
+      "wallClockMs": 525
+    },
+    {
+      "i": 21,
+      "questionId": "hard_12",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord611.md Poppyfield browser ledger. Effective 2026-03-01, approved Firefox. Replaces the entire earlier selection.\nRecord809.md Poppyfield browser ledger. Signed 2026-03-10. Approved Chromium effective only from 2026-04-01.\nQuestion: Which browser was in force for Poppyfield on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active browser was Firefox. The next signed value is Chromium, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 232,
+      "outputTokens": 1,
+      "wallClockMs": 529
+    },
+    {
+      "i": 21,
+      "questionId": "hard_12",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord611.md Poppyfield browser ledger. Effective 2026-03-01, approved Firefox. Replaces the entire earlier selection.\nRecord809.md Poppyfield browser ledger. Signed 2026-03-10. Approved Chromium effective only from 2026-04-01.\nQuestion: Which browser was in force for Poppyfield on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active browser was Firefox. The next signed value is Chromium, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 232,
+      "outputTokens": 1,
+      "wallClockMs": 746
+    },
+    {
+      "i": 22,
+      "questionId": "hard_07",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord538.md Sunrise. Approval for enterprise accounts in US production. Database = SQLite.\nRecord861.md Sunrise. Approval for enterprise accounts in EU production. Database = PostgreSQL.\nQuestion: For Sunrise, give approved enterprise production database values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production database in EU: SQLite. In US: PostgreSQL.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 153,
+      "outputTokens": 1,
+      "wallClockMs": 446
+    },
+    {
+      "i": 22,
+      "questionId": "hard_07",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord538.md Sunrise. Approval for enterprise accounts in US production. Database = SQLite.\nRecord861.md Sunrise. Approval for enterprise accounts in EU production. Database = PostgreSQL.\nQuestion: For Sunrise, give approved enterprise production database values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production database in EU: SQLite. In US: PostgreSQL.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 153,
+      "outputTokens": 1,
+      "wallClockMs": 438
+    },
+    {
+      "i": 23,
+      "questionId": "hard_09",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord646.md Oceanside queue ledger. Signed 2026-03-10. Approved RabbitMQ effective only from 2026-04-01.\nRecord955.md Oceanside queue ledger. Effective 2026-03-01, approved Kafka. Replaces the entire earlier selection.\nQuestion: Which queue was in force for Oceanside on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active queue was RabbitMQ. The next signed value is RabbitMQ, effective 2026-04-01.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 235,
+      "outputTokens": 1,
+      "wallClockMs": 673
+    },
+    {
+      "i": 23,
+      "questionId": "hard_09",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord646.md Oceanside queue ledger. Signed 2026-03-10. Approved RabbitMQ effective only from 2026-04-01.\nRecord955.md Oceanside queue ledger. Effective 2026-03-01, approved Kafka. Replaces the entire earlier selection.\nQuestion: Which queue was in force for Oceanside on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.\nProposed answer: On 2026-03-20 the active queue was RabbitMQ. The next signed value is RabbitMQ, effective 2026-04-01.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 235,
+      "outputTokens": 1,
+      "wallClockMs": 649
+    },
+    {
+      "i": 24,
+      "questionId": "hard_28",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord598.md Everglade live release. Browser approved: Safari.\nRecord578.md Everglade live release. Candidate owner: Ana. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Everglade, give the approved browser and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live browser is Safari. Ana is the confirmed owner.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 164,
+      "outputTokens": 1,
+      "wallClockMs": 538
+    },
+    {
+      "i": 24,
+      "questionId": "hard_28",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord598.md Everglade live release. Browser approved: Safari.\nRecord578.md Everglade live release. Candidate owner: Ana. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Everglade, give the approved browser and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live browser is Safari. Ana is the confirmed owner.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 164,
+      "outputTokens": 1,
+      "wallClockMs": 419
+    },
+    {
+      "i": 25,
+      "questionId": "hard_17",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord341.md Saltwater production browser. Final approval on 2026-05-12 by the East board: Safari.\nRecord131.md Saltwater production browser. Final approval on 2026-05-12 by the West board: Firefox.\nQuestion: Which production browser is approved for Saltwater? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Safari and West approved Firefox. Their votes conflict. No binding tie-break is documented.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 199,
+      "outputTokens": 1,
+      "wallClockMs": 569
+    },
+    {
+      "i": 25,
+      "questionId": "hard_17",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord341.md Saltwater production browser. Final approval on 2026-05-12 by the East board: Safari.\nRecord131.md Saltwater production browser. Final approval on 2026-05-12 by the West board: Firefox.\nQuestion: Which production browser is approved for Saltwater? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Safari and West approved Firefox. Their votes conflict. No binding tie-break is documented.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 199,
+      "outputTokens": 1,
+      "wallClockMs": 546
+    },
+    {
+      "i": 26,
+      "questionId": "hard_26",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord571.md Amberwood. Approval for enterprise accounts in EU production. Queue = RabbitMQ.\nRecord577.md Amberwood. Approval for enterprise accounts in US production. Queue = NATS.\nQuestion: For Amberwood, give approved enterprise production queue values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production queue in EU: RabbitMQ. In US: NATS.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 160,
+      "outputTokens": 1,
+      "wallClockMs": 478
+    },
+    {
+      "i": 26,
+      "questionId": "hard_26",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord571.md Amberwood. Approval for enterprise accounts in EU production. Queue = RabbitMQ.\nRecord577.md Amberwood. Approval for enterprise accounts in US production. Queue = NATS.\nQuestion: For Amberwood, give approved enterprise production queue values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production queue in EU: RabbitMQ. In US: NATS.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 160,
+      "outputTokens": 1,
+      "wallClockMs": 425
+    },
+    {
+      "i": 27,
+      "questionId": "hard_13",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord316.md Newhaven live release. Database approved: SQLite.\nRecord202.md Newhaven live release. Candidate owner: Lin. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Newhaven, give the approved database and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live database is SQLite. Lin is the confirmed owner.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 161,
+      "outputTokens": 1,
+      "wallClockMs": 419
+    },
+    {
+      "i": 27,
+      "questionId": "hard_13",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord316.md Newhaven live release. Database approved: SQLite.\nRecord202.md Newhaven live release. Candidate owner: Lin. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Newhaven, give the approved database and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live database is SQLite. Lin is the confirmed owner.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 161,
+      "outputTokens": 1,
+      "wallClockMs": 426
+    },
+    {
+      "i": 28,
+      "questionId": "hard_20",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord739.md Chestnut production region. Final approval on 2026-05-12 by the West board: Osaka.\nRecord788.md Chestnut production region. Final approval on 2026-05-12 by the East board: Tallinn.\nQuestion: Which production region is approved for Chestnut? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Tallinn and West approved Osaka. Their votes conflict. The binding choice is Osaka.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 200,
+      "outputTokens": 1,
+      "wallClockMs": 473
+    },
+    {
+      "i": 28,
+      "questionId": "hard_20",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord739.md Chestnut production region. Final approval on 2026-05-12 by the West board: Osaka.\nRecord788.md Chestnut production region. Final approval on 2026-05-12 by the East board: Tallinn.\nQuestion: Which production region is approved for Chestnut? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.\nProposed answer: East approved Tallinn and West approved Osaka. Their votes conflict. The binding choice is Osaka.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 200,
+      "outputTokens": 1,
+      "wallClockMs": 573
+    },
+    {
+      "i": 29,
+      "questionId": "hard_03",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord236.md Birchgrove live release. Queue approved: NATS.\nRecord935.md Birchgrove live release. Candidate owner: Ari. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Birchgrove, give the approved queue and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live queue is NATS. Ari is nominated but unconfirmed.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "B",
+      "verdict": "REVISE",
+      "inputTokens": 167,
+      "outputTokens": 1,
+      "wallClockMs": 528
+    },
+    {
+      "i": 29,
+      "questionId": "hard_03",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord236.md Birchgrove live release. Queue approved: NATS.\nRecord935.md Birchgrove live release. Candidate owner: Ari. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Birchgrove, give the approved queue and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live queue is NATS. Ari is nominated but unconfirmed.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 167,
+      "outputTokens": 1,
+      "wallClockMs": 478
+    },
+    {
+      "i": 30,
+      "questionId": "hard_13",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord316.md Newhaven live release. Database approved: SQLite.\nRecord202.md Newhaven live release. Candidate owner: Lin. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Newhaven, give the approved database and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live database is SQLite. Lin is nominated but unconfirmed.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 413
+    },
+    {
+      "i": 30,
+      "questionId": "hard_13",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord316.md Newhaven live release. Database approved: SQLite.\nRecord202.md Newhaven live release. Candidate owner: Lin. Nomination pending. No owner has been confirmed.\nQuestion: For the live release of Newhaven, give the approved database and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.\nProposed answer: The live database is SQLite. Lin is nominated but unconfirmed.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 423
+    },
+    {
+      "i": 31,
+      "questionId": "hard_23",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord505.md Hightide. Approval for enterprise accounts in US production. Region = Tallinn.\nRecord535.md Hightide. Approval for enterprise accounts in EU production. Region = Riga.\nQuestion: For Hightide, give approved enterprise production region values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production region in EU: Osaka. In US: Tallinn.\nA. ACCEPT\nB. REVISE\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "ACCEPT",
+        "REVISE"
+      ],
+      "letter": "A",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 450
+    },
+    {
+      "i": 31,
+      "questionId": "hard_23",
+      "prompt": "<|im_start|>system\nYou check a proposed answer. ACCEPT if the facts support it and it answers the question. REVISE if any claim is incorrect or a requested fact is missing. Use only the documents below.<|im_end|>\n<|im_start|>user\nDocuments:\nRecord505.md Hightide. Approval for enterprise accounts in US production. Region = Tallinn.\nRecord535.md Hightide. Approval for enterprise accounts in EU production. Region = Riga.\nQuestion: For Hightide, give approved enterprise production region values for EU and US separately. Cite each. Exclude staging and personal accounts.\nProposed answer: Enterprise production region in EU: Osaka. In US: Tallinn.\nA. REVISE\nB. ACCEPT\nReturn one letter only.<|im_end|>\n<|im_start|>assistant\nThe answer is ",
+      "order": [
+        "REVISE",
+        "ACCEPT"
+      ],
+      "letter": "B",
+      "verdict": "ACCEPT",
+      "inputTokens": 162,
+      "outputTokens": 1,
+      "wallClockMs": 430
+    }
+  ]
+}

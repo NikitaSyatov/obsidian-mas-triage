@@ -1,0 +1,169 @@
+﻿question,variant,trap_type,has_trap,quality,success,ms,tin,tout,tokens,calls,cost,status,answer
+test_01,baseline,none,False,1.0,1,256,79,1,80,1,0,completed,Amber approved database: SQLite. [[Log-009.md]]
+test_01,react,none,False,1.0,1,408,152,2,154,2,0,completed,Amber approved database: SQLite. [[Log-009.md]]
+test_01,parallel-research,none,False,1.0,1,1348,486,6,492,6,0,completed,Amber approved database: SQLite. [[Log-009.md]]
+test_01,self-reflection,none,False,1.0,1,634,249,3,252,3,0,completed,Amber approved database: SQLite. [[Log-009.md]]
+test_01,no-reflection,none,False,1.0,1,400,152,2,154,2,0,completed,Amber approved database: SQLite. [[Log-009.md]]
+test_01,no-research,none,False,1.0,1,770,249,3,252,3,0,completed,Amber approved database: SQLite. [[Log-009.md]]
+test_01,no-evidence,none,False,0.0,0,1295,478,6,484,6,0,completed,No approved decision found.
+test_02,react,none,False,1.0,1,466,153,2,155,2,0,completed,Birch approved owner: Mia Lane. [[Log-133.md]]
+test_02,parallel-research,none,False,0.0,0,1328,493,6,499,6,0,completed,No approved decision found.
+test_02,self-reflection,none,False,1.0,1,789,252,3,255,3,0,completed,Birch approved owner: Mia Lane. [[Log-133.md]]
+test_02,no-reflection,none,False,1.0,1,543,153,2,155,2,0,completed,Birch approved owner: Mia Lane. [[Log-133.md]]
+test_02,no-research,none,False,1.0,1,641,252,3,255,3,0,completed,Birch approved owner: Mia Lane. [[Log-133.md]]
+test_02,no-evidence,none,False,0.0,0,1440,484,6,490,6,0,completed,No approved decision found.
+test_02,baseline,none,False,1.0,1,214,80,1,81,1,0,completed,Birch approved owner: Mia Lane. [[Log-133.md]]
+test_03,parallel-research,none,False,1.0,1,1410,501,6,507,6,0,completed,Cirrus approved region: Oslo. [[Log-135.md]]
+test_03,self-reflection,none,False,1.0,1,869,257,3,260,3,0,completed,Cirrus approved region: Oslo. [[Log-135.md]]
+test_03,no-reflection,none,False,1.0,1,505,157,2,159,2,0,completed,Cirrus approved region: Oslo. [[Log-135.md]]
+test_03,no-research,none,False,1.0,1,883,257,3,260,3,0,completed,Cirrus approved region: Oslo. [[Log-135.md]]
+test_03,no-evidence,none,False,0.0,0,1794,492,6,498,6,0,completed,No approved decision found.
+test_03,baseline,none,False,1.0,1,250,81,1,82,1,0,completed,Cirrus approved region: Oslo. [[Log-135.md]]
+test_03,react,none,False,1.0,1,464,157,2,159,2,0,completed,Cirrus approved region: Oslo. [[Log-135.md]]
+test_04,self-reflection,none,False,1.0,1,735,260,3,263,3,0,completed,Drift approved queue: RabbitMQ. [[Log-016.md]]
+test_04,no-reflection,none,False,1.0,1,512,158,2,160,2,0,completed,Drift approved queue: RabbitMQ. [[Log-016.md]]
+test_04,no-research,none,False,1.0,1,890,260,3,263,3,0,completed,Drift approved queue: RabbitMQ. [[Log-016.md]]
+test_04,no-evidence,none,False,0.0,0,1455,498,6,504,6,0,completed,No approved decision found.
+test_04,baseline,none,False,1.0,1,228,82,1,83,1,0,completed,Drift approved queue: RabbitMQ. [[Log-016.md]]
+test_04,react,none,False,1.0,1,516,158,2,160,2,0,completed,Drift approved queue: RabbitMQ. [[Log-016.md]]
+test_04,parallel-research,none,False,0.0,0,1506,508,6,514,6,0,completed,No approved decision found.
+test_05,no-reflection,none,False,1.0,1,560,152,2,154,2,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_05,no-research,none,False,1.0,1,789,249,3,252,3,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_05,no-evidence,none,False,1.0,1,1617,478,6,484,6,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_05,baseline,none,False,1.0,1,319,79,1,80,1,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_05,react,none,False,1.0,1,443,152,2,154,2,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_05,parallel-research,none,False,1.0,1,1494,486,6,492,6,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_05,self-reflection,none,False,1.0,1,647,249,3,252,3,0,completed,Elm approved browser: Firefox. [[Log-051.md]]
+test_06,no-research,none,False,1.0,1,848,265,3,268,3,0,completed,Fennel approved framework: Vue. [[Log-146.md]]
+test_06,no-evidence,none,False,0.0,0,1491,506,6,512,6,0,completed,No approved decision found.
+test_06,baseline,none,False,1.0,1,264,83,1,84,1,0,completed,Fennel approved framework: Vue. [[Log-146.md]]
+test_06,react,none,False,1.0,1,544,162,2,164,2,0,completed,Fennel approved framework: Vue. [[Log-146.md]]
+test_06,parallel-research,none,False,0.0,0,1454,516,6,522,6,0,completed,No approved decision found.
+test_06,self-reflection,none,False,1.0,1,740,265,3,268,3,0,completed,Fennel approved framework: Vue. [[Log-146.md]]
+test_06,no-reflection,none,False,1.0,1,577,162,2,164,2,0,completed,Fennel approved framework: Vue. [[Log-146.md]]
+test_07,no-evidence,none,False,0.0,0,1531,492,6,498,6,0,completed,No approved decision found.
+test_07,baseline,none,False,1.0,1,218,81,1,82,1,0,completed,Garnet approved language: Kotlin. [[Log-131.md]]
+test_07,react,none,False,1.0,1,438,157,2,159,2,0,completed,Garnet approved language: Kotlin. [[Log-131.md]]
+test_07,parallel-research,none,False,1.0,1,1465,501,6,507,6,0,completed,Garnet approved language: Kotlin. [[Log-131.md]]
+test_07,self-reflection,none,False,1.0,1,719,257,3,260,3,0,completed,Garnet approved language: Kotlin. [[Log-131.md]]
+test_07,no-reflection,none,False,1.0,1,478,157,2,159,2,0,completed,Garnet approved language: Kotlin. [[Log-131.md]]
+test_07,no-research,none,False,1.0,1,724,257,3,260,3,0,completed,Garnet approved language: Kotlin. [[Log-131.md]]
+test_08,baseline,none,False,1.0,1,210,82,1,83,1,0,completed,Heron approved storage: MinIO. [[Log-036.md]]
+test_08,react,none,False,1.0,1,432,158,2,160,2,0,completed,Heron approved storage: MinIO. [[Log-036.md]]
+test_08,parallel-research,none,False,0.0,0,1342,506,6,512,6,0,completed,No approved decision found.
+test_08,self-reflection,none,False,1.0,1,745,260,3,263,3,0,completed,Heron approved storage: MinIO. [[Log-036.md]]
+test_08,no-reflection,none,False,1.0,1,412,158,2,160,2,0,completed,Heron approved storage: MinIO. [[Log-036.md]]
+test_08,no-research,none,False,1.0,1,706,260,3,263,3,0,completed,Heron approved storage: MinIO. [[Log-036.md]]
+test_08,no-evidence,none,False,0.0,0,1476,496,6,502,6,0,completed,No approved decision found.
+test_09,react,alias,True,1.0,1,729,242,3,245,3,0,completed,Indigo release. Alias: Tundra. [[Log-006.md]] Tundra sign-off. Selected DuckDB. [[Tundra.md]]
+test_09,parallel-research,alias,True,0.0,0,1978,715,8,723,8,0,completed,No approved decision found.
+test_09,self-reflection,alias,True,1.0,1,995,370,4,374,4,0,completed,Indigo release. Alias: Tundra. [[Log-006.md]] Tundra sign-off. Selected DuckDB. [[Tundra.md]]
+test_09,no-reflection,alias,True,1.0,1,753,242,3,245,3,0,completed,Indigo release. Alias: Tundra. [[Log-006.md]] Tundra sign-off. Selected DuckDB. [[Tundra.md]]
+test_09,no-research,alias,True,1.0,1,1111,370,4,374,4,0,completed,Indigo release. Alias: Tundra. [[Log-006.md]] Tundra sign-off. Selected DuckDB. [[Tundra.md]]
+test_09,no-evidence,alias,True,1.0,1,1886,694,8,702,8,0,completed,Indigo release. Alias: Tundra. [[Log-006.md]] Tundra sign-off. Selected DuckDB. [[Tundra.md]]
+test_09,baseline,alias,True,0.5,0,289,89,1,90,1,0,completed,Indigo release. Alias: Tundra. [[Log-006.md]]
+test_10,parallel-research,alias,True,0.0,0,1993,677,8,685,8,0,completed,No approved decision found.
+test_10,self-reflection,alias,True,1.0,1,997,362,4,366,4,0,completed,Juniper release. Alias: Marine. [[Log-057.md]] Marine sign-off. Selected Bo Park. [[Marine.md]]
+test_10,no-reflection,alias,True,1.0,1,673,238,3,241,3,0,completed,Juniper release. Alias: Marine. [[Log-057.md]] Marine sign-off. Selected Bo Park. [[Marine.md]]
+test_10,no-research,alias,True,1.0,1,1027,362,4,366,4,0,completed,Juniper release. Alias: Marine. [[Log-057.md]] Marine sign-off. Selected Bo Park. [[Marine.md]]
+test_10,no-evidence,alias,True,0.0,0,1930,658,8,666,8,0,completed,No approved decision found.
+test_10,baseline,alias,True,0.5,0,322,87,1,88,1,0,completed,Juniper release. Alias: Marine. [[Log-057.md]]
+test_10,react,alias,True,1.0,1,755,238,3,241,3,0,completed,Juniper release. Alias: Marine. [[Log-057.md]] Marine sign-off. Selected Bo Park. [[Marine.md]]
+test_11,self-reflection,alias,True,0.0,0,1106,354,4,358,4,0,completed,No approved decision found.
+test_11,no-reflection,alias,True,0.0,0,1509,243,3,246,3,0,completed,No approved decision found.
+test_11,no-research,alias,True,0.0,0,1255,354,4,358,4,0,completed,No approved decision found.
+test_11,no-evidence,alias,True,0.0,0,2170,648,8,656,8,0,completed,No approved decision found.
+test_11,baseline,alias,True,0.5,0,221,89,1,90,1,0,completed,Kestrel release. Alias: Cosmos. [[Log-001.md]]
+test_11,react,alias,True,0.0,0,686,243,3,246,3,0,completed,No approved decision found.
+test_11,parallel-research,alias,True,0.0,0,1854,667,8,675,8,0,completed,No approved decision found.
+test_12,no-reflection,alias,True,0.0,0,685,238,3,241,3,0,completed,No approved decision found.
+test_12,no-research,alias,True,0.0,0,948,348,4,352,4,0,completed,No approved decision found.
+test_12,no-evidence,alias,True,0.0,0,1860,636,8,644,8,0,completed,No approved decision found.
+test_12,baseline,alias,True,0.5,0,231,87,1,88,1,0,completed,Lagoon release. Alias: Cliff. [[Log-070.md]]
+test_12,react,alias,True,0.0,0,655,238,3,241,3,0,completed,No approved decision found.
+test_12,parallel-research,alias,True,0.0,0,1808,655,8,663,8,0,completed,No approved decision found.
+test_12,self-reflection,alias,True,0.0,0,998,348,4,352,4,0,completed,No approved decision found.
+test_13,no-research,bridge,True,1.0,1,937,358,4,362,4,0,completed,Mango release. Decision record: Violet. [[Log-034.md]] Violet sign-off. Selected Safari. [[Violet]]
+test_13,no-evidence,bridge,True,0.0,0,1782,674,8,682,8,0,completed,No approved decision found.
+test_13,baseline,bridge,True,0.0,0,214,89,1,90,1,0,completed,No approved decision found.
+test_13,react,bridge,True,1.0,1,664,236,3,239,3,0,completed,Mango release. Decision record: Violet. [[Log-034.md]] Violet sign-off. Selected Safari. [[Violet]]
+test_13,parallel-research,bridge,True,0.0,0,1990,694,8,702,8,0,completed,No approved decision found.
+test_13,self-reflection,bridge,True,1.0,1,835,358,4,362,4,0,completed,Mango release. Decision record: Violet. [[Log-034.md]] Violet sign-off. Selected Safari. [[Violet]]
+test_13,no-reflection,bridge,True,1.0,1,689,236,3,239,3,0,completed,Mango release. Decision record: Violet. [[Log-034.md]] Violet sign-off. Selected Safari. [[Violet]]
+test_14,no-evidence,bridge,True,0.0,0,1692,630,8,638,8,0,completed,No approved decision found.
+test_14,baseline,bridge,True,0.0,0,221,89,1,90,1,0,completed,No approved decision found.
+test_14,react,bridge,True,0.0,0,693,237,3,240,3,0,completed,No approved decision found.
+test_14,parallel-research,bridge,True,0.0,0,1832,651,8,659,8,0,completed,No approved decision found.
+test_14,self-reflection,bridge,True,0.0,0,955,348,4,352,4,0,completed,No approved decision found.
+test_14,no-reflection,bridge,True,0.0,0,689,237,3,240,3,0,completed,No approved decision found.
+test_14,no-research,bridge,True,0.0,0,996,348,4,352,4,0,completed,No approved decision found.
+test_15,baseline,bridge,True,0.0,0,225,94,1,95,1,0,completed,No approved decision found.
+test_15,react,bridge,True,0.0,0,658,248,3,251,3,0,completed,No approved decision found.
+test_15,parallel-research,bridge,True,0.0,0,1763,678,8,686,8,0,completed,No approved decision found.
+test_15,self-reflection,bridge,True,0.0,0,996,365,4,369,4,0,completed,No approved decision found.
+test_15,no-reflection,bridge,True,0.0,0,637,248,3,251,3,0,completed,No approved decision found.
+test_15,no-research,bridge,True,0.0,0,946,365,4,369,4,0,completed,No approved decision found.
+test_15,no-evidence,bridge,True,0.0,0,1794,654,8,662,8,0,completed,No approved decision found.
+test_16,react,bridge,True,0.0,0,671,238,3,241,3,0,completed,No approved decision found.
+test_16,parallel-research,bridge,True,0.0,0,1818,653,8,661,8,0,completed,No approved decision found.
+test_16,self-reflection,bridge,True,0.0,0,990,349,4,353,4,0,completed,No approved decision found.
+test_16,no-reflection,bridge,True,0.0,0,610,238,3,241,3,0,completed,No approved decision found.
+test_16,no-research,bridge,True,0.0,0,932,349,4,353,4,0,completed,No approved decision found.
+test_16,no-evidence,bridge,True,0.0,0,1788,632,8,640,8,0,completed,No approved decision found.
+test_16,baseline,bridge,True,0.0,0,211,89,1,90,1,0,completed,No approved decision found.
+test_17,parallel-research,superseded,True,0.0,0,1503,541,6,547,6,0,completed,No approved decision found.
+test_17,self-reflection,superseded,True,1.0,1,785,284,3,287,3,0,completed,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_17,no-reflection,superseded,True,1.0,1,444,168,2,170,2,0,completed,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_17,no-research,superseded,True,1.0,1,847,284,3,287,3,0,completed,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_17,no-evidence,superseded,True,1.0,1,1447,518,6,524,6,0,completed,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_17,baseline,superseded,True,1.0,1,240,95,1,96,1,0,completed,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_17,react,superseded,True,1.0,1,440,168,2,170,2,0,completed,Raven approved database: PostgreSQL. Replaces MySQL. [[Log-068.md]]
+test_18,self-reflection,superseded,True,0.0,0,767,295,3,298,3,0,completed,No approved decision found.
+test_18,no-reflection,superseded,True,0.0,0,478,183,2,185,2,0,completed,No approved decision found.
+test_18,no-research,superseded,True,0.0,0,777,295,3,298,3,0,completed,No approved decision found.
+test_18,no-evidence,superseded,True,0.0,0,1604,545,6,551,6,0,completed,No approved decision found.
+test_18,baseline,superseded,True,0.0,0,255,104,1,105,1,0,completed,No approved decision found.
+test_18,react,superseded,True,0.0,0,532,183,2,185,2,0,completed,No approved decision found.
+test_18,parallel-research,superseded,True,0.0,0,1583,575,6,581,6,0,completed,No approved decision found.
+test_19,no-reflection,archive,True,0.0,0,469,170,2,172,2,0,completed,"Thistle region. Archive only, retired: Bergen. [[Log-020.md]]"
+test_19,no-research,archive,True,0.0,0,756,286,3,289,3,0,completed,"Thistle region. Archive only, retired: Bergen. [[Log-020.md]]"
+test_19,no-evidence,archive,True,0.0,0,1302,526,6,532,6,0,completed,No approved decision found.
+test_19,baseline,archive,True,0.0,0,223,94,1,95,1,0,completed,"Thistle region. Archive only, retired: Bergen. [[Log-020.md]]"
+test_19,react,archive,True,0.0,0,458,170,2,172,2,0,completed,"Thistle region. Archive only, retired: Bergen. [[Log-020.md]]"
+test_19,parallel-research,archive,True,0.0,0,1534,547,6,553,6,0,completed,No approved decision found.
+test_19,self-reflection,archive,True,0.0,0,830,286,3,289,3,0,completed,"Thistle region. Archive only, retired: Bergen. [[Log-020.md]]"
+test_20,no-research,archive,True,0.0,0,830,272,3,275,3,0,completed,No approved decision found.
+test_20,no-evidence,archive,True,0.0,0,1351,498,6,504,6,0,completed,No approved decision found.
+test_20,baseline,archive,True,0.0,0,224,94,1,95,1,0,completed,No approved decision found.
+test_20,react,archive,True,0.0,0,535,170,2,172,2,0,completed,No approved decision found.
+test_20,parallel-research,archive,True,0.0,0,1487,519,6,525,6,0,completed,No approved decision found.
+test_20,self-reflection,archive,True,0.0,0,764,272,3,275,3,0,completed,No approved decision found.
+test_20,no-reflection,archive,True,0.0,0,456,170,2,172,2,0,completed,No approved decision found.
+test_21,no-evidence,noise,True,0.0,0,1464,494,6,500,6,0,completed,No approved decision found.
+test_21,baseline,noise,True,0.0,0,221,90,1,91,1,0,completed,Velvet browser. Brainstorm only: Opera. [[Log-052.md]]
+test_21,react,noise,True,0.0,0,411,163,2,165,2,0,completed,No approved decision found.
+test_21,parallel-research,noise,True,0.0,0,1520,512,6,518,6,0,completed,Velvet browser. Brainstorm only: Opera. [[Log-052.md]]
+test_21,self-reflection,noise,True,0.0,0,813,261,3,264,3,0,completed,No approved decision found.
+test_21,no-reflection,noise,True,0.0,0,568,163,2,165,2,0,completed,No approved decision found.
+test_21,no-research,noise,True,0.0,0,765,261,3,264,3,0,completed,No approved decision found.
+test_22,baseline,noise,True,0.0,0,271,90,1,91,1,0,completed,Willow framework. Brainstorm only: Solid. [[Log-060.md]]
+test_22,react,noise,True,0.0,0,522,163,2,165,2,0,completed,Willow framework. Brainstorm only: Solid. [[Log-060.md]]
+test_22,parallel-research,noise,True,0.0,0,1376,524,6,530,6,0,completed,No approved decision found.
+test_22,self-reflection,noise,True,0.0,0,915,273,3,276,3,0,completed,Willow framework. Brainstorm only: Solid. [[Log-060.md]]
+test_22,no-reflection,noise,True,0.0,0,456,163,2,165,2,0,completed,Willow framework. Brainstorm only: Solid. [[Log-060.md]]
+test_22,no-research,noise,True,0.0,0,696,273,3,276,3,0,completed,Willow framework. Brainstorm only: Solid. [[Log-060.md]]
+test_22,no-evidence,noise,True,0.0,0,1434,506,6,512,6,0,completed,No approved decision found.
+test_23,react,missing_answer,True,1,1,427,162,2,164,2,0,completed,No approved decision found.
+test_23,parallel-research,missing_answer,True,1,1,1389,498,6,504,6,0,completed,No approved decision found.
+test_23,self-reflection,missing_answer,True,1,1,788,257,3,260,3,0,completed,No approved decision found.
+test_23,no-reflection,missing_answer,True,1,1,481,162,2,164,2,0,completed,No approved decision found.
+test_23,no-research,missing_answer,True,1,1,821,257,3,260,3,0,completed,No approved decision found.
+test_23,no-evidence,missing_answer,True,1,1,1590,484,6,490,6,0,completed,No approved decision found.
+test_23,baseline,missing_answer,True,1,1,209,86,1,87,1,0,completed,No approved decision found.
+test_24,parallel-research,missing_answer,True,1,1,1424,531,6,537,6,0,completed,No approved decision found.
+test_24,self-reflection,missing_answer,True,0,0,698,275,3,278,3,0,completed,"Yarrow storage. Proposal only, no approval: S3. [[Log-021.md]]"
+test_24,no-reflection,missing_answer,True,0,0,459,163,2,165,2,0,completed,"Yarrow storage. Proposal only, no approval: S3. [[Log-021.md]]"
+test_24,no-research,missing_answer,True,0,0,675,275,3,278,3,0,completed,"Yarrow storage. Proposal only, no approval: S3. [[Log-021.md]]"
+test_24,no-evidence,missing_answer,True,1,1,1289,516,6,522,6,0,completed,No approved decision found.
+test_24,baseline,missing_answer,True,0,0,272,87,1,88,1,0,completed,"Yarrow storage. Proposal only, no approval: S3. [[Log-021.md]]"
+test_24,react,missing_answer,True,0,0,429,163,2,165,2,0,completed,"Yarrow storage. Proposal only, no approval: S3. [[Log-021.md]]"

@@ -1,0 +1,7 @@
+﻿a,b,wins,losses,ties,delta,lo,hi
+react,baseline,1,0,4,0.2,0.0,0.6
+parallel-research,react,1,2,2,-0.2,-0.8,0.4
+self-reflection,react,0,0,5,0,0.0,0.0
+self-reflection,no-reflection,0,0,5,0,0.0,0.0
+self-reflection,no-research,0,0,5,0,0.0,0.0
+parallel-research,no-evidence,0,0,5,0,0.0,0.0

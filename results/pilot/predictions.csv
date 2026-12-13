@@ -1,0 +1,97 @@
+mode,note,family,rep,variant,folder,tags,links,accuracy,tags_f1,tags_positive,links_f1,invalid_json,truncated,calls,tokens
+aikeys,inbox_1,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,940
+aikeys,inbox_1,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,583
+aikeys,inbox_1,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,612
+aikeys,inbox_1,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,685
+aikeys,inbox_1,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,916
+aikeys,inbox_1,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,888
+aikeys,inbox_1,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,864
+aikeys,inbox_1,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,643
+aikeys,inbox_2,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,941
+aikeys,inbox_2,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,582
+aikeys,inbox_2,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,644
+aikeys,inbox_2,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,656
+aikeys,inbox_2,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,921
+aikeys,inbox_2,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,906
+aikeys,inbox_2,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,886
+aikeys,inbox_2,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,672
+aikeys,inbox_3,Meeting 2025-03-15,0,Full,Daily,[],['2025-03-15'],1,1.0,,0.0,0,0,3,1050
+aikeys,inbox_3,Meeting 2025-03-15,0,NoClassifier,,[],['2025-03-15'],0,1.0,,0.0,0,0,2,682
+aikeys,inbox_3,Meeting 2025-03-15,0,NoLinker,Daily,[],[],1,1.0,,0.0,0,0,2,660
+aikeys,inbox_3,Meeting 2025-03-15,0,NoExtractor,Daily,[],['2025-03-15'],1,1.0,,0.0,0,0,2,758
+aikeys,inbox_3,Meeting 2025-03-15,0,HideFolders,,[],['2025-03-15'],0,1.0,,0.0,0,0,3,1026
+aikeys,inbox_3,Meeting 2025-03-15,0,HideTitles,Daily,[],[],1,1.0,,0.0,0,0,3,956
+aikeys,inbox_3,Meeting 2025-03-15,0,HideAll,,[],[],0,1.0,,0.0,0,0,3,932
+aikeys,inbox_3,Meeting 2025-03-15,0,SAS,Projects,[],[],0,1.0,,0.0,0,0,1,728
+aikeys,inbox_4,Project Beta,0,Full,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,3,947
+aikeys,inbox_4,Project Beta,0,NoClassifier,,[],['Project Beta'],0,0.0,0.0,1.0,0,0,2,597
+aikeys,inbox_4,Project Beta,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,602
+aikeys,inbox_4,Project Beta,0,NoExtractor,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,2,695
+aikeys,inbox_4,Project Beta,0,HideFolders,,[],['Project Beta'],0,0.0,0.0,1.0,0,0,3,938
+aikeys,inbox_4,Project Beta,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,889
+aikeys,inbox_4,Project Beta,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,880
+aikeys,inbox_4,Project Beta,0,SAS,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,1,665
+aikeys,inbox_5,Project Beta,0,Full,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,3,906
+aikeys,inbox_5,Project Beta,0,NoClassifier,,[],['Project Beta'],0,0.0,0.0,1.0,0,0,2,561
+aikeys,inbox_5,Project Beta,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,603
+aikeys,inbox_5,Project Beta,0,NoExtractor,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,2,648
+aikeys,inbox_5,Project Beta,0,HideFolders,,[],['Project Beta'],0,0.0,0.0,1.0,0,0,3,906
+aikeys,inbox_5,Project Beta,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,880
+aikeys,inbox_5,Project Beta,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,880
+aikeys,inbox_5,Project Beta,0,SAS,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,1,645
+aikeys,inbox_6,Project Beta,0,Full,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,3,939
+aikeys,inbox_6,Project Beta,0,NoClassifier,,[],['Project Beta'],0,0.0,0.0,1.0,0,0,2,598
+aikeys,inbox_6,Project Beta,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,599
+aikeys,inbox_6,Project Beta,0,NoExtractor,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,2,681
+aikeys,inbox_6,Project Beta,0,HideFolders,,[],['Project Beta'],0,0.0,0.0,1.0,0,0,3,930
+aikeys,inbox_6,Project Beta,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,857
+aikeys,inbox_6,Project Beta,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,848
+aikeys,inbox_6,Project Beta,0,SAS,Projects,[],['Project Beta'],1,0.0,0.0,1.0,0,0,1,615
+aikeys,inbox_7,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,979
+aikeys,inbox_7,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,636
+aikeys,inbox_7,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,628
+aikeys,inbox_7,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,694
+aikeys,inbox_7,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,951
+aikeys,inbox_7,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,914
+aikeys,inbox_7,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,886
+aikeys,inbox_7,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,664
+aikeys,inbox_8,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,907
+aikeys,inbox_8,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,579
+aikeys,inbox_8,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,577
+aikeys,inbox_8,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,658
+aikeys,inbox_8,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,918
+aikeys,inbox_8,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,849
+aikeys,inbox_8,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,860
+aikeys,inbox_8,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,665
+aikeys,inbox_9,Concept: Zettelkasten,0,Full,Areas,[],['Zettelkasten'],0,1.0,,0.0,0,0,3,991
+aikeys,inbox_9,Concept: Zettelkasten,0,NoClassifier,,[],['Zettelkasten'],0,1.0,,0.0,0,0,2,613
+aikeys,inbox_9,Concept: Zettelkasten,0,NoLinker,Areas,[],[],0,1.0,,0.0,0,0,2,649
+aikeys,inbox_9,Concept: Zettelkasten,0,NoExtractor,Areas,[],['Zettelkasten'],0,1.0,,0.0,0,0,2,720
+aikeys,inbox_9,Concept: Zettelkasten,0,HideFolders,,[],['Zettelkasten'],0,1.0,,0.0,0,0,3,977
+aikeys,inbox_9,Concept: Zettelkasten,0,HideTitles,Areas,[],[],0,1.0,,0.0,0,0,3,928
+aikeys,inbox_9,Concept: Zettelkasten,0,HideAll,,[],[],0,1.0,,0.0,0,0,3,914
+aikeys,inbox_9,Concept: Zettelkasten,0,SAS,Resources,[],['Zettelkasten'],1,1.0,,0.0,0,0,1,693
+aikeys,inbox_10,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,975
+aikeys,inbox_10,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,627
+aikeys,inbox_10,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,621
+aikeys,inbox_10,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,702
+aikeys,inbox_10,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,1012
+aikeys,inbox_10,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,907
+aikeys,inbox_10,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,944
+aikeys,inbox_10,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,644
+aikeys,inbox_11,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,932
+aikeys,inbox_11,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,592
+aikeys,inbox_11,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,598
+aikeys,inbox_11,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,674
+aikeys,inbox_11,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,929
+aikeys,inbox_11,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,863
+aikeys,inbox_11,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,860
+aikeys,inbox_11,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,745
+aikeys,inbox_12,Project Alpha,0,Full,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,3,919
+aikeys,inbox_12,Project Alpha,0,NoClassifier,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,2,570
+aikeys,inbox_12,Project Alpha,0,NoLinker,Projects,[],[],1,0.0,0.0,0.0,0,0,2,590
+aikeys,inbox_12,Project Alpha,0,NoExtractor,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,2,678
+aikeys,inbox_12,Project Alpha,0,HideFolders,,[],['Project Alpha'],0,0.0,0.0,1.0,0,0,3,913
+aikeys,inbox_12,Project Alpha,0,HideTitles,Projects,[],[],1,0.0,0.0,0.0,0,0,3,863
+aikeys,inbox_12,Project Alpha,0,HideAll,,[],[],0,0.0,0.0,0.0,0,0,3,857
+aikeys,inbox_12,Project Alpha,0,SAS,Projects,[],['Project Alpha'],1,0.0,0.0,1.0,0,0,1,647
