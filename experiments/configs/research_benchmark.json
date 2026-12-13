@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-flash",
+  "vaultPath": "datasets/research/vault",
+  "questionDir": "datasets/research/benchmark",
+  "maxLlmCalls": 12,
+  "maxUsd": 0.05,
+  "maxInputTokens": 60000,
+  "maxOutputTokens": 12000,
+  "maxTokensPerCall": 1200,
+  "maxSteps": 12,
+  "maxWallClockMs": 120000,
+  "repeats": 3
+}

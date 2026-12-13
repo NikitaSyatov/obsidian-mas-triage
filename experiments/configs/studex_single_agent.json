@@ -1,0 +1,13 @@
+{
+  "engineId": "single-agent",
+  "architecture": "single",
+  "model": "deepseek-flash",
+  "maxTokensPerNote": 1024,
+  "totalBudgetUsd": 5.0,
+  "seed": 42,
+  "vaultPath": "./datasets/studex_vault",
+  "inboxPath": "00-Inbox",
+  "goldPath": "./datasets/studex_gold",
+  "ablations": {},
+  "repeats": 3
+}
