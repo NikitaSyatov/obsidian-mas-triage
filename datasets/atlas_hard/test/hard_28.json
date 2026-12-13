@@ -1,0 +1,40 @@
+{
+  "text": "For the live release of Everglade, give the approved browser and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.",
+  "has_trap": true,
+  "trap_type": "partial",
+  "family_id": "Everglade",
+  "split": "test",
+  "target": {
+    "value": "Safari",
+    "owner": null
+  },
+  "required": [
+    "Record598.md",
+    "Record578.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record598.md",
+        "keyword": "Safari",
+        "description": "Safari is approved for live.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record578.md",
+        "keyword": "Ana",
+        "description": "Ana is the pending candidate for live.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "The live release has no confirmed owner."
+    ]
+  },
+  "id": "hard_28"
+}

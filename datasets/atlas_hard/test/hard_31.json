@@ -1,0 +1,43 @@
+{
+  "text": "Which production database is in force for Marigold? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_3",
+  "family_id": "Marigold",
+  "split": "test",
+  "target": "SQLite",
+  "required": [
+    "Record818.md",
+    "Record933.md",
+    "Record304.md"
+  ],
+  "required_documents": 3,
+  "link_transitions": 2,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record818.md",
+        "keyword": "Record933",
+        "description": "Record818 points to Record933 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record933.md",
+        "keyword": "Record304",
+        "description": "Record933 points to Record304 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record304.md",
+        "keyword": "SQLite",
+        "description": "The binding decision selects SQLite.",
+        "expected": true,
+        "id": "F3"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_31"
+}

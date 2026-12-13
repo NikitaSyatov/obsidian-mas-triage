@@ -1,0 +1,27 @@
+{
+  "text": "Which production database was approved for Azureleaf? Cite the source.",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Azureleaf",
+  "split": "test",
+  "target": "SQLite",
+  "required": [
+    "Record105.md"
+  ],
+  "required_documents": 1,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record105.md",
+        "keyword": "SQLite",
+        "description": "Azureleaf approved SQLite.",
+        "expected": true,
+        "id": "F1"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_32"
+}

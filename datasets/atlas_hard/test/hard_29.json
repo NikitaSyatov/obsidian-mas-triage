@@ -1,0 +1,43 @@
+{
+  "text": "Which production region is in force for Asterion? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_3",
+  "family_id": "Asterion",
+  "split": "test",
+  "target": "Tallinn",
+  "required": [
+    "Record975.md",
+    "Record447.md",
+    "Record513.md"
+  ],
+  "required_documents": 3,
+  "link_transitions": 2,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record975.md",
+        "keyword": "Record447",
+        "description": "Record975 points to Record447 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record447.md",
+        "keyword": "Record513",
+        "description": "Record447 points to Record513 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record513.md",
+        "keyword": "Tallinn",
+        "description": "The binding decision selects Tallinn.",
+        "expected": true,
+        "id": "F3"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_29"
+}
