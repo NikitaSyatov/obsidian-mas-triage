@@ -1,0 +1,402 @@
+[
+  {
+    "questionId": "hard_03",
+    "draft": {
+      "answer": "The live queue is NATS. Ari is the confirmed owner.",
+      "citations": [
+        "Record236.md",
+        "Record935.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_12",
+    "draft": {
+      "answer": "On 2026-03-20 the active browser was Safari. The next signed value is Chromium, effective 2026-04-01.",
+      "citations": [
+        "Record611.md",
+        "Record809.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_24",
+    "draft": {
+      "answer": "Enterprise production browser in EU: Chromium. In US: Safari.",
+      "citations": [
+        "Record204.md",
+        "Record509.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_17",
+    "draft": {
+      "answer": "East approved Safari and West approved Firefox. Their votes conflict. The binding choice is Firefox.",
+      "citations": [
+        "Record341.md",
+        "Record131.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_14",
+    "draft": {
+      "answer": "The live region is Tallinn. Max is nominated but unconfirmed.",
+      "citations": [
+        "Record829.md",
+        "Record750.md"
+      ],
+      "gaps": [
+        "The live release has no confirmed owner."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_28",
+    "draft": {
+      "answer": "The live browser is Safari. Ana is nominated but unconfirmed.",
+      "citations": [
+        "Record598.md",
+        "Record578.md"
+      ],
+      "gaps": [
+        "The live release has no confirmed owner."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_22",
+    "draft": {
+      "answer": "On 2026-03-20 the active database was MariaDB. The next signed value is PostgreSQL, effective 2026-04-01.",
+      "citations": [
+        "Record907.md",
+        "Record151.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_15",
+    "draft": {
+      "answer": "On 2026-03-20 the active region was Osaka. The next signed value is Riga, effective 2026-04-01.",
+      "citations": [
+        "Record373.md",
+        "Record825.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_14",
+    "draft": {
+      "answer": "The live region is Tallinn. Max is the confirmed owner.",
+      "citations": [
+        "Record829.md",
+        "Record750.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_15",
+    "draft": {
+      "answer": "On 2026-03-20 the active region was Tallinn. The next signed value is Riga, effective 2026-04-01.",
+      "citations": [
+        "Record373.md",
+        "Record825.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_26",
+    "draft": {
+      "answer": "Enterprise production queue in EU: NATS. In US: RabbitMQ.",
+      "citations": [
+        "Record571.md",
+        "Record577.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_07",
+    "draft": {
+      "answer": "Enterprise production database in EU: PostgreSQL. In US: SQLite.",
+      "citations": [
+        "Record538.md",
+        "Record861.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_23",
+    "draft": {
+      "answer": "Enterprise production region in EU: Riga. In US: Tallinn.",
+      "citations": [
+        "Record505.md",
+        "Record535.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_09",
+    "draft": {
+      "answer": "On 2026-03-20 the active queue was Kafka. The next signed value is RabbitMQ, effective 2026-04-01.",
+      "citations": [
+        "Record646.md",
+        "Record955.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_02",
+    "draft": {
+      "answer": "East approved NATS and West approved Kafka. Their votes conflict. No binding tie-break is documented.",
+      "citations": [
+        "Record716.md",
+        "Record790.md"
+      ],
+      "gaps": [
+        "No unique queue can be established."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_02",
+    "draft": {
+      "answer": "East approved NATS and West approved Kafka. Their votes conflict. The binding choice is NATS.",
+      "citations": [
+        "Record716.md",
+        "Record790.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_22",
+    "draft": {
+      "answer": "On 2026-03-20 the active database was PostgreSQL. The next signed value is PostgreSQL, effective 2026-04-01.",
+      "citations": [
+        "Record907.md",
+        "Record151.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_30",
+    "draft": {
+      "answer": "East approved SQLite and West approved MariaDB. Their votes conflict. No binding tie-break is documented.",
+      "citations": [
+        "Record636.md",
+        "Record762.md"
+      ],
+      "gaps": [
+        "No unique database can be established."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_24",
+    "draft": {
+      "answer": "Enterprise production browser in EU: Firefox. In US: Safari.",
+      "citations": [
+        "Record204.md",
+        "Record509.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_30",
+    "draft": {
+      "answer": "East approved SQLite and West approved MariaDB. Their votes conflict. The binding choice is SQLite.",
+      "citations": [
+        "Record636.md",
+        "Record762.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_20",
+    "draft": {
+      "answer": "East approved Tallinn and West approved Osaka. Their votes conflict. No binding tie-break is documented.",
+      "citations": [
+        "Record739.md",
+        "Record788.md"
+      ],
+      "gaps": [
+        "No unique region can be established."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_12",
+    "draft": {
+      "answer": "On 2026-03-20 the active browser was Firefox. The next signed value is Chromium, effective 2026-04-01.",
+      "citations": [
+        "Record611.md",
+        "Record809.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_07",
+    "draft": {
+      "answer": "Enterprise production database in EU: SQLite. In US: PostgreSQL.",
+      "citations": [
+        "Record538.md",
+        "Record861.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_09",
+    "draft": {
+      "answer": "On 2026-03-20 the active queue was RabbitMQ. The next signed value is RabbitMQ, effective 2026-04-01.",
+      "citations": [
+        "Record646.md",
+        "Record955.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_28",
+    "draft": {
+      "answer": "The live browser is Safari. Ana is the confirmed owner.",
+      "citations": [
+        "Record598.md",
+        "Record578.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_17",
+    "draft": {
+      "answer": "East approved Safari and West approved Firefox. Their votes conflict. No binding tie-break is documented.",
+      "citations": [
+        "Record341.md",
+        "Record131.md"
+      ],
+      "gaps": [
+        "No unique browser can be established."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_26",
+    "draft": {
+      "answer": "Enterprise production queue in EU: RabbitMQ. In US: NATS.",
+      "citations": [
+        "Record571.md",
+        "Record577.md"
+      ],
+      "gaps": []
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_13",
+    "draft": {
+      "answer": "The live database is SQLite. Lin is the confirmed owner.",
+      "citations": [
+        "Record316.md",
+        "Record202.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_20",
+    "draft": {
+      "answer": "East approved Tallinn and West approved Osaka. Their votes conflict. The binding choice is Osaka.",
+      "citations": [
+        "Record739.md",
+        "Record788.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  },
+  {
+    "questionId": "hard_03",
+    "draft": {
+      "answer": "The live queue is NATS. Ari is nominated but unconfirmed.",
+      "citations": [
+        "Record236.md",
+        "Record935.md"
+      ],
+      "gaps": [
+        "The live release has no confirmed owner."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_13",
+    "draft": {
+      "answer": "The live database is SQLite. Lin is nominated but unconfirmed.",
+      "citations": [
+        "Record316.md",
+        "Record202.md"
+      ],
+      "gaps": [
+        "The live release has no confirmed owner."
+      ]
+    },
+    "valid": true
+  },
+  {
+    "questionId": "hard_23",
+    "draft": {
+      "answer": "Enterprise production region in EU: Osaka. In US: Tallinn.",
+      "citations": [
+        "Record505.md",
+        "Record535.md"
+      ],
+      "gaps": []
+    },
+    "valid": false
+  }
+]

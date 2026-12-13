@@ -1,0 +1,59 @@
+{
+  "text": "Which production browser is in force for Larkspur? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_5",
+  "family_id": "Larkspur",
+  "split": "test",
+  "target": "Chromium",
+  "required": [
+    "Record423.md",
+    "Record189.md",
+    "Record491.md",
+    "Record715.md",
+    "Record914.md"
+  ],
+  "required_documents": 5,
+  "link_transitions": 4,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record423.md",
+        "keyword": "Record189",
+        "description": "Record423 points to Record189 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record189.md",
+        "keyword": "Record491",
+        "description": "Record189 points to Record491 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record491.md",
+        "keyword": "Record715",
+        "description": "Record491 points to Record715 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record715.md",
+        "keyword": "Record914",
+        "description": "Record715 points to Record914 for the current production decision.",
+        "expected": true,
+        "id": "F4"
+      },
+      {
+        "sourceNote": "Record914.md",
+        "keyword": "Chromium",
+        "description": "The binding decision selects Chromium.",
+        "expected": true,
+        "id": "F5"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_05"
+}

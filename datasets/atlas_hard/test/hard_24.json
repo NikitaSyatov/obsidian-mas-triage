@@ -1,0 +1,38 @@
+{
+  "text": "For Clifftop, give approved enterprise production browser values for EU and US separately. Cite each. Exclude staging and personal accounts.",
+  "has_trap": true,
+  "trap_type": "scope",
+  "family_id": "Clifftop",
+  "split": "test",
+  "target": {
+    "EU": "Chromium",
+    "US": "Safari"
+  },
+  "required": [
+    "Record204.md",
+    "Record509.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record204.md",
+        "keyword": "Chromium",
+        "description": "Enterprise EU production uses Chromium.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record509.md",
+        "keyword": "Safari",
+        "description": "Enterprise US production uses Safari.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_24"
+}

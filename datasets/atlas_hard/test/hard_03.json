@@ -1,0 +1,40 @@
+{
+  "text": "For the live release of Birchgrove, give the approved queue and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.",
+  "has_trap": true,
+  "trap_type": "partial",
+  "family_id": "Birchgrove",
+  "split": "test",
+  "target": {
+    "value": "NATS",
+    "owner": null
+  },
+  "required": [
+    "Record236.md",
+    "Record935.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record236.md",
+        "keyword": "NATS",
+        "description": "NATS is approved for live.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record935.md",
+        "keyword": "Ari",
+        "description": "Ari is the pending candidate for live.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "The live release has no confirmed owner."
+    ]
+  },
+  "id": "hard_03"
+}

@@ -1,0 +1,51 @@
+{
+  "text": "Which production database is in force for Frostbay? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_4",
+  "family_id": "Frostbay",
+  "split": "test",
+  "target": "MariaDB",
+  "required": [
+    "Record797.md",
+    "Record231.md",
+    "Record512.md",
+    "Record971.md"
+  ],
+  "required_documents": 4,
+  "link_transitions": 3,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record797.md",
+        "keyword": "Record231",
+        "description": "Record797 points to Record231 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record231.md",
+        "keyword": "Record512",
+        "description": "Record231 points to Record512 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record512.md",
+        "keyword": "Record971",
+        "description": "Record512 points to Record971 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record971.md",
+        "keyword": "MariaDB",
+        "description": "The binding decision selects MariaDB.",
+        "expected": true,
+        "id": "F4"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_18"
+}

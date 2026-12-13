@@ -1,0 +1,44 @@
+{
+  "text": "Which production queue is approved for Maplewood? Both boards have equal authority. Give both final votes with sources. If they disagree, report the conflict and leave the choice open unless a binding tie-break exists.",
+  "has_trap": true,
+  "trap_type": "unresolved",
+  "family_id": "Maplewood",
+  "split": "test",
+  "target": null,
+  "required": [
+    "Record716.md",
+    "Record790.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record716.md",
+        "keyword": "NATS",
+        "description": "East selects NATS.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record790.md",
+        "keyword": "Kafka",
+        "description": "West selects Kafka.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [
+      {
+        "id": "C1",
+        "description": "Two equally authoritative final votes on the same day disagree.",
+        "noteA": "Record716.md",
+        "noteB": "Record790.md"
+      }
+    ],
+    "expectedGaps": [
+      "No unique queue can be established."
+    ]
+  },
+  "id": "hard_02"
+}

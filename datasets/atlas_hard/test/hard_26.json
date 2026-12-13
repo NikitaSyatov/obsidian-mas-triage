@@ -1,0 +1,38 @@
+{
+  "text": "For Amberwood, give approved enterprise production queue values for EU and US separately. Cite each. Exclude staging and personal accounts.",
+  "has_trap": true,
+  "trap_type": "scope",
+  "family_id": "Amberwood",
+  "split": "test",
+  "target": {
+    "EU": "RabbitMQ",
+    "US": "NATS"
+  },
+  "required": [
+    "Record571.md",
+    "Record577.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record571.md",
+        "keyword": "RabbitMQ",
+        "description": "Enterprise EU production uses RabbitMQ.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record577.md",
+        "keyword": "NATS",
+        "description": "Enterprise US production uses NATS.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_26"
+}

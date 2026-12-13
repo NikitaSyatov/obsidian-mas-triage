@@ -1,0 +1,51 @@
+{
+  "text": "Which production queue is in force for Windward? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_4",
+  "family_id": "Windward",
+  "split": "test",
+  "target": "Kafka",
+  "required": [
+    "Record411.md",
+    "Record457.md",
+    "Record448.md",
+    "Record804.md"
+  ],
+  "required_documents": 4,
+  "link_transitions": 3,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record411.md",
+        "keyword": "Record457",
+        "description": "Record411 points to Record457 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record457.md",
+        "keyword": "Record448",
+        "description": "Record457 points to Record448 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record448.md",
+        "keyword": "Record804",
+        "description": "Record448 points to Record804 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record804.md",
+        "keyword": "Kafka",
+        "description": "The binding decision selects Kafka.",
+        "expected": true,
+        "id": "F4"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_01"
+}

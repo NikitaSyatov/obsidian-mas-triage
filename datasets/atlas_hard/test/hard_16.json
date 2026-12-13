@@ -1,0 +1,27 @@
+{
+  "text": "Which production browser was approved for Clearwater? Cite the source.",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Clearwater",
+  "split": "test",
+  "target": "Safari",
+  "required": [
+    "Record343.md"
+  ],
+  "required_documents": 1,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record343.md",
+        "keyword": "Safari",
+        "description": "Clearwater approved Safari.",
+        "expected": true,
+        "id": "F1"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_16"
+}

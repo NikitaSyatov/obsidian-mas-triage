@@ -1,0 +1,40 @@
+{
+  "text": "For the live release of Newhaven, give the approved database and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.",
+  "has_trap": true,
+  "trap_type": "partial",
+  "family_id": "Newhaven",
+  "split": "test",
+  "target": {
+    "value": "SQLite",
+    "owner": null
+  },
+  "required": [
+    "Record316.md",
+    "Record202.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record316.md",
+        "keyword": "SQLite",
+        "description": "SQLite is approved for live.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record202.md",
+        "keyword": "Lin",
+        "description": "Lin is the pending candidate for live.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "The live release has no confirmed owner."
+    ]
+  },
+  "id": "hard_13"
+}

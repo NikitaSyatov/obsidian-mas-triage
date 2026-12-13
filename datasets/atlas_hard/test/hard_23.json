@@ -1,0 +1,38 @@
+{
+  "text": "For Hightide, give approved enterprise production region values for EU and US separately. Cite each. Exclude staging and personal accounts.",
+  "has_trap": true,
+  "trap_type": "scope",
+  "family_id": "Hightide",
+  "split": "test",
+  "target": {
+    "EU": "Riga",
+    "US": "Tallinn"
+  },
+  "required": [
+    "Record535.md",
+    "Record505.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record535.md",
+        "keyword": "Riga",
+        "description": "Enterprise EU production uses Riga.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record505.md",
+        "keyword": "Tallinn",
+        "description": "Enterprise US production uses Tallinn.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_23"
+}

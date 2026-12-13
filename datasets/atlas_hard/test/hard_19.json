@@ -1,0 +1,59 @@
+{
+  "text": "Which production database is in force for Riverside? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_5",
+  "family_id": "Riverside",
+  "split": "test",
+  "target": "PostgreSQL",
+  "required": [
+    "Record129.md",
+    "Record257.md",
+    "Record883.md",
+    "Record900.md",
+    "Record226.md"
+  ],
+  "required_documents": 5,
+  "link_transitions": 4,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record129.md",
+        "keyword": "Record257",
+        "description": "Record129 points to Record257 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record257.md",
+        "keyword": "Record883",
+        "description": "Record257 points to Record883 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record883.md",
+        "keyword": "Record900",
+        "description": "Record883 points to Record900 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record900.md",
+        "keyword": "Record226",
+        "description": "Record900 points to Record226 for the current production decision.",
+        "expected": true,
+        "id": "F4"
+      },
+      {
+        "sourceNote": "Record226.md",
+        "keyword": "PostgreSQL",
+        "description": "The binding decision selects PostgreSQL.",
+        "expected": true,
+        "id": "F5"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_19"
+}

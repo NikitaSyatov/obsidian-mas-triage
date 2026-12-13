@@ -1,0 +1,59 @@
+{
+  "text": "Which production region is in force for Bluebell? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_5",
+  "family_id": "Bluebell",
+  "split": "test",
+  "target": "Riga",
+  "required": [
+    "Record264.md",
+    "Record684.md",
+    "Record767.md",
+    "Record800.md",
+    "Record957.md"
+  ],
+  "required_documents": 5,
+  "link_transitions": 4,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record264.md",
+        "keyword": "Record684",
+        "description": "Record264 points to Record684 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record684.md",
+        "keyword": "Record767",
+        "description": "Record684 points to Record767 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record767.md",
+        "keyword": "Record800",
+        "description": "Record767 points to Record800 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record800.md",
+        "keyword": "Record957",
+        "description": "Record800 points to Record957 for the current production decision.",
+        "expected": true,
+        "id": "F4"
+      },
+      {
+        "sourceNote": "Record957.md",
+        "keyword": "Riga",
+        "description": "The binding decision selects Riga.",
+        "expected": true,
+        "id": "F5"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_25"
+}

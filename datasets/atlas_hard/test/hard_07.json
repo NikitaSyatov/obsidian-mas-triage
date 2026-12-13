@@ -1,0 +1,38 @@
+{
+  "text": "For Sunrise, give approved enterprise production database values for EU and US separately. Cite each. Exclude staging and personal accounts.",
+  "has_trap": true,
+  "trap_type": "scope",
+  "family_id": "Sunrise",
+  "split": "test",
+  "target": {
+    "EU": "PostgreSQL",
+    "US": "SQLite"
+  },
+  "required": [
+    "Record861.md",
+    "Record538.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record861.md",
+        "keyword": "PostgreSQL",
+        "description": "Enterprise EU production uses PostgreSQL.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record538.md",
+        "keyword": "SQLite",
+        "description": "Enterprise US production uses SQLite.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_07"
+}

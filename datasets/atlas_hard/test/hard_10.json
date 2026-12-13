@@ -1,0 +1,51 @@
+{
+  "text": "Which production region is in force for Pinecone? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_4",
+  "family_id": "Pinecone",
+  "split": "test",
+  "target": "Osaka",
+  "required": [
+    "Record682.md",
+    "Record270.md",
+    "Record619.md",
+    "Record354.md"
+  ],
+  "required_documents": 4,
+  "link_transitions": 3,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record682.md",
+        "keyword": "Record270",
+        "description": "Record682 points to Record270 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record270.md",
+        "keyword": "Record619",
+        "description": "Record270 points to Record619 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record619.md",
+        "keyword": "Record354",
+        "description": "Record619 points to Record354 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record354.md",
+        "keyword": "Osaka",
+        "description": "The binding decision selects Osaka.",
+        "expected": true,
+        "id": "F4"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_10"
+}

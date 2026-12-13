@@ -1,0 +1,42 @@
+{
+  "text": "Which browser was in force for Poppyfield on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.",
+  "has_trap": true,
+  "trap_type": "cutoff",
+  "family_id": "Poppyfield",
+  "split": "test",
+  "target": "Firefox",
+  "required": [
+    "Record611.md",
+    "Record809.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record611.md",
+        "keyword": "Firefox",
+        "description": "Firefox applies from March 1 on the requested date.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record809.md",
+        "keyword": "Chromium",
+        "description": "Chromium is signed but only applies from April 1.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record809.md",
+        "keyword": "2026-04-01",
+        "description": "The next change takes effect on April 1, 2026.",
+        "expected": true,
+        "id": "F3"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_12"
+}

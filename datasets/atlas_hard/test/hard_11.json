@@ -1,0 +1,43 @@
+{
+  "text": "Which production browser is in force for Hawthorn? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_3",
+  "family_id": "Hawthorn",
+  "split": "test",
+  "target": "Safari",
+  "required": [
+    "Record464.md",
+    "Record816.md",
+    "Record583.md"
+  ],
+  "required_documents": 3,
+  "link_transitions": 2,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record464.md",
+        "keyword": "Record816",
+        "description": "Record464 points to Record816 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record816.md",
+        "keyword": "Record583",
+        "description": "Record816 points to Record583 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record583.md",
+        "keyword": "Safari",
+        "description": "The binding decision selects Safari.",
+        "expected": true,
+        "id": "F3"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_11"
+}

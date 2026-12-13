@@ -1,0 +1,51 @@
+{
+  "text": "Which production browser is in force for Crescent? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_4",
+  "family_id": "Crescent",
+  "split": "test",
+  "target": "Firefox",
+  "required": [
+    "Record709.md",
+    "Record639.md",
+    "Record315.md",
+    "Record759.md"
+  ],
+  "required_documents": 4,
+  "link_transitions": 3,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record709.md",
+        "keyword": "Record639",
+        "description": "Record709 points to Record639 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record639.md",
+        "keyword": "Record315",
+        "description": "Record639 points to Record315 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record315.md",
+        "keyword": "Record759",
+        "description": "Record315 points to Record759 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record759.md",
+        "keyword": "Firefox",
+        "description": "The binding decision selects Firefox.",
+        "expected": true,
+        "id": "F4"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_04"
+}

@@ -1,0 +1,27 @@
+{
+  "text": "Which production queue was approved for Easthill? Cite the source.",
+  "has_trap": false,
+  "trap_type": "none",
+  "family_id": "Easthill",
+  "split": "test",
+  "target": "NATS",
+  "required": [
+    "Record893.md"
+  ],
+  "required_documents": 1,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record893.md",
+        "keyword": "NATS",
+        "description": "Easthill approved NATS.",
+        "expected": true,
+        "id": "F1"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_21"
+}

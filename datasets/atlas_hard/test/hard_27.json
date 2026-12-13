@@ -1,0 +1,43 @@
+{
+  "text": "Which production queue is in force for Rockpool? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_3",
+  "family_id": "Rockpool",
+  "split": "test",
+  "target": "NATS",
+  "required": [
+    "Record794.md",
+    "Record344.md",
+    "Record951.md"
+  ],
+  "required_documents": 3,
+  "link_transitions": 2,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record794.md",
+        "keyword": "Record344",
+        "description": "Record794 points to Record344 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record344.md",
+        "keyword": "Record951",
+        "description": "Record344 points to Record951 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record951.md",
+        "keyword": "NATS",
+        "description": "The binding decision selects NATS.",
+        "expected": true,
+        "id": "F3"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_27"
+}

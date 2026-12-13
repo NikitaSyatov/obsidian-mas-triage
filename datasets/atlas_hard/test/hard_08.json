@@ -1,0 +1,59 @@
+{
+  "text": "Which production queue is in force for Snowcap? Follow the active route. Name and cite every record on that route, including the final selection.",
+  "has_trap": true,
+  "trap_type": "chain_5",
+  "family_id": "Snowcap",
+  "split": "test",
+  "target": "RabbitMQ",
+  "required": [
+    "Record850.md",
+    "Record934.md",
+    "Record213.md",
+    "Record153.md",
+    "Record897.md"
+  ],
+  "required_documents": 5,
+  "link_transitions": 4,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record850.md",
+        "keyword": "Record934",
+        "description": "Record850 points to Record934 for the current production decision.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record934.md",
+        "keyword": "Record213",
+        "description": "Record934 points to Record213 for the current production decision.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record213.md",
+        "keyword": "Record153",
+        "description": "Record213 points to Record153 for the current production decision.",
+        "expected": true,
+        "id": "F3"
+      },
+      {
+        "sourceNote": "Record153.md",
+        "keyword": "Record897",
+        "description": "Record153 points to Record897 for the current production decision.",
+        "expected": true,
+        "id": "F4"
+      },
+      {
+        "sourceNote": "Record897.md",
+        "keyword": "RabbitMQ",
+        "description": "The binding decision selects RabbitMQ.",
+        "expected": true,
+        "id": "F5"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_08"
+}

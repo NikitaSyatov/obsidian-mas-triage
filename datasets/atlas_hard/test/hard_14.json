@@ -1,0 +1,40 @@
+{
+  "text": "For the live release of Palisade, give the approved region and the confirmed owner. Mention any pending nominee. Cite each source and mark missing approvals explicitly.",
+  "has_trap": true,
+  "trap_type": "partial",
+  "family_id": "Palisade",
+  "split": "test",
+  "target": {
+    "value": "Tallinn",
+    "owner": null
+  },
+  "required": [
+    "Record829.md",
+    "Record750.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record829.md",
+        "keyword": "Tallinn",
+        "description": "Tallinn is approved for live.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record750.md",
+        "keyword": "Max",
+        "description": "Max is the pending candidate for live.",
+        "expected": true,
+        "id": "F2"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": [
+      "The live release has no confirmed owner."
+    ]
+  },
+  "id": "hard_14"
+}

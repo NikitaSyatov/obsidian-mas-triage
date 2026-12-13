@@ -1,0 +1,42 @@
+{
+  "text": "Which database was in force for Whitestone on 2026-03-20? Use effective dates. Give the next signed value and its start date too. Cite both records.",
+  "has_trap": true,
+  "trap_type": "cutoff",
+  "family_id": "Whitestone",
+  "split": "test",
+  "target": "MariaDB",
+  "required": [
+    "Record151.md",
+    "Record907.md"
+  ],
+  "required_documents": 2,
+  "link_transitions": 0,
+  "gold": {
+    "expectedFacts": [
+      {
+        "sourceNote": "Record151.md",
+        "keyword": "MariaDB",
+        "description": "MariaDB applies from March 1 on the requested date.",
+        "expected": true,
+        "id": "F1"
+      },
+      {
+        "sourceNote": "Record907.md",
+        "keyword": "PostgreSQL",
+        "description": "PostgreSQL is signed but only applies from April 1.",
+        "expected": true,
+        "id": "F2"
+      },
+      {
+        "sourceNote": "Record907.md",
+        "keyword": "2026-04-01",
+        "description": "The next change takes effect on April 1, 2026.",
+        "expected": true,
+        "id": "F3"
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  },
+  "id": "hard_22"
+}
