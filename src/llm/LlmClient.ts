@@ -1,15 +1,15 @@
 export interface LlmUsage {
   inputTokens: number;
-  outputTokens: number;
+  outputTokens: number; actualModel?: string; cachedTokens?: number; requestedAt?: string;
 }
 
 export interface LlmCompleteResult {
   text: string;
-  usage: LlmUsage;
+  usage: LlmUsage; decision?: unknown;
 }
 
 export interface LlmClient {
-  complete(systemPrompt: string, userPrompt: string, opts?: { model?: string; maxTokens?: number; temperature?: number }): Promise<LlmCompleteResult>;
+  complete(systemPrompt: string, userPrompt: string, opts?: { agent?:string; prompt?:string; model?: string; maxTokens?: number; temperature?: number }): Promise<LlmCompleteResult>;
 }
 
 export class OpenAiLlmClient implements LlmClient {
@@ -20,7 +20,9 @@ export class OpenAiLlmClient implements LlmClient {
     const maxTokens = opts.maxTokens ?? 1024;
     const temperature = opts.temperature ?? 0;
 
+    const requestedAt = new Date().toISOString();
     const body = {
+      ...(model==="deepseek-flash" ? {thinking:{type:"disabled"},response_format:{type:"json_object"}} : {}),
       model,
       messages: [
         { role: "system", content: systemPrompt },
@@ -31,7 +33,8 @@ export class OpenAiLlmClient implements LlmClient {
     };
 
     const res = await fetch(this.baseUrl, {
-      method: "POST",
+      method: "POST", redirect: "error",
+      signal: AbortSignal.timeout(60000),
       headers: {
         "Content-Type": "application/json",
         ...(this.apiKey ? { Authorization: `Bearer ${this.apiKey}` } : {}),
@@ -40,16 +43,17 @@ export class OpenAiLlmClient implements LlmClient {
     });
 
     if (!res.ok) {
-      const text = await res.text();
-      throw new Error(`LLM request failed: ${res.status} ${text}`);
+      throw new Error(`LLM request failed: ${res.status}`);
     }
 
     const data = await res.json();
     const message = data.choices?.[0]?.message?.content || "";
     const usage = data.usage || {};
+    if (!Number.isFinite(usage.prompt_tokens) || !Number.isFinite(usage.completion_tokens)) throw new Error("Provider omitted token usage; cost unknown");
     return {
       text: typeof message === "string" ? message : JSON.stringify(message),
       usage: {
+        actualModel: data.model, requestedAt, cachedTokens:usage.prompt_cache_hit_tokens ?? usage.prompt_tokens_details?.cached_tokens ?? 0,
         inputTokens: usage.prompt_tokens || 0,
         outputTokens: usage.completion_tokens || 0,
       },

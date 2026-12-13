@@ -25,7 +25,8 @@ export function resolveNotePath(title: string, index: SearchIndex): string {
     }
   }
   const base = basename(raw);
-  if (index.byTitle.has(base)) return index.byTitle.get(base)!.path;
+  const matches = index.docs.filter(d => d.title === base);
+  if (!raw.includes("/") && matches.length === 1) return matches[0].path;
 
   throw new Error(`Note not found: ${raw}`);
 }

@@ -23,7 +23,11 @@ export class MetricsCollector {
     if (this.startTime === undefined) {
       throw new Error("MetricsCollector.end called without start");
     }
-    const wallClockMs = performance.now() - this.startTime;
+    return this.record(this.notePath || "", this.engineId || "", this.startTime, usage, extra);
+  }
+
+  record(notePath: string, engineId: string, started: number, usage: {inputTokens:number;outputTokens:number}, extra?: any): RunMetrics {
+    const wallClockMs = performance.now() - started;
     let costUsd = 0;
     try {
       const pricing = getPricingFor(this.runMeta.model || defaultConfig.model);
@@ -35,8 +39,8 @@ export class MetricsCollector {
     }
 
     const metric: RunMetrics = {
-      notePath: this.notePath || "",
-      engineId: this.engineId || "",
+      notePath,
+      engineId,
       inputTokens: usage.inputTokens,
       outputTokens: usage.outputTokens,
       costUsd,

@@ -16,7 +16,10 @@ export function parseAgentJson(raw: string): { ok: boolean; data?: any; error?: 
   }
 }
 
+declare const __BUNDLED_PROMPTS__: Record<string,string> | undefined;
+
 export function loadPrompt(name: string): string {
+  if (typeof __BUNDLED_PROMPTS__ !== "undefined") return __BUNDLED_PROMPTS__[name] || "";
   try {
     const p = path.resolve(process.cwd(), "prompts", name);
     if (fs.existsSync(p)) return fs.readFileSync(p, "utf-8");

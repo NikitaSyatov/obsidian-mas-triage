@@ -4,8 +4,7 @@ import { VaultContext } from "../types/vault-context";
 import { TriageResult } from "../types/triage-result";
 import { LlmClient } from "../llm/LlmClient";
 import { MetricsCollector } from "../metrics/MetricsCollector";
-import * as fs from "fs";
-import * as path from "path";
+import { loadPrompt } from "../agents/parseJson";
 
 export interface SingleAgentConfig {
   model: string;
@@ -17,31 +16,16 @@ export class SingleAgentEngine implements TriageEngine {
   constructor(private llm: LlmClient, private metrics: MetricsCollector, private config: SingleAgentConfig) {}
 
   private loadSystemPrompt(): string {
-    try {
-      const promptPath = path.resolve(process.cwd(), "prompts/single_agent.system.md");
-      if (fs.existsSync(promptPath)) {
-        return fs.readFileSync(promptPath, "utf-8");
-      }
-    } catch (e) {
-      // ignore
-    }
-    return "You are an assistant for inbox triage. Return strictly valid JSON only.";
+    return loadPrompt("single_agent.system.md") || "You are an assistant for inbox triage. Return strictly valid JSON only.";
   }
 
   private buildUserPrompt(note: Note, ctx: VaultContext): string {
-    return [
-      "Note:",
-      note.content,
-      "",
-      "Existing folders:",
-      JSON.stringify(ctx.folders),
-      "",
-      "Top tags:",
-      JSON.stringify(ctx.tags),
-      "",
-      "Existing note titles:",
-      JSON.stringify(ctx.noteTitles),
-    ].join("\n");
+    const parts = ["Note:", note.content, "", "Existing folders:", JSON.stringify(ctx.folders)];
+    if (ctx.folderDescriptions && Object.keys(ctx.folderDescriptions).length > 0) {
+      parts.push("", "Folder descriptions (use to pick the best-matching folder):", JSON.stringify(ctx.folderDescriptions));
+    }
+    parts.push("", "Top tags:", JSON.stringify(ctx.tags), "", "Existing note titles:", JSON.stringify(ctx.noteTitles));
+    return parts.join("\n");
   }
 
   private validateAndFilter(result: any, ctx: VaultContext): TriageResult {

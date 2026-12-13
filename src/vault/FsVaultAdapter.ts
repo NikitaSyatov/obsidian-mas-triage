@@ -11,7 +11,7 @@ export class FsVaultAdapter implements Vault {
   async listInboxNotes(): Promise<NoteRef[]> {
     const inboxDir = path.join(this.rootPath, this.inboxPath);
     if (!fs.existsSync(inboxDir)) return [];
-    const files = fs.readdirSync(inboxDir);
+    const files = fs.readdirSync(inboxDir).sort();
     return files
       .filter((f) => f.endsWith(".md"))
       .map((f) => ({ path: path.join(inboxDir, f) }));
@@ -20,11 +20,11 @@ export class FsVaultAdapter implements Vault {
   async readNote(ref: NoteRef): Promise<Note> {
     // The ref may be a path relative to the cwd (triage flow) or a
     // vault-relative path (research flow) — accept both.
-    let filePath = ref.path;
-    if (!fs.existsSync(filePath)) {
-      const candidate = path.join(this.rootPath, ref.path);
-      if (fs.existsSync(candidate)) filePath = candidate;
-    }
+    const root = fs.realpathSync(this.rootPath);
+    const supplied = path.resolve(ref.path);
+    const candidate = supplied.startsWith(root + path.sep) ? supplied : path.resolve(root, ref.path);
+    const filePath = fs.realpathSync(candidate);
+    if (!filePath.startsWith(root + path.sep)) throw new Error("Note outside vault");
     const content = fs.readFileSync(filePath, "utf-8");
     return {
       path: ref.path,
@@ -42,8 +42,10 @@ export class FsVaultAdapter implements Vault {
     const walk = (dir: string) => {
       if (!fs.existsSync(dir)) return;
       for (const e of fs.readdirSync(dir).sort()) {
+        if(e.startsWith(".") || e === "_hub.md") continue;
         const full = path.join(dir, e);
-        const stat = fs.statSync(full);
+        const stat = fs.lstatSync(full);
+        if(stat.isSymbolicLink()) continue;
         if (stat.isDirectory()) {
           if (e === ".obsidian" || e.startsWith(".")) continue;
           walk(full);
@@ -96,6 +98,10 @@ export class FsVaultAdapter implements Vault {
     walk(this.rootPath);
 
     const tags = new Set<string>();
+    for(const folder of folders){
+      const hub=path.join(this.rootPath,folder,"_hub.md");
+      if(fs.existsSync(hub))for(const m of fs.readFileSync(hub,"utf8").matchAll(/^#([\p{L}\p{N}_/-]+)$/gmu))tags.add(m[1]);
+    }
     const noteTitles: string[] = [];
     const walkFiles = (dir: string) => {
       if (!fs.existsSync(dir)) return;
@@ -111,10 +117,14 @@ export class FsVaultAdapter implements Vault {
           if (rel === this.inboxPath || rel.startsWith(this.inboxPath + "/")) {
             continue;
           }
+          if(e==="_hub.md") continue;
           noteTitles.push(path.basename(e, ".md"));
           try {
             const c = fs.readFileSync(full, "utf-8");
-            const m = c.match(/#([^\s#]+)/g);
+            const front=c.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+            const tagLine=front?.[1].match(/^tags:\s*\[([^\]]*)\]/m);
+            if(tagLine)for(const t of tagLine[1].split(','))if(t.trim())tags.add(t.trim().replace(/["']/g,''));
+            const m = c.match(/(?<!\S)#[\p{L}\p{N}_/-]+/gu);
             if (m) {
               for (const t of m.slice(0, 5)) {
                 tags.add(t.replace("#", ""));
@@ -126,10 +136,24 @@ export class FsVaultAdapter implements Vault {
     };
     walkFiles(this.rootPath);
 
+    const folderDescriptions: Record<string, string> = {};
+    for (const folder of folders) {
+      const hubPath = path.join(this.rootPath, folder, "_hub.md");
+      if (!fs.existsSync(hubPath)) continue;
+      try {
+        const c = fs.readFileSync(hubPath, "utf-8");
+        const desc = c.match(/^-\s*Описание:\s*(.+)$/m)?.[1]?.trim();
+        const terms = c.match(/^-\s*Ключевые термины:\s*(.+)$/m)?.[1]?.trim();
+        const parts = [desc, terms ? `keywords: ${terms}` : ""].filter(Boolean);
+        if (parts.length) folderDescriptions[folder] = parts.join(" | ").slice(0, 240);
+      } catch (e) {}
+    }
+
     return {
       folders: Array.from(new Set(folders)).slice(0, 100),
       tags: Array.from(tags).slice(0, 50),
       noteTitles: Array.from(new Set(noteTitles)).slice(0, 200),
+      ...(Object.keys(folderDescriptions).length ? { folderDescriptions } : {}),
     };
   }
 }

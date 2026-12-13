@@ -51,6 +51,7 @@ function cites(citations: string[], sourceNote: string): boolean {
   });
 }
 
+/** Legacy lexical proxy only. Never use as semantic correctness or task success. */
 export function evaluateResearch(
   answer: ResearchAnswer,
   gold: ResearchQuestion["gold"],
@@ -78,12 +79,12 @@ export function evaluateResearch(
   }
   const groundedness = wikilinks.length
     ? 1 - invalidCitations.length / wikilinks.length
-    : 1;
+    : 0;
 
   // --- contradictions -----------------------------------------------------
   const contradictionsFound: string[] = [];
   for (const c of gold?.expectedContradictions || []) {
-    if (cites(citations, c.noteA) && cites(citations, c.noteB)) contradictionsFound.push(c.id);
+    if (/противореч|отмен|замен|переш|вместо|conflict|contradict|supersed|switch|replac/i.test(text) && cites(citations, c.noteA) && cites(citations, c.noteB)) contradictionsFound.push(c.id);
   }
 
   // --- gaps ---------------------------------------------------------------

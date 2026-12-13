@@ -8,6 +8,7 @@ import { ClassifierAgent } from "../agents/ClassifierAgent";
 import { LinkerAgent } from "../agents/LinkerAgent";
 import { ExtractorAgent } from "../agents/ExtractorAgent";
 import { AggregatorAgent } from "../agents/AggregatorAgent";
+import { getPricingFor } from "../metrics/cost";
 import { AgentConfig, AgentOutput } from "../types/agent";
 
 export class BudgetExceededError extends Error {
@@ -48,32 +49,45 @@ export class MultiAgentEngine implements TriageEngine {
       throw new Error(`Not implemented: ${this.config.architecture} — следующий этап`);
     }
 
-    if (typeof this.config.totalBudgetUsd === "number") {
-      const est = (this.config.maxTokensPerNote || 1024) * (this.config.enabledAgents?.length || 1) * 0.00015; // rough est
-      if (est > this.config.totalBudgetUsd) {
-        throw new BudgetExceededError("Budget exceeded (estimate)");
-      }
-    }
-
+    const enabled = this.config.enabledAgents || [];
+    if (!enabled.length) throw new Error("No enabled agents");
+    const maxTotal = this.config.maxTokensPerNote || 1024;
+    if (maxTotal < enabled.length) throw new BudgetExceededError("Insufficient output token budget");
+    const perAgent = Math.floor(maxTotal / enabled.length);
+    let inputUsed = 0, outputUsed = 0, reservedUsd = 0;
+    const model = this.config.agentsConfig?.model || this.config.model || "gpt-4o-mini";
+    const pricing = this.config.totalBudgetUsd === undefined ? undefined : getPricingFor(model);
+    const tracked: LlmClient = {complete: async (system,user,opts) => {
+      const estimate = new TextEncoder().encode(system+user).length+128;
+      const reserve = pricing ? (estimate*pricing.inputPer1M+perAgent*pricing.outputPer1M)/1e6 : 0;
+      if (pricing && reservedUsd+reserve > this.config.totalBudgetUsd!) throw new BudgetExceededError("Budget admission denied");
+      reservedUsd += reserve;
+      const res = await this.llm.complete(system,user,{...opts,maxTokens:perAgent});
+      inputUsed += res.usage.inputTokens; outputUsed += res.usage.outputTokens;
+      return res;
+    }};
     this.metrics.start(note.path, "mas-parallel");
     const agentConfig: AgentConfig = {
       model: this.config.agentsConfig?.model || this.config.model || "gpt-4o-mini",
       temperature: this.config.agentsConfig?.temperature ?? 0,
-      maxTokensPerNote: this.config.maxTokensPerNote || 1024,
+      maxTokensPerNote: perAgent,
     };
 
     const tasks: Promise<AgentOutput>[] = [];
     if (this.config.enabledAgents?.includes("classifier")) {
-      tasks.push(this.classifier.run(note, ctx, this.llm, agentConfig));
+      tasks.push(this.classifier.run(note, ctx, tracked, agentConfig));
     }
     if (this.config.enabledAgents?.includes("linker")) {
-      tasks.push(this.linker.run(note, ctx, this.llm, agentConfig));
+      tasks.push(this.linker.run(note, ctx, tracked, agentConfig));
     }
     if (this.config.enabledAgents?.includes("extractor")) {
-      tasks.push(this.extractor.run(note, ctx, this.llm, agentConfig));
+      tasks.push(this.extractor.run(note, ctx, tracked, agentConfig));
     }
 
-    const outputs = await Promise.all(tasks);
+    const settled = await Promise.allSettled(tasks);
+    const failed = settled.find(x=>x.status==="rejected");
+    if (failed) {this.metrics.end({inputTokens:inputUsed,outputTokens:outputUsed}); throw (failed as PromiseRejectedResult).reason;}
+    const outputs = settled.map(x=>(x as PromiseFulfilledResult<AgentOutput>).value);
     // TODO(next stage): shared state / message bus if useMessaging/useSharedMemory
     const result = this.aggregator.run(outputs);
 

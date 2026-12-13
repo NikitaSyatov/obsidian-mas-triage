@@ -21,6 +21,7 @@ export interface GoldContradiction {
 export interface ResearchQuestion {
   id: string;
   text: string;
+  has_trap?: boolean; trap_type?: string; family_id?: string; split?: string;
   gold: {
     expectedFacts: GoldFact[];
     expectedContradictions: GoldContradiction[];
@@ -37,12 +38,13 @@ export interface SearchHit {
 
 export interface ResearchTraceStep {
   stepIndex: number;
-  type: "thought" | "action" | "observation" | "final";
+  type: "thought" | "action" | "observation" | "final" | "message";
   content: string;
+  agent?: string;
   tool?: "search" | "read";
   toolInput?: any;
   toolOutput?: any;
-  usage?: { inputTokens: number; outputTokens: number };
+  usage?: import("../llm/LlmClient").LlmUsage; wallClockMs?: number; costUsd?: number; decision?: unknown;
 }
 
 export interface ResearchTrace {
@@ -54,7 +56,11 @@ export interface ResearchAnswer {
   citations: string[];
   gaps: string[];
   trace: ResearchTrace;
-  usage: { inputTokens: number; outputTokens: number; costUsd: number; wallClockMs: number };
+  evidence?: import("./session").Evidence[];
+  status?: "completed" | "unverified" | "incomplete";
+  reflection?: {stop:string;iterations:ReflectionStep[];draftUsage:ResearchAnswer["usage"]};
+  draft?: {text:string; citations:string[]; gaps:string[]; status?: "completed"|"unverified"; evidence: import("./session").Evidence[]};
+  usage: { inputTokens: number; outputTokens: number; costUsd: number; wallClockMs: number; llmCalls?: number; failedCalls?: number };
 }
 
 export interface ResearchDeps {
@@ -62,11 +68,18 @@ export interface ResearchDeps {
   llm: LlmClient;
   metrics: MetricsCollector;
   searchIndex: SearchIndex;
-  budget: { maxUsd: number; maxLlmCalls: number };
-  config: { model: string; maxTokensPerCall: number; maxSteps?: number };
+  budget: { maxUsd: number; maxLlmCalls: number; maxInputTokens?: number; maxOutputTokens?: number; maxWallClockMs?: number };
+  config: { model: string; maxTokensPerCall: number; maxSteps?: number; reflectionEnabled?:boolean; maxReflectionIterations?:number; allowFollowUpSearch?:boolean; shareEvidence?:boolean; saveIntermediateAnswers?:boolean; draftCalls?:number };
 }
 
 export interface ResearchEngine {
   readonly id: string;
   solve(question: ResearchQuestion, deps: ResearchDeps): Promise<ResearchAnswer>;
+}
+
+export interface ReflectionStep {
+  iteration:number; before?:import('./tools/answer').FinalAnswerPayload;
+  after?:import('./tools/answer').FinalAnswerPayload;
+  critique:import('./agents/CriticAgent').Critique|null;
+  searches:string[]; revised:boolean; usage:ResearchAnswer['usage'];
 }

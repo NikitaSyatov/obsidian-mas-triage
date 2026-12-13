@@ -32,15 +32,15 @@ function sampleStd(arr: number[]): number {
 }
 
 /**
- * Aggregate samples. failed samples excluded from means (but counted in failed/n).
- * Uses sample std (n-1). If all failed or empty, returns zeros.
+ * Aggregate samples. Failed samples excluded from quality means only; all costs and times included.
+ * Uses sample std (n-1). If all failed, quality is zero; if empty, all metrics are zero.
  */
 export function aggregate(samples: RunSample[]): AggregateResult {
   const n = samples.length;
   const failed = samples.filter((s) => s.failed).length;
   const valid = samples.filter((s) => !s.failed);
 
-  if (valid.length === 0) {
+  if (n === 0) {
     return {
       n,
       failed,
@@ -59,8 +59,8 @@ export function aggregate(samples: RunSample[]): AggregateResult {
   const tagsRArr = valid.map((s) => s.quality.tagsRecall);
   const linksPArr = valid.map((s) => s.quality.linksPrecision);
   const linksRArr = valid.map((s) => s.quality.linksRecall);
-  const costArr = valid.map((s) => s.costUsd);
-  const timeArr = valid.map((s) => s.wallClockMs);
+  const costArr = samples.map((s) => s.costUsd);
+  const timeArr = samples.map((s) => s.wallClockMs);
 
   return {
     n,

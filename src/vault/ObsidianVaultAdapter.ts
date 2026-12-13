@@ -43,7 +43,7 @@ export class ObsidianVaultAdapter implements Vault {
   listAllNotes(): NoteRef[] {
     const refs: NoteRef[] = [];
     this.app.vault.getAllLoadedFiles().forEach((f) => {
-      if (!(f instanceof TFile) || f.extension !== "md") return;
+      if (!(f instanceof TFile) || f.extension !== "md" || f.name === "_hub.md" || f.path.split("/").some(p=>p.startsWith("."))) return;
       if (f.path === this.inboxPath || f.path.startsWith(this.inboxPath + "/")) return;
       refs.push({ path: f.path });
     });
@@ -87,6 +87,9 @@ export class ObsidianVaultAdapter implements Vault {
   async applyTriage(ref: NoteRef, result: TriageResult): Promise<void> {
     const file = this.app.vault.getAbstractFileByPath(ref.path);
     if (!(file instanceof TFile)) return;
+    if(!Array.isArray(result.tags)||!Array.isArray(result.links)||typeof result.folder!=="string")throw new Error("Bad proposal");
+    if(result.folder&&(!(this.app.vault.getAbstractFileByPath(result.folder) instanceof TFolder)||result.folder.split("/").some(part=>part.startsWith("."))))throw Error("Invalid folder");
+    if(result.folder&&result.folder!==file.parent?.path&&this.app.vault.getAbstractFileByPath(result.folder+"/"+file.name))throw Error("Destination exists");
     await this.app.fileManager.processFrontMatter(file, (fm) => {
       fm["triage_folder"] = result.folder;
       fm["triage_tags"] = result.tags;
@@ -96,11 +99,7 @@ export class ObsidianVaultAdapter implements Vault {
 
     if (result.folder && file.parent?.path && result.folder !== file.parent.path) {
       const targetPath = `${result.folder}/${file.name}`;
-      try {
-        await this.app.fileManager.renameFile(file, targetPath);
-      } catch (e) {
-        // best effort; do not throw
-      }
+      await this.app.fileManager.renameFile(file, targetPath);
     }
   }
 }

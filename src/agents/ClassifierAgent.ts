@@ -10,16 +10,18 @@ export class ClassifierAgent implements Agent {
   async run(note: Note, ctx: VaultContext, llm: LlmClient, config: AgentConfig): Promise<AgentOutput> {
     const start = performance.now();
     const systemPrompt = loadPrompt("classifier.system.md");
-    const userPrompt = [
+    const parts = [
       "Note:",
       note.content,
       "",
       "Folders:",
       JSON.stringify(ctx.folders),
-      "",
-      "Tags:",
-      JSON.stringify(ctx.tags),
-    ].join("\n");
+    ];
+    if (ctx.folderDescriptions && Object.keys(ctx.folderDescriptions).length > 0) {
+      parts.push("", "Folder descriptions (use to pick the best-matching folder):", JSON.stringify(ctx.folderDescriptions));
+    }
+    parts.push("", "Tags:", JSON.stringify(ctx.tags));
+    const userPrompt = parts.join("\n");
     const res = await llm.complete(systemPrompt, userPrompt, { model: config.model, maxTokens: config.maxTokensPerNote, temperature: config.temperature });
     const parsed = parseAgentJson(res.text);
     let folder = "";

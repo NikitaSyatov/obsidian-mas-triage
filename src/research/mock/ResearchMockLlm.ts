@@ -130,7 +130,7 @@ export class ResearchMockLlm implements LlmClient {
   constructor(private kind: "baseline" | "react" = "baseline") {}
 
   async complete(systemPrompt: string, userPrompt: string, opts?: any): Promise<LlmCompleteResult> {
-    const text = this.kind === "baseline" ? this.baselineReply(userPrompt) : this.reactReply(userPrompt);
+    const text = this.kind === "baseline" ? this.baselineReply(userPrompt) : this.reactReply(userPrompt, systemPrompt.includes("final synthesis"));
     return {
       text,
       usage: { inputTokens: 1200, outputTokens: 300 },
@@ -151,7 +151,7 @@ export class ResearchMockLlm implements LlmClient {
     });
   }
 
-  private reactReply(userPrompt: string): string {
+  private reactReply(userPrompt: string, synthesis = false): string {
     const history = parseHistory(userPrompt);
     const topic = extractTopic(userPrompt);
     const searchEntries = history.filter((h) => h.action === "search");
@@ -161,7 +161,7 @@ export class ResearchMockLlm implements LlmClient {
     const aliases = extractAliases(history.filter((h) => h.action === "read").map((h) => h.observation));
 
     // 1. first step — search for the topic
-    if (!searchEntries.length) {
+    if (!synthesis && !searchEntries.length) {
       return JSON.stringify({
         thought: `Нужно собрать решения по проекту ${topic}. Начну с поиска по «${topic}».`,
         action: "search",
@@ -171,7 +171,7 @@ export class ResearchMockLlm implements LlmClient {
     }
 
     // 2. read the canonical project note
-    if (!reads.length) {
+    if (!synthesis && !reads.length) {
       const titles = searchTitles(history, searchEntries[searchEntries.length - 1].actionInput);
       const canonical = titles.find((p) => p.startsWith("Projects/")) || titles[0];
       if (canonical) {
@@ -186,7 +186,7 @@ export class ResearchMockLlm implements LlmClient {
 
     // 3. the canonical note declares an alias -> follow it
     const alias = aliases[0];
-    if (alias && !searchQueries.includes(alias.toLowerCase())) {
+    if (!synthesis && alias && !searchQueries.includes(alias.toLowerCase())) {
       return JSON.stringify({
         thought:
           `В канонической заметке есть алиас «${alias}» — ранние заметки могли не упоминать ${topic}. Ищу по алиасу.`,
@@ -197,7 +197,7 @@ export class ResearchMockLlm implements LlmClient {
     }
 
     // 4. the alias search opened a note that plain search never saw -> read it
-    if (alias) {
+    if (!synthesis && alias) {
       const earlier = new Set<string>();
       for (const entry of searchEntries) {
         if (entry.actionInput.toLowerCase() === alias.toLowerCase()) break;
@@ -217,7 +217,7 @@ export class ResearchMockLlm implements LlmClient {
 
     // 5. broaden the search — decisions may be recorded in meeting notes
     const broad = `${topic} meeting`;
-    if (!searchQueries.includes(broad.toLowerCase())) {
+    if (!synthesis && !searchQueries.includes(broad.toLowerCase())) {
       return JSON.stringify({
         thought: `Решения фиксировались и на встречах. Уточню поиск: «${broad}», чтобы найти протоколы.`,
         action: "search",

@@ -33,7 +33,8 @@ export function resolveCitation(citation: string, index: SearchIndex): string | 
     if (p.replace(/\.md$/i, "") === noExt) return p;
   }
   const base = basename(raw);
-  if (index.byTitle.has(base)) return index.byTitle.get(base)!.path;
+  const matches = index.docs.filter(d => d.title === base);
+  if (!raw.includes("/") && matches.length === 1) return matches[0].path;
   return null;
 }
 
