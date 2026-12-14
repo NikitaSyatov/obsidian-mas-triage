@@ -1,0 +1,31 @@
+{
+  "id": "sv_brand",
+  "text": "According to the Studex Meat brand bible, who owns the brand, when was it founded, and what is the official website?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Owner is Tumelo Ramaphosa",
+        "keyword": "Tumelo Ramaphosa",
+        "sourceNote": "Operations/studex_001.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Founded 2025",
+        "keyword": "2025",
+        "sourceNote": "Operations/studex_001.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Website https://studexmeat.com",
+        "keyword": "studexmeat.com",
+        "sourceNote": "Operations/studex_001.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

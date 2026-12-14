@@ -1,0 +1,24 @@
+{
+  "id": "sv_coffee",
+  "text": "From the 2026-06-27 research log, what is the indicative FOB price range for Rwanda A1 Washed coffee and what is the global arabica benchmark?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Rwanda A1 Washed USD 4,200-4,800/MT FOB Djibouti",
+        "keyword": "4,200",
+        "sourceNote": "Coffee-China/studex_009.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Global arabica benchmark about $3.80/lb",
+        "keyword": "3.80",
+        "sourceNote": "Coffee-China/studex_009.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

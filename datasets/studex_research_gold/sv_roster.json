@@ -1,0 +1,24 @@
+{
+  "id": "sv_roster",
+  "text": "From the agent roster, who is the CMO and what model does the COO / Chief of Staff (Robusca) use?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "CMO is Naledi",
+        "keyword": "Naledi",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Robusca uses MiniMax orbit",
+        "keyword": "MiniMax",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

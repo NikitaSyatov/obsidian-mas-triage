@@ -1,0 +1,38 @@
+{
+  "id": "sv_mh_fleet_chain",
+  "text": "From the Agent Fleet Master Plan and the agent roster: which agent is the Red Team / security penetration testing agent and where is it deployed, which agent is the AI Workspace and where is it deployed, and who is listed as CTO in the roster?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Decepticon is the Red Team / security penetration testing agent",
+        "keyword": "Decepticon",
+        "sourceNote": "Agents-Infra/studex_019.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Decepticon deployed on Daytona (Docker)",
+        "keyword": "Daytona",
+        "sourceNote": "Agents-Infra/studex_019.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Odysseus is the AI Workspace",
+        "keyword": "Odysseus",
+        "sourceNote": "Agents-Infra/studex_019.md",
+        "expected": true
+      },
+      {
+        "id": "F4",
+        "description": "CTO is Hermes + subagents (OpenAI o3-mini / GPT-4o)",
+        "keyword": "Hermes",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

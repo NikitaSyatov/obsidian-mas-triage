@@ -9,6 +9,14 @@ export interface ResearchEvaluation {
   invalidCitations: string[];
   contradictionsFound: string[];
   gapsMatched: string[];
+  /** Share of citations that point at known decoy notes (0..1). */
+  decoyContamination: number;
+  citedDecoys: string[];
+}
+
+export interface ResearchEvaluationOptions {
+  /** Vault-relative paths of notes that are deliberate decoys/traps. */
+  decoyNotes?: string[];
 }
 
 function normalize(s: string): string {
@@ -55,6 +63,7 @@ function cites(citations: string[], sourceNote: string): boolean {
 export function evaluateResearch(
   answer: ResearchAnswer,
   gold: ResearchQuestion["gold"],
+  options: ResearchEvaluationOptions = {},
 ): ResearchEvaluation {
   const citations = answer.citations || [];
   const text = answer.text || "";
@@ -99,6 +108,20 @@ export function evaluateResearch(
     if (hit) gapsMatched.push(expected);
   }
 
+  // --- decoy contamination ------------------------------------------------
+  // How much of the citation set points at notes that are deliberate traps.
+  const decoyNotes = options.decoyNotes || [];
+  const citedDecoys: string[] = [];
+  if (decoyNotes.length) {
+    for (const c of citations) {
+      const decoy = decoyNotes.find((d) => cites([c], d));
+      if (decoy && !citedDecoys.includes(decoy)) citedDecoys.push(decoy);
+    }
+  }
+  const decoyContamination = citations.length
+    ? citations.filter((c) => decoyNotes.some((d) => cites([c], d))).length / citations.length
+    : 0;
+
   return {
     coverage,
     foundFacts,
@@ -107,5 +130,7 @@ export function evaluateResearch(
     invalidCitations,
     contradictionsFound,
     gapsMatched,
+    decoyContamination,
+    citedDecoys,
   };
 }

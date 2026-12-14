@@ -1,0 +1,38 @@
+{
+  "id": "sv_mh_ops_chain",
+  "text": "From the brand bible, agent roster, and AgentMail setup: what is the official Studex Meat website, who is the Chief of Staff and which model do they use, and what SPF value must replace the current one for send.studexmeat.com?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Official website https://studexmeat.com",
+        "keyword": "studexmeat.com",
+        "sourceNote": "Operations/studex_001.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Chief of Staff is Robusca",
+        "keyword": "Robusca",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Robusca uses MiniMax orbit",
+        "keyword": "MiniMax",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      },
+      {
+        "id": "F4",
+        "description": "SPF must change to -all (hardfail) replacing ~all",
+        "keyword": "-all",
+        "sourceNote": "Campaigns/studex_008.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

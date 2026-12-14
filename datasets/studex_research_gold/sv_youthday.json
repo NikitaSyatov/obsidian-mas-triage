@@ -1,0 +1,31 @@
+{
+  "id": "sv_youthday",
+  "text": "For the Youth Day 2026 campaign, what is the theme, revenue target, and reach KPI?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Theme The Youth Shall Inherit the Flame",
+        "keyword": "Inherit the Flame",
+        "sourceNote": "Campaigns/studex_007.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Revenue target R15,000",
+        "keyword": "15,000",
+        "sourceNote": "Campaigns/studex_007.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Reach 50,000",
+        "keyword": "50,000",
+        "sourceNote": "Campaigns/studex_007.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

@@ -90,12 +90,12 @@ function main() {
   lines.push("");
   lines.push("## Метрики");
   lines.push("");
-  lines.push("| Engine | coverage | groundedness | contradictionsFound | gapsMatched | costUsd/запуск | wallClockMs/запуск | llmCalls/запуск |");
-  lines.push("| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |");
+  lines.push("| Engine | coverage | groundedness | contradictionsFound | gapsMatched | decoyContamination | costUsd/запуск | wallClockMs/запуск | llmCalls/запуск |");
+  lines.push("| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |");
   for (const { name, res } of rows) {
     const s = res.summary;
     lines.push(
-      `| ${name} | ${fmt(s.coverage)} | ${fmt(s.groundedness)} | ${fmt(s.contradictionsFound, 2)} | ${fmt(s.gapsMatched, 2)} | ${fmt(s.costUsdPerRun, 6)} | ${Math.round(s.wallClockMsPerRun)} | ${fmt(s.llmCallsPerRun, 1)} |`,
+      `| ${name} | ${fmt(s.coverage)} | ${fmt(s.groundedness)} | ${fmt(s.contradictionsFound, 2)} | ${fmt(s.gapsMatched, 2)} | ${fmt(s.decoyContamination ?? 0)} | ${fmt(s.costUsdPerRun, 6)} | ${Math.round(s.wallClockMsPerRun)} | ${fmt(s.llmCallsPerRun, 1)} |`,
     );
   }
   lines.push("");

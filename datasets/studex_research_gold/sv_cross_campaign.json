@@ -1,0 +1,24 @@
+{
+  "id": "sv_cross_campaign",
+  "text": "Who is the CMO in the agent roster, and what is the Youth Day 2026 campaign theme she would be promoting?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "CMO is Naledi",
+        "keyword": "Naledi",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Youth Day 2026 theme The Youth Shall Inherit the Flame",
+        "keyword": "Inherit the Flame",
+        "sourceNote": "Campaigns/studex_007.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

@@ -152,4 +152,30 @@ describe("evaluateResearch", () => {
     const r = evaluateResearch(a, GOLD);
     expect(r.groundedness).toBe(1);
   });
+
+  it("decoy contamination is 0 when no decoys are configured", () => {
+    const a = answer({ text: "x", citations: ["Decoys/trap.md"] });
+    const r = evaluateResearch(a, GOLD);
+    expect(r.decoyContamination).toBe(0);
+    expect(r.citedDecoys).toEqual([]);
+  });
+
+  it("decoy contamination counts citations to decoy notes", () => {
+    const a = answer({
+      text: "x",
+      citations: ["Meetings/kickoff.md", "Decoys/trap.md", "Decoys/other-trap.md"],
+    });
+    const r = evaluateResearch(a, GOLD, {
+      decoyNotes: ["Decoys/trap.md", "Decoys/other-trap.md"],
+    });
+    expect(r.decoyContamination).toBeCloseTo(2 / 3);
+    expect(r.citedDecoys).toEqual(["Decoys/trap.md", "Decoys/other-trap.md"]);
+  });
+
+  it("decoy matching accepts basename citations", () => {
+    const a = answer({ text: "x", citations: ["trap"], });
+    const r = evaluateResearch(a, GOLD, { decoyNotes: ["Decoys/trap.md"] });
+    expect(r.decoyContamination).toBe(1);
+    expect(r.citedDecoys).toEqual(["Decoys/trap.md"]);
+  });
 });

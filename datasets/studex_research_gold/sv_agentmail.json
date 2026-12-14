@@ -1,0 +1,24 @@
+{
+  "id": "sv_agentmail",
+  "text": "In the AgentMail setup for send.studexmeat.com, what SPF change is required and why?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Change SPF to -all (hardfail)",
+        "keyword": "-all",
+        "sourceNote": "Campaigns/studex_008.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Current is ~all softfail",
+        "keyword": "~all",
+        "sourceNote": "Campaigns/studex_008.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

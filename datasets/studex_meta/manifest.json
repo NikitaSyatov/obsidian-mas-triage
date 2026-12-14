@@ -1,0 +1,964 @@
+{
+  "source_url": "https://huggingface.co/datasets/Tumelo77/studex-obsidian-vault",
+  "source_sha": "4a3b13aab3e6c8893aae1698e4a7ec0fb6978887",
+  "generated_at": "2026-12-09T15:01:36.460455+00:00",
+  "seed": 42,
+  "method": "tfidf_kmeans",
+  "target_notes": 130,
+  "notes": 130,
+  "k": 6,
+  "max_df": 0.6,
+  "diagnostics": {
+    "silhouette_k6": 0.03652262915217208,
+    "inertia_k6": 79.58329162749502,
+    "terms_Agents-Infra": "charlie,rocketchat,access,home,inbox,macbook",
+    "terms_Coffee-China": "china,ciie,outreach,rwanda,market,booth",
+    "terms_Operations": "studexmeat,ramaphosa,delivery,charlie,ceo,updated",
+    "terms_Marketing-Ops": "feedhive,pat,alibaba,cloud,published,voice",
+    "terms_Infrastructure": "apps,since,pat,renewal,operational,visibility",
+    "terms_Campaigns": "youth,phone,number,domain,console,godot",
+    "silhouette_best": 0.03652262915217208,
+    "k_best": 6.0
+  },
+  "group_terms": {
+    "Agents-Infra": [
+      "charlie",
+      "rocketchat",
+      "access",
+      "home",
+      "inbox",
+      "macbook",
+      "daytona",
+      "studexmeat"
+    ],
+    "Coffee-China": [
+      "china",
+      "ciie",
+      "outreach",
+      "rwanda",
+      "market",
+      "booth",
+      "uae",
+      "workspace"
+    ],
+    "Operations": [
+      "studexmeat",
+      "ramaphosa",
+      "delivery",
+      "charlie",
+      "ceo",
+      "updated",
+      "proposals",
+      "reports"
+    ],
+    "Marketing-Ops": [
+      "feedhive",
+      "pat",
+      "alibaba",
+      "cloud",
+      "published",
+      "voice",
+      "recovery",
+      "rwanda"
+    ],
+    "Infrastructure": [
+      "apps",
+      "since",
+      "pat",
+      "renewal",
+      "operational",
+      "visibility",
+      "feedhive",
+      "commits"
+    ],
+    "Campaigns": [
+      "youth",
+      "phone",
+      "number",
+      "domain",
+      "console",
+      "godot",
+      "spf",
+      "bot"
+    ]
+  },
+  "groups": {
+    "Agents-Infra": {
+      "size": 33,
+      "tag": "agents-infra",
+      "source": "cluster",
+      "terms": [
+        "charlie",
+        "rocketchat",
+        "access",
+        "home",
+        "inbox",
+        "macbook",
+        "daytona",
+        "studexmeat"
+      ]
+    },
+    "Coffee-China": {
+      "size": 38,
+      "tag": "coffee-china",
+      "source": "cluster",
+      "terms": [
+        "china",
+        "ciie",
+        "outreach",
+        "rwanda",
+        "market",
+        "booth",
+        "uae",
+        "workspace"
+      ]
+    },
+    "Operations": {
+      "size": 16,
+      "tag": "operations",
+      "source": "cluster",
+      "terms": [
+        "studexmeat",
+        "ramaphosa",
+        "delivery",
+        "charlie",
+        "ceo",
+        "updated",
+        "proposals",
+        "reports"
+      ]
+    },
+    "Marketing-Ops": {
+      "size": 13,
+      "tag": "marketing-ops",
+      "source": "cluster",
+      "terms": [
+        "feedhive",
+        "pat",
+        "alibaba",
+        "cloud",
+        "published",
+        "voice",
+        "recovery",
+        "rwanda"
+      ]
+    },
+    "Infrastructure": {
+      "size": 19,
+      "tag": "infrastructure",
+      "source": "cluster",
+      "terms": [
+        "apps",
+        "since",
+        "pat",
+        "renewal",
+        "operational",
+        "visibility",
+        "feedhive",
+        "commits"
+      ]
+    },
+    "Campaigns": {
+      "size": 11,
+      "tag": "campaigns",
+      "source": "cluster",
+      "terms": [
+        "youth",
+        "phone",
+        "number",
+        "domain",
+        "console",
+        "godot",
+        "spf",
+        "bot"
+      ]
+    }
+  },
+  "caveats": [
+    "Gold folders are cluster/keyword-derived pseudo-labels, not human ground truth.",
+    "Clustering uses offline TF-IDF; metrics measure agreement, not absolute correctness.",
+    "Source vault has no declared license: internal research use only."
+  ],
+  "files": {
+    "studex_001": {
+      "source": "00-Core/BRAND-BIBLE.md",
+      "title": "Brand Bible — Studex Meat",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_002": {
+      "source": "00-Core/FOUNDERS-NOTES.md",
+      "title": "👑 Founder's Notes",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_003": {
+      "source": "02-Agents/AGENT-ROSTER.md",
+      "title": "Agent Roster — Studex Meat AI Team",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_004": {
+      "source": "02-Agents/CHARLIE-ORCHESTRATOR.md",
+      "title": "Charlie — Orchestrator Agent (Perplexity Computer)",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_005": {
+      "source": "02-Agents/NALEDI-CMO.md",
+      "title": "Naledi — CMO Agent (StudEx Meat)",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_006": {
+      "source": "04-Content/YOUTH-DAY-CONTENT-PLAN.md",
+      "title": "📅 Youth Day Content Plan — June 16, 2026",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_007": {
+      "source": "05-Campaigns/YOUTH-DAY-2026.md",
+      "title": "Campaign: Youth Day 2026",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_008": {
+      "source": "07-Operations/AGENTMAIL-SETUP.md",
+      "title": "AgentMail Setup — send.studexmeat.com",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_009": {
+      "source": "08-Research/2026-06-27-RESEARCH.md",
+      "title": "🌙 Research Log — 2026-06-27 | 10:00 PM SAST",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_010": {
+      "source": "08-Research/GODOT-OS-ARCHITECTURE.md",
+      "title": "🎮 Godot OS — StudEx Meat Operating System Architecture",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_011": {
+      "source": "Auto-Meat/Command-Centre-I.md",
+      "title": "🎛️ Command Centre I — Studex Meat OS",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_012": {
+      "source": "TUMELO-SYSTEM-OVERVIEW.md",
+      "title": "🎯 Tumelo Ramaphosa — Obsidian Vault System Overview",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_013": {
+      "source": "agents/AGENT-MEMORY-INDEX.md",
+      "title": "🤖 Studex Meat — Agent Memory Index",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_014": {
+      "source": "business/DAILY-BUSINESS-LOG.md",
+      "title": "📊 Studex Meat — Daily Business Log",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_015": {
+      "source": "divisions/engineering/ENGINEERING-DIVISION.md",
+      "title": "Engineering Division",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_016": {
+      "source": "divisions/finance/FINANCE-DIVISION.md",
+      "title": "Finance Division",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_017": {
+      "source": "divisions/research/RESEARCH-DIVISION.md",
+      "title": "Research Division",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_018": {
+      "source": "divisions/sales/SALES-DIVISION.md",
+      "title": "Sales Division",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_019": {
+      "source": "inbox-archive/2026-07-03/AGENT-FLEET-MASTER-PLAN-2026-07-03.md",
+      "title": "AGENT FLEET MASTER PLAN — 2026-07-03",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_020": {
+      "source": "inbox-archive/2026-07-03/COFFEE-PLAN-2026-07-02.md",
+      "title": "Coffee Subscription + Global Bridge — Planning",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_021": {
+      "source": "inbox-archive/2026-07-03/HOME-OS-PLAN-2026-07-03.md",
+      "title": "STUDEX HOME OS — Home Assistant + OpenClaw Plan",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_022": {
+      "source": "inbox-archive/2026-07-03/JARVIS-CLUSTER-PLAN-2026-07-02.md",
+      "title": "Jarvis + 6-Node AI Cluster — Architecture Plan",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_023": {
+      "source": "inbox-archive/2026-07-03/OS-REDESIGN-ROCKETCHAT-PLAN-2026-07-03.md",
+      "title": "OS Redesign + RocketChat Mission Control — Plan",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_024": {
+      "source": "inbox-archive/2026-07-03/ROCKETCHAT-DEPLOY.md",
+      "title": "RocketChat Deploy Script — Orgo VM",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_025": {
+      "source": "studex-os-master-plan.md",
+      "title": "Studex OS — Master Plan v2",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_026": {
+      "source": "daily/2026-06-27.md",
+      "title": "📋 CEO Board Report",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_027": {
+      "source": "daily/2026-07-20-EVENING.md",
+      "title": "EOD Daily Log — 2026-07-20",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_028": {
+      "source": "daily/2026-08-24.md",
+      "title": "EOD Daily Log — 2026-08-24 (Monday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_029": {
+      "source": "daily/2026-09-05-EOD.md",
+      "title": "2026-09-05 — Saturday EOD",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_030": {
+      "source": "daily/2026-06-30.md",
+      "title": "📅 2026-06-30 — Tuesday",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_031": {
+      "source": "daily/2026-07-24.md",
+      "title": "Daily Log — 2026-07-24 (Friday)",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_032": {
+      "source": "daily/2026-08-12.md",
+      "title": "EOD Log — 2026-08-12 (Wednesday)",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_033": {
+      "source": "daily/2026-09-05-MORNING.md",
+      "title": "2026-09-05 — Morning Sync (12:00 SAST)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_034": {
+      "source": "daily/2026-06-29.md",
+      "title": "Daily Standup — 2026-06-29",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_035": {
+      "source": "daily/2026-07-15-EVENING.md",
+      "title": "Evening Standup — 2026-07-15",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_036": {
+      "source": "daily/2026-08-28.md",
+      "title": "Daily Log — 2026-08-28 (Friday)",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_037": {
+      "source": "daily/2026-09-13.md",
+      "title": "EOD Daily Log — 2026-09-13 (Sunday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_038": {
+      "source": "daily/2026-06-24.md",
+      "title": "2026-06-24 Evening Standup",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_039": {
+      "source": "daily/2026-07-22-MORNING.md",
+      "title": "2026-07-22 — MORNING STANDUP CONSOLIDATED",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_040": {
+      "source": "daily/2026-08-07-MORNING.md",
+      "title": "2026-08-07 MORNING — Friday | Robusca Chief of Staff",
+      "folder": "Operations",
+      "tag": "operations"
+    },
+    "studex_041": {
+      "source": "daily/2026-09-01-MORNING.md",
+      "title": "Morning Standup — Tuesday, September 1, 2026",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_042": {
+      "source": "daily/2026-06-23.md",
+      "title": "2026-06-23 — Evening Standup",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_043": {
+      "source": "daily/2026-07-06-EVENING.md",
+      "title": "Evening Standup — 2026-07-06",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_044": {
+      "source": "daily/2026-08-09.md",
+      "title": "2026-08-09 — End of Day",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_045": {
+      "source": "Daily/2026-09-08.md",
+      "title": "2026-09-08 — Daily Standup",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_046": {
+      "source": "daily/2026-06-25.md",
+      "title": "2026-06-25 — Morning Standup",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_047": {
+      "source": "daily/2026-07-15.md",
+      "title": "EOD Daily Log — July 15, 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_048": {
+      "source": "daily/2026-08-11-EVENING.md",
+      "title": "2026-08-11 — Evening Standup",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_049": {
+      "source": "daily/2026-09-07-MORNING.md",
+      "title": "Morning Standup Log — 2026-09-07",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_050": {
+      "source": "daily/2026-06-26.md",
+      "title": "Evening Standup — 2026-06-26",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_051": {
+      "source": "daily/2026-07-25-MORNING.md",
+      "title": "2026-07-25 — MORNING STANDUP SYNC",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_052": {
+      "source": "daily/2026-08-29-MORNING.md",
+      "title": "Daily Log — 2026-08-29 MORNING",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_053": {
+      "source": "daily/2026-09-08-MORNING.md",
+      "title": "Morning Standup — 2026-09-08 (Tuesday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_054": {
+      "source": "daily/2026-07-08.md",
+      "title": "Daily Log — Wednesday, 8 July 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_055": {
+      "source": "daily/2026-08-31-MORNING.md",
+      "title": "Morning Standup — Monday, August 31, 2026",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_056": {
+      "source": "daily/2026-09-14.md",
+      "title": "EOD Daily Log — 2026-09-14 (Monday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_057": {
+      "source": "daily/2026-07-03.md",
+      "title": "EOD Log — 2026-07-03",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_058": {
+      "source": "daily/2026-08-19-MORNING.md",
+      "title": "Morning Standup Log — 2026-08-19 (Wednesday)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_059": {
+      "source": "daily/2026-09-19-MORNING.md",
+      "title": "Morning Standup — 2026-09-19 (Saturday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_060": {
+      "source": "daily/2026-07-29-MORNING.md",
+      "title": "Daily Log — 2026-07-29 MORNING",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_061": {
+      "source": "daily/2026-08-10.md",
+      "title": "2026-08-10 — End of Day",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_062": {
+      "source": "daily/2026-09-17.md",
+      "title": "Daily Log — Thursday, 17 September 2026",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_063": {
+      "source": "daily/2026-07-17-MORNING.md",
+      "title": "Daily Log — 2026-07-17 MORNING STANDUP",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_064": {
+      "source": "daily/2026-08-06-MORNING.md",
+      "title": "Daily Log — 2026-08-06 (Thursday) — MORNING",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_065": {
+      "source": "daily/2026-09-16-MORNING.md",
+      "title": "Morning Standup — 2026-09-16 (Wednesday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_066": {
+      "source": "daily/2026-07-04.md",
+      "title": "EOD Daily Log — 2026-07-04 (Saturday)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_067": {
+      "source": "daily/2026-08-25.md",
+      "title": "EOD Daily Log — 2026-08-25 (Tuesday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_068": {
+      "source": "daily/2026-09-08.md",
+      "title": "EOD Daily Log — Tuesday, September 8 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_069": {
+      "source": "daily/2026-07-14-MORNING.md",
+      "title": "Daily Standup — 2026-07-14 MORNING",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_070": {
+      "source": "daily/2026-08-18-MORNING.md",
+      "title": "Morning Standup Log — 2026-08-18 (Tuesday)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_071": {
+      "source": "daily/2026-09-15.md",
+      "title": "EOD Daily Log — 2026-09-15 (Tuesday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_072": {
+      "source": "daily/2026-07-11.md",
+      "title": "EOD Daily Log — 2026-07-11",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_073": {
+      "source": "daily/2026-08-20.md",
+      "title": "EOD Daily Log — 2026-08-20 (Thursday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_074": {
+      "source": "daily/2026-09-10-MORNING.md",
+      "title": "Morning Standup Sync — 2026-09-10 (Thursday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_075": {
+      "source": "daily/2026-07-07.md",
+      "title": "Daily Log — 2026-07-07 (Tuesday)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_076": {
+      "source": "daily/2026-08-17.md",
+      "title": "EOD Daily Log — Monday, 2026-08-17",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_077": {
+      "source": "daily/2026-09-09-MORNING.md",
+      "title": "Morning Daily Log — Wednesday, September 9 2026",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_078": {
+      "source": "daily/2026-07-18-MORNING.md",
+      "title": "2026-07-18 — Morning Standup Sync",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_079": {
+      "source": "daily/2026-08-24-EOD.md",
+      "title": "Evening Standup — 2026-08-24 (Monday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_080": {
+      "source": "daily/2026-09-11-MORNING.md",
+      "title": "Daily Log — 2026-09-11 (Friday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_081": {
+      "source": "daily/2026-07-03-MORNING.md",
+      "title": "Morning Standup — 2026-09-12 (Saturday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_082": {
+      "source": "daily/2026-08-03-MORNING.md",
+      "title": "Daily Log — 2026-08-03 (Monday) — MORNING",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_083": {
+      "source": "daily/2026-09-18.md",
+      "title": "Daily Log — 2026-09-18 (Friday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_084": {
+      "source": "daily/2026-07-11-MORNING.md",
+      "title": "Daily Standup — 2026-07-11 MORNING",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_085": {
+      "source": "daily/2026-08-11-MORNING.md",
+      "title": "2026-08-11 — Morning Standup",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_086": {
+      "source": "daily/2026-09-14-MORNING.md",
+      "title": "Morning Standup — 2026-09-14 (Monday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_087": {
+      "source": "daily/2026-07-29.md",
+      "title": "EOD Daily Log — 2026-07-29 (Wednesday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_088": {
+      "source": "daily/2026-08-27-MORNING.md",
+      "title": "Daily Log — 2026-08-27 MORNING",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_089": {
+      "source": "daily/2026-09-03.md",
+      "title": "EOD Log — Thursday, 2026-09-03",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_090": {
+      "source": "daily/2026-07-23.md",
+      "title": "EOD Log — 2026-07-23",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_091": {
+      "source": "daily/2026-08-03.md",
+      "title": "Daily Log — 2026-08-03 (Monday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_092": {
+      "source": "daily/2026-09-21-MORNING.md",
+      "title": "Morning Standup — 2026-09-21 (Monday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_093": {
+      "source": "daily/2026-07-20.md",
+      "title": "EOD Log — July 20, 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_094": {
+      "source": "daily/2026-08-17-MORNING.md",
+      "title": "Morning Standup Log — 2026-08-17 (Monday)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_095": {
+      "source": "daily/2026-09-11.md",
+      "title": "Daily Log — 2026-09-11 (Friday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_096": {
+      "source": "daily/2026-07-16.md",
+      "title": "EOD Daily Log — July 16, 2026 (Thursday)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_097": {
+      "source": "daily/2026-08-06.md",
+      "title": "2026-08-06 EOD — Thursday | Robusca Chief of Staff",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_098": {
+      "source": "daily/2026-09-17-MORNING.md",
+      "title": "Morning Standup — 2026-09-17 (Thursday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_099": {
+      "source": "daily/2026-07-21-EVENING.md",
+      "title": "EOD Daily Log — 2026-07-21",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_100": {
+      "source": "daily/2026-08-22-MORNING.md",
+      "title": "Daily Log — Saturday, 22 August 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_101": {
+      "source": "daily/2026-09-05.md",
+      "title": "EOD Daily Log — Saturday, 2026-09-05",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_102": {
+      "source": "daily/2026-07-09-MORNING.md",
+      "title": "Daily Log — 2026-07-09 (Thu)",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_103": {
+      "source": "daily/2026-08-11.md",
+      "title": "EOD Log — 2026-08-11 (Tuesday)",
+      "folder": "Campaigns",
+      "tag": "campaigns"
+    },
+    "studex_104": {
+      "source": "daily/2026-09-10.md",
+      "title": "Daily Log — 2026-09-10 (Thursday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_105": {
+      "source": "daily/2026-07-04-EVENING.md",
+      "title": "Evening Standup — 2026-07-04",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_106": {
+      "source": "daily/2026-08-31.md",
+      "title": "Daily Log — 2026-08-31 (Monday EOD)",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_107": {
+      "source": "daily/2026-09-18-MORNING.md",
+      "title": "Morning Standup — 2026-09-18 (Friday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_108": {
+      "source": "daily/2026-07-12.md",
+      "title": "EOD DAILY LOG — 2026-07-12",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_109": {
+      "source": "daily/2026-08-13-MORNING.md",
+      "title": "2026-08-13 — Morning Standup Sync",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_110": {
+      "source": "daily/2026-09-04.md",
+      "title": "EOD Daily Log — 2026-09-04",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_111": {
+      "source": "daily/2026-07-31.md",
+      "title": "Daily Log — 2026-07-31 (Friday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_112": {
+      "source": "Daily/2026-08-25.md",
+      "title": "EOD Standup — 2026-08-25 🇷🇼",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_113": {
+      "source": "daily/2026-09-20.md",
+      "title": "EOD Daily Log — 2026-09-20 (Sunday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_114": {
+      "source": "daily/2026-07-13.md",
+      "title": "EOD Daily Log — 2026-07-13",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_115": {
+      "source": "daily/2026-08-26.md",
+      "title": "EOD Daily Log — 2026-08-26 (Wednesday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_116": {
+      "source": "daily/2026-09-02-MORNING.md",
+      "title": "Morning Standup — Wednesday, September 2, 2026",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_117": {
+      "source": "daily/2026-07-21-MORNING.md",
+      "title": "2026-07-21 — Morning Standup Sync",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_118": {
+      "source": "daily/2026-08-13.md",
+      "title": "EOD Daily Log — 2026-08-13 (Thursday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_119": {
+      "source": "daily/2026-09-16.md",
+      "title": "EOD Daily Log — Wednesday, September 16, 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_120": {
+      "source": "daily/2026-07-24-MORNING.md",
+      "title": "2026-07-24 — Morning Standup Sync",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_121": {
+      "source": "daily/2026-08-28-EVENING.md",
+      "title": "Daily Log — 2026-08-28 EVENING",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_122": {
+      "source": "daily/2026-09-04-MORNING.md",
+      "title": "Morning Sync — Friday, 2026-09-04",
+      "folder": "Marketing-Ops",
+      "tag": "marketing-ops"
+    },
+    "studex_123": {
+      "source": "daily/2026-07-13-MORNING.md",
+      "title": "Daily Standup — 2026-07-13 MORNING",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_124": {
+      "source": "daily/2026-08-10-MORNING.md",
+      "title": "2026-08-10 — Morning Standup",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_125": {
+      "source": "daily/2026-09-15-MORNING.md",
+      "title": "Morning Standup — 2026-09-15 (Tuesday)",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_126": {
+      "source": "daily/2026-07-27.md",
+      "title": "EOD Daily Log — 2026-07-27 (Monday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_127": {
+      "source": "daily/2026-08-16.md",
+      "title": "EOD Daily Log — 2026-08-16 (Sunday)",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    },
+    "studex_128": {
+      "source": "daily/2026-09-03-MORNING.md",
+      "title": "2026-09-03 — Morning Standup Consolidation",
+      "folder": "Infrastructure",
+      "tag": "infrastructure"
+    },
+    "studex_129": {
+      "source": "daily/2026-07-06-MORNING.md",
+      "title": "2026-07-06 — Monday Morning Standup Sync",
+      "folder": "Agents-Infra",
+      "tag": "agents-infra"
+    },
+    "studex_130": {
+      "source": "daily/2026-08-21.md",
+      "title": "Daily Log — Friday, 21 August 2026",
+      "folder": "Coffee-China",
+      "tag": "coffee-china"
+    }
+  }
+}

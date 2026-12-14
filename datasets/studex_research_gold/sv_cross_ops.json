@@ -1,0 +1,24 @@
+{
+  "id": "sv_cross_ops",
+  "text": "What is the official Studex Meat contact email from the brand bible, and which AgentMail inbox is configured for Charlie on the send.studexmeat.com domain?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Brand email info@studexmeat.com",
+        "keyword": "info@studexmeat.com",
+        "sourceNote": "Operations/studex_001.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Charlie inbox charlie@agent.studexmeat.com",
+        "keyword": "charlie@agent.studexmeat.com",
+        "sourceNote": "Campaigns/studex_008.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

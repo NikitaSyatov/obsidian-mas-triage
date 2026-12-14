@@ -1,0 +1,31 @@
+{
+  "id": "sv_fleet",
+  "text": "In the Agent Fleet Master Plan, what is Odysseus and where is it deployed? What role does Decepticon have?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "Odysseus is an AI Workspace",
+        "keyword": "Odysseus",
+        "sourceNote": "Agents-Infra/studex_019.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "Odysseus deployed on Daytona (Docker)",
+        "keyword": "Daytona",
+        "sourceNote": "Agents-Infra/studex_019.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Decepticon is a red team / security penetration testing agent",
+        "keyword": "Decepticon",
+        "sourceNote": "Agents-Infra/studex_019.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sv_mh_cmo_chain",
+  "text": "Using the agent roster, the AgentMail setup, and the Youth Day 2026 campaign: who is the CMO (name and model), what is their AgentMail inbox address, and what Youth Day 2026 theme are they responsible for promoting?",
+  "gold": {
+    "expectedFacts": [
+      {
+        "id": "F1",
+        "description": "CMO is Naledi using Gemini 2.0 Flash (agent roster)",
+        "keyword": "Naledi",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      },
+      {
+        "id": "F2",
+        "description": "CMO model Gemini 2.0 Flash",
+        "keyword": "Gemini 2.0 Flash",
+        "sourceNote": "Agents-Infra/studex_003.md",
+        "expected": true
+      },
+      {
+        "id": "F3",
+        "description": "Naledi AgentMail inbox naledi@agent.studexmeat.com",
+        "keyword": "naledi@agent.studexmeat.com",
+        "sourceNote": "Campaigns/studex_008.md",
+        "expected": true
+      },
+      {
+        "id": "F4",
+        "description": "Youth Day 2026 theme The Youth Shall Inherit the Flame",
+        "keyword": "Inherit the Flame",
+        "sourceNote": "Campaigns/studex_007.md",
+        "expected": true
+      }
+    ],
+    "expectedContradictions": [],
+    "expectedGaps": []
+  }
+}

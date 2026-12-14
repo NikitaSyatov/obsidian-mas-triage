@@ -205,6 +205,11 @@ async function runResearch(opts: ResearchRunOptions) {
   for (const ref of refs) notes.push(await vault.readNote(ref));
   const searchIndex = buildSearchIndex(notes);
 
+  // Notes carrying `trap: decoy` in frontmatter are deliberate distractors.
+  const decoyNotes = notes
+    .filter((n) => /(^|\n)trap:\s*decoy\b/i.test(n.content.slice(0, 500)))
+    .map((n) => n.path);
+
   const model = modelOverride || config.model || defaultConfig.model;
   const seed = config.seed || 42;
   const runId = crypto.randomUUID();
@@ -245,7 +250,7 @@ async function runResearch(opts: ResearchRunOptions) {
 
   for (let r = 0; r < repeats; r++) {
     const answer: ResearchAnswer = await engine.solve(question, deps);
-    const evaluation = evaluateResearch(answer, question.gold);
+    const evaluation = evaluateResearch(answer, question.gold, { decoyNotes });
     runs.push({
       repeat: r,
       answer: {
@@ -270,6 +275,7 @@ async function runResearch(opts: ResearchRunOptions) {
     groundedness: avg((x) => x.evaluation.groundedness),
     contradictionsFound: avg((x) => x.evaluation.contradictionsFound.length),
     gapsMatched: avg((x) => x.evaluation.gapsMatched.length),
+    decoyContamination: avg((x) => x.evaluation.decoyContamination),
     costUsd,
     costUsdPerRun: perRun(costUsd),
     wallClockMs,
@@ -318,9 +324,9 @@ async function runResearch(opts: ResearchRunOptions) {
     fs.writeFileSync(latestPath, JSON.stringify(payload, null, 2));
   }
 
-  console.log("engine,coverage,groundedness,contradictionsFound,gapsMatched,costUsdPerRun,wallClockMsPerRun,llmCallsPerRun");
+  console.log("engine,coverage,groundedness,contradictionsFound,gapsMatched,decoyContamination,costUsdPerRun,wallClockMsPerRun,llmCallsPerRun");
   console.log(
-    `${engineId},${summary.coverage.toFixed(3)},${summary.groundedness.toFixed(3)},${summary.contradictionsFound.toFixed(2)},${summary.gapsMatched.toFixed(2)},${summary.costUsdPerRun.toFixed(6)},${summary.wallClockMsPerRun.toFixed(0)},${summary.llmCallsPerRun.toFixed(1)}`,
+    `${engineId},${summary.coverage.toFixed(3)},${summary.groundedness.toFixed(3)},${summary.contradictionsFound.toFixed(2)},${summary.gapsMatched.toFixed(2)},${summary.decoyContamination.toFixed(3)},${summary.costUsdPerRun.toFixed(6)},${summary.wallClockMsPerRun.toFixed(0)},${summary.llmCallsPerRun.toFixed(1)}`,
   );
 }
 
